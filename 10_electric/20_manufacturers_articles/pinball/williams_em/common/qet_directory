@@ -3,5 +3,6 @@
         <name lang="en">Common</name>
         <name lang="nl">Algemeen</name>
         <name lang="zh">公共</name>
+        <name lang="zh_TW">公共</name>
     </names>
 </qet-directory>

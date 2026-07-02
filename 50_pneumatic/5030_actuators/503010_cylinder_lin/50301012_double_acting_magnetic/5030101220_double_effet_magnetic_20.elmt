@@ -26,6 +26,7 @@
         <name lang="sr">Двоструко дејство + кочница на крају хода на једној страни + подесива + магнет</name>
         <name lang="tr">Bir tarafta çift etkili + strok sonu freni + ayarlanabilir + mıknatıs</name>
         <name lang="zh">双作用磁性气缸20</name>
+        <name lang="zh_TW">雙作用磁性氣缸20</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

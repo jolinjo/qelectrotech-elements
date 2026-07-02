@@ -6,6 +6,7 @@
         <name lang="fr">auroFLOW exclusiv VPM 20S</name>
         <name lang="nl">auroFLOW exclusiv VPM 20S</name>
         <name lang="zh">Auroflow VPM 20-2-S 太阳能泵站</name>
+        <name lang="zh_TW">Auroflow VPM 20-2-S 太陽能泵站</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">VPM 20/2 S</elementInformation>

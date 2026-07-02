@@ -7,6 +7,7 @@
         <name lang="fr">Prise 3 P+T 400 V</name>
         <name lang="pl">Gniazdo wtyczkowe czterobiegunowe 3P+E</name>
         <name lang="zh">3P+T 400V插座</name>
+        <name lang="zh_TW">3P+T 400V插座</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

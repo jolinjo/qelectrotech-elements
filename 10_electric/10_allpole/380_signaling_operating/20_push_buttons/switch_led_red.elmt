@@ -12,6 +12,7 @@
         <name lang="nl">Switch with LED</name>
         <name lang="pl">Switch with LED</name>
         <name lang="zh">带灯开关（红色）</name>
+        <name lang="zh_TW">帶燈開關（紅色）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

@@ -13,6 +13,7 @@
         <name lang="pl">SM322   DO 32 x DC24V/0,5A</name>
         <name lang="pt">SM322   DO 32 x DC24V/0,5A</name>
         <name lang="zh">DO 32x24V/0.5A 数字量输出模块</name>
+        <name lang="zh_TW">DO 32x24V/0.5A 數字量輸出模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

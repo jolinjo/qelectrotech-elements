@@ -7,6 +7,7 @@
         <name lang="fr">Omron CJ1W-OD232</name>
         <name lang="hu">Omron CJ1W-OD232</name>
         <name lang="zh">CJ1W-OD232 数字输出模块</name>
+        <name lang="zh_TW">CJ1W-OD232 數字輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">CJ1W-OD232</elementInformation>

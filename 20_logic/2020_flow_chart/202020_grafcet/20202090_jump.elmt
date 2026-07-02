@@ -25,6 +25,7 @@
         <name lang="sr">Скочи</name>
         <name lang="tr">Zıplamak</name>
         <name lang="zh">跳转</name>
+        <name lang="zh_TW">跳轉</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

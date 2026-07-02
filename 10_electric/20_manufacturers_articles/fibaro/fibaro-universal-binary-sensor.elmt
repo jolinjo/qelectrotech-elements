@@ -5,6 +5,7 @@
         <name lang="en">Fibaro universal binary sensor</name>
         <name lang="nl">Fibaro universal binary sensor</name>
         <name lang="zh">通用二进制传感器</name>
+        <name lang="zh_TW">通用二進位制感測器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Universal Binary Sensor</elementInformation>

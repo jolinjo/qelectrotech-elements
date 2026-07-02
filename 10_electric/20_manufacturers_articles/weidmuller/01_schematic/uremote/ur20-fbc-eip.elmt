@@ -7,6 +7,7 @@
         <name lang="en">UR20-FBC-EIP</name>
         <name lang="fr">UR20-FBC-EIP</name>
         <name lang="zh">UR20-FBC-EIP EtherNet/IP现场总线耦合器</name>
+        <name lang="zh_TW">UR20-FBC-EIP EtherNet/IP現場匯流排耦合器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">UR20-FBC-EIP</elementInformation>

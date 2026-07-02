@@ -5,5 +5,6 @@
         <name lang="en">Memory</name>
         <name lang="fr">Mémoire</name>
         <name lang="zh">存储器</name>
+        <name lang="zh_TW">儲存器</name>
     </names>
 </qet-directory>

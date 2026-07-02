@@ -5,6 +5,7 @@
         <name lang="cs">Ohřívač vody</name>
         <name lang="fr">Eau Chaude Sanitaire mono</name>
         <name lang="zh">单相热水</name>
+        <name lang="zh_TW">單相熱水</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

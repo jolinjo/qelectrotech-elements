@@ -11,6 +11,7 @@
         <name lang="nl">Pomp sanitair</name>
         <name lang="pl">Pompa cyrkulacyjna CWU</name>
         <name lang="zh">卫生循环泵_01</name>
+        <name lang="zh_TW">衛生迴圈泵_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

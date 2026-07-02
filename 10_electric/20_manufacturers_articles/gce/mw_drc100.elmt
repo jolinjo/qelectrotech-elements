@@ -5,6 +5,7 @@
         <name lang="cs">Napájecí zdroj DRC100A</name>
         <name lang="fr">Alimentation 12V</name>
         <name lang="zh">MW DRC100 电源</name>
+        <name lang="zh_TW">MW DRC100 電源</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

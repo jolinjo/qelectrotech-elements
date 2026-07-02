@@ -7,6 +7,7 @@
         <name lang="en">Capacitor, lead-through; Capacitor, feed-through</name>
         <name lang="fr">Condensateur de traversée</name>
         <name lang="zh">接线端子排03</name>
+        <name lang="zh_TW">接線端子台03</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

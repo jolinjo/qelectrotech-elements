@@ -7,6 +7,7 @@
         <name lang="en">750-451</name>
         <name lang="fr">750-451</name>
         <name lang="zh">WAGO 0750-0451 模拟量输入模块</name>
+        <name lang="zh_TW">WAGO 0750-0451 模擬量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">8AI / 8-Channel RTD, config.</elementInformation>

@@ -12,6 +12,7 @@
         <name lang="nl_BE">Digitaal uitgang, 6 voudig</name>
         <name lang="pl">Sześć wyjść cyfrowych</name>
         <name lang="zh">KNX 072 执行器</name>
+        <name lang="zh_TW">KNX 072 執行器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

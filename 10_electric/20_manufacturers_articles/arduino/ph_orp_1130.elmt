@@ -6,6 +6,7 @@
         <name lang="en">pH/ORP adapter phidget 1130</name>
         <name lang="fr">Adaptateur pH/ORP phidget 1130</name>
         <name lang="zh">pH/ORP 1130模块</name>
+        <name lang="zh_TW">pH/ORP 1130模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

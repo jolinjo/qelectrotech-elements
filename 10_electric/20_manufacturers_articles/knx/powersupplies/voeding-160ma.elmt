@@ -9,6 +9,7 @@
         <name lang="nl">KNX voeding 160mA</name>
         <name lang="nl_BE">KNX voeding 160mA</name>
         <name lang="zh">电源-160mA</name>
+        <name lang="zh_TW">電源-160mA</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

@@ -15,5 +15,6 @@
         <name lang="pt">Potência</name>
         <name lang="ru">Силовые</name>
         <name lang="zh">功率触点</name>
+        <name lang="zh_TW">功率接點</name>
     </names>
 </qet-directory>

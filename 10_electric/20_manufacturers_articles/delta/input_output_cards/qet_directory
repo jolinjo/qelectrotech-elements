@@ -6,5 +6,6 @@
         <name lang="fr">Cartes d'entrées sorties</name>
         <name lang="ko">입출력 카드</name>
         <name lang="zh">输入输出卡</name>
+        <name lang="zh_TW">輸入輸出卡</name>
     </names>
 </qet-directory>

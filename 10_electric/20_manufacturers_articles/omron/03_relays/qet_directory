@@ -8,5 +8,6 @@
         <name lang="ko">릴레이</name>
         <name lang="ru">Реле</name>
         <name lang="zh">03_继电器</name>
+        <name lang="zh_TW">03_繼電器</name>
     </names>
 </qet-directory>

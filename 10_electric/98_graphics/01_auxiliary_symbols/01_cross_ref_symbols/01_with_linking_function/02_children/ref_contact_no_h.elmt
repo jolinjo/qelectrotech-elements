@@ -11,6 +11,7 @@
         <name lang="nl">Referentie vorig contact (NO)</name>
         <name lang="pl">Odsyłacz 1 (poziomo)</name>
         <name lang="zh">常开触点水平参考</name>
+        <name lang="zh_TW">常開接點水平參考</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

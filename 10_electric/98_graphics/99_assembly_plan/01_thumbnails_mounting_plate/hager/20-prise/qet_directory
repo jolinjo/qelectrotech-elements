@@ -4,5 +4,6 @@
         <name lang="de">Steckdosen</name>
         <name lang="fr">Prise</name>
         <name lang="zh">插座</name>
+        <name lang="zh_TW">插座</name>
     </names>
 </qet-directory>

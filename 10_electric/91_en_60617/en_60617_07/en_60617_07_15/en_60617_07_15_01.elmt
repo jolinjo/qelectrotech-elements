@@ -9,6 +9,7 @@ Relaisspule, allgemein</name>
         <name lang="fr">Organe de commande,
 bobine de relais, symbole général</name>
         <name lang="zh">接线端子01</name>
+        <name lang="zh_TW">接線端子01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

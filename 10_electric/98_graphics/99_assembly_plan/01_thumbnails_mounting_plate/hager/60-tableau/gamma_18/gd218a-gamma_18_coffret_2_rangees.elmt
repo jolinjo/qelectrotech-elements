@@ -7,6 +7,7 @@
         <name lang="en">GD218A - Plastic control panel Gamma 18 - 2 rows</name>
         <name lang="fr">GD218A - Coffret Gamma 18 - 2 rangées</name>
         <name lang="zh">gd218a-伽马18_2排配电箱</name>
+        <name lang="zh_TW">gd218a-伽馬18_2排配電箱</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Coffret Gamma 18 modules 2 rangées</elementInformation>

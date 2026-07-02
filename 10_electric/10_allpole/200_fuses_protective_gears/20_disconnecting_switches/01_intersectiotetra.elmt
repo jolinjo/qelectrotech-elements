@@ -7,6 +7,7 @@
         <name lang="fr">Interrupteur sectionneur TETRA</name>
         <name lang="hu">Terheléskapcsoló karos 4 pólusú</name>
         <name lang="zh">四极隔离开关</name>
+        <name lang="zh_TW">四極隔離開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

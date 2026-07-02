@@ -5,6 +5,7 @@
         <name lang="de">STV-0320.02</name>
         <name lang="en">STV-0320.02</name>
         <name lang="zh">STV-0320.02 元件</name>
+        <name lang="zh_TW">STV-0320.02 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">KNX BUS Power Supply</elementInformation>

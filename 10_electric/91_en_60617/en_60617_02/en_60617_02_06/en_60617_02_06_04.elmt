@@ -11,6 +11,7 @@ charakteristischen Größe gleich Null ist</name>
         <name lang="fr">Actionné lorsque la grandeur caractéristique est
     égale à zéro</name>
         <name lang="zh">接线端子排4</name>
+        <name lang="zh_TW">接線端子台4</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

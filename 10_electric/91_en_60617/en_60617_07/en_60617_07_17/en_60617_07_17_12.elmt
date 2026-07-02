@@ -7,6 +7,7 @@
         <name lang="en">Phase-failure detection relay</name>
         <name lang="fr">Relais de détection de défaillance de phase</name>
         <name lang="zh">接线端子12</name>
+        <name lang="zh_TW">接線端子12</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

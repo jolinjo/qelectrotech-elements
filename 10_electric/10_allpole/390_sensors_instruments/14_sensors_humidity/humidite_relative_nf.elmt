@@ -11,6 +11,7 @@
         <name lang="nl">Relatieve Vochtigheid (NC)</name>
         <name lang="pl">Zestyk rozwierny sterowany poziomemi wilgotności względnej</name>
         <name lang="zh">相对湿度常闭</name>
+        <name lang="zh_TW">相對溼度常閉</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -9,6 +9,7 @@ barva zelená/zelená a dvojsměrný svazek</name>
         <name lang="fr">Feu de virage, faisceau vert/vert et
 bidirectionnel (en surface)</name>
         <name lang="zh">接线端子09</name>
+        <name lang="zh_TW">接線端子09</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

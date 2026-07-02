@@ -11,6 +11,7 @@
         <name lang="nl">Diode avalange</name>
         <name lang="pl">Dioda lawinowa jednokierunkowa</name>
         <name lang="zh">雪崩二极管U</name>
+        <name lang="zh_TW">雪崩二極體U</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

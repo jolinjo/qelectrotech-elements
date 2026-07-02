@@ -10,6 +10,7 @@
         <name lang="nl">expansie tank open</name>
         <name lang="pl">Naczynie wzbiorcze otwarte</name>
         <name lang="zh">开口加热容器_01</name>
+        <name lang="zh_TW">開口加熱容器_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

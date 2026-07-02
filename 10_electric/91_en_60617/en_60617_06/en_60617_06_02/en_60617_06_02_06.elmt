@@ -8,6 +8,7 @@ zapojené do otevřeného trojúhelníka</name>
         <name lang="en">Three-phase winding, open delta</name>
         <name lang="fr">Enroulement triphasé, en triangle ouvert</name>
         <name lang="zh">接线端子06</name>
+        <name lang="zh_TW">接線端子06</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

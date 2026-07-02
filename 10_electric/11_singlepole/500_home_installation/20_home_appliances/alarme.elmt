@@ -7,6 +7,7 @@
         <name lang="fr">Alarme</name>
         <name lang="pl">Alarm</name>
         <name lang="zh">报警</name>
+        <name lang="zh_TW">報警</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

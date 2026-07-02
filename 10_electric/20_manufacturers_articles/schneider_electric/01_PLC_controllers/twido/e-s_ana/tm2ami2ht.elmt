@@ -11,6 +11,7 @@
         <name lang="nl">TM2 AMI 2HT (Ingangen ana)</name>
         <name lang="pl">TM2 AMI 2HT (wejścia ana)</name>
         <name lang="zh">TM2 模拟量输入 2 路 高温</name>
+        <name lang="zh_TW">TM2 模擬量輸入 2 路 高溫</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

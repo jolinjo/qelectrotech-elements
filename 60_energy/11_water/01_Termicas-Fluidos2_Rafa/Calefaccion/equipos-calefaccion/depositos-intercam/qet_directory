@@ -7,5 +7,6 @@
         <name lang="fr">Ballon-Echangeurs</name>
         <name lang="ko">탱크-교환기</name>
         <name lang="zh">储罐-换热器</name>
+        <name lang="zh_TW">儲罐-換熱器</name>
     </names>
 </qet-directory>

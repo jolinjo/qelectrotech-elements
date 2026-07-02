@@ -6,6 +6,7 @@
         <name lang="es">Sonda de temperatura exterior</name>
         <name lang="fr">Sonde température extérieur</name>
         <name lang="zh">外部温度波</name>
+        <name lang="zh_TW">外部溫度波</name>
     </names>
     <informations>Rafael Ferrando.
 Mantenimiento de Instalaciones Térmicas</informations>

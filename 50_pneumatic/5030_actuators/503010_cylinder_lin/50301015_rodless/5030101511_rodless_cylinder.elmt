@@ -26,6 +26,7 @@
         <name lang="sr">Цилиндар без полуге + кочница крајњег положаја са обе стране + подесива + кочница нормално отворена</name>
         <name lang="tr">Milsiz silindir + her iki tarafta son konum freni + ayarlanabilir + fren normalde açık</name>
         <name lang="zh">无杆气缸</name>
+        <name lang="zh_TW">無杆氣缸</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

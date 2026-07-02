@@ -13,5 +13,6 @@
         <name lang="pl">Czujniki optyczne</name>
         <name lang="ru">Оптические датчики</name>
         <name lang="zh">光电传感器</name>
+        <name lang="zh_TW">光電感測器</name>
     </names>
 </qet-directory>

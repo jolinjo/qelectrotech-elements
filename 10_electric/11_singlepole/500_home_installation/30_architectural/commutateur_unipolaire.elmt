@@ -11,6 +11,7 @@
         <name lang="nl">Serieschakelaar</name>
         <name lang="pl">Łącznik grupowy</name>
         <name lang="zh">单极转换开关</name>
+        <name lang="zh_TW">單極轉換開關</name>
     </names>
     <informations>EN 60617: 11-14-05</informations>
     <description>

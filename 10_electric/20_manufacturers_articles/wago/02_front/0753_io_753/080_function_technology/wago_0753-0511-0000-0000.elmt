@@ -7,6 +7,7 @@
         <name lang="en">753-511</name>
         <name lang="fr">753-511</name>
         <name lang="zh">Wago 0753-0511 元件</name>
+        <name lang="zh_TW">Wago 0753-0511 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DO 24V DC 0.1A PWM</elementInformation>

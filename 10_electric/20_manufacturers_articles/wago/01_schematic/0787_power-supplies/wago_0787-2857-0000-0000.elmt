@@ -7,6 +7,7 @@
         <name lang="en">787-2857</name>
         <name lang="fr">787-2857</name>
         <name lang="zh">WAGO 0787-2857 电源模块</name>
+        <name lang="zh_TW">WAGO 0787-2857 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Power-Supply Compact DALI 1ph DC18V 1.25A</elementInformation>

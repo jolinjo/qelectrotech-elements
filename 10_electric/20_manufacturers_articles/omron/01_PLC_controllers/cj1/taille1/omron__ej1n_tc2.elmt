@@ -14,6 +14,7 @@
         <name lang="pl">omron-cqm1_ad041</name>
         <name lang="pt">omron-cqm1_ad041</name>
         <name lang="zh">欧姆龙 EJ1N-TC2 温度控制器</name>
+        <name lang="zh_TW">歐姆龍 EJ1N-TC2 溫度控制器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

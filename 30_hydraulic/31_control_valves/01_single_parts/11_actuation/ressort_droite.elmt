@@ -12,6 +12,7 @@
         <name lang="nl">Veer</name>
         <name lang="pl">Sprężyna (strona prawa)</name>
         <name lang="zh">弹簧右</name>
+        <name lang="zh_TW">彈簧右</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

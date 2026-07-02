@@ -7,6 +7,7 @@
         <name lang="en">Schuko socket red</name>
         <name lang="fr">Prise Schuko rouge</name>
         <name lang="zh">WAGO 0709-0583 安装设备</name>
+        <name lang="zh_TW">WAGO 0709-0583 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Socket Type F red</elementInformation>

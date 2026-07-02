@@ -10,6 +10,7 @@
         <name lang="nl">Slot vang ingang vrij</name>
         <name lang="pl">Klucz niedostępny, wyjście dozwolone</name>
         <name lang="zh">钥匙锁定-锁舌缩回-自由操作</name>
+        <name lang="zh_TW">鑰匙鎖定-鎖舌縮回-自由操作</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

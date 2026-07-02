@@ -5,6 +5,7 @@
         <name lang="cs">Garáž 3f</name>
         <name lang="fr">Garage tétra</name>
         <name lang="zh">车库四极建筑</name>
+        <name lang="zh_TW">車庫四極建築</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

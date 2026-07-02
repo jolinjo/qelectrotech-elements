@@ -7,6 +7,7 @@
         <name lang="en">Mounting rail TS35</name>
         <name lang="fr">Rail DIN EN 60715 symétrique à couper profondeur 7,5mm - longueur 2m</name>
         <name lang="zh">037404 DIN导轨</name>
+        <name lang="zh_TW">037404 DIN導軌</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Rail DIN EN 60715 symétrique à couper profondeur 7,5mm - longueur 2m</elementInformation>

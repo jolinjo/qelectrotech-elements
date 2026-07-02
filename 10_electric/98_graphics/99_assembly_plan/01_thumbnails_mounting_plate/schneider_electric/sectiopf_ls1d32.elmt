@@ -6,6 +6,7 @@
         <name lang="de">Sicherheitstrennschalter LS1D32</name>
         <name lang="fr">Inter Sectio LS1D32</name>
         <name lang="zh">LS1D32隔离开关</name>
+        <name lang="zh_TW">LS1D32隔離開關</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider</elementInformation>

@@ -10,6 +10,7 @@
         <name lang="nl">MSR127RP/TP</name>
         <name lang="pl">MSR127RP/TP</name>
         <name lang="zh">MSR127RPTP 安全继电器模块</name>
+        <name lang="zh_TW">MSR127RPTP 安全繼電器模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

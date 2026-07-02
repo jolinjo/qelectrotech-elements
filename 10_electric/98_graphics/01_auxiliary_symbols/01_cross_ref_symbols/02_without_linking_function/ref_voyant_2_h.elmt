@@ -10,6 +10,7 @@
         <name lang="nl">Referentie lamp</name>
         <name lang="pl">Odsyłacz - lampka sygnalizacyjna (poziomo)</name>
         <name lang="zh">指示灯2_水平</name>
+        <name lang="zh_TW">指示燈2_水平</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

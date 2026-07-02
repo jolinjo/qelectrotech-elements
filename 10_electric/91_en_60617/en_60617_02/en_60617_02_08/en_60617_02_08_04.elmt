@@ -8,6 +8,7 @@
         <name lang="es">Efecto de campo magnético o dependencia</name>
         <name lang="fr">Effet ou dépendance de champ magnétique</name>
         <name lang="zh">端子板</name>
+        <name lang="zh_TW">端子板</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

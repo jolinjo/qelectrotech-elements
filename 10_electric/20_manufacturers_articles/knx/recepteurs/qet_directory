@@ -13,5 +13,6 @@
         <name lang="pl">Odbiorniki</name>
         <name lang="ru">Приёмники</name>
         <name lang="zh">接收器</name>
+        <name lang="zh_TW">接收器</name>
     </names>
 </qet-directory>

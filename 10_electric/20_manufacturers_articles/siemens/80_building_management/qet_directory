@@ -12,5 +12,6 @@
         <name lang="pl">Zarządzanie budynkiem</name>
         <name lang="ru">Строительство</name>
         <name lang="zh">80_楼宇管理</name>
+        <name lang="zh_TW">80_樓宇管理</name>
     </names>
 </qet-directory>

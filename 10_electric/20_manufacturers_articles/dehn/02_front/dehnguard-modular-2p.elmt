@@ -6,6 +6,7 @@
         <name lang="en">DEHNguard modular (2P)</name>
         <name lang="fr">DEHNguard modular (2P)</name>
         <name lang="zh">德恩防雷模块-2极</name>
+        <name lang="zh_TW">德恩防雷模組-2極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">94xxxx</elementInformation>

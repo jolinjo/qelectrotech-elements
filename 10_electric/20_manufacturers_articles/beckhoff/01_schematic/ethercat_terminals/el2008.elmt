@@ -5,6 +5,7 @@
         <name lang="cs">EL2008 DO8</name>
         <name lang="en">EL2008 DO8</name>
         <name lang="zh">EL2008 数字量输出端子（8通道）</name>
+        <name lang="zh_TW">EL2008 數字量輸出端子（8通道）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

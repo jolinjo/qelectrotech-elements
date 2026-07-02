@@ -11,6 +11,7 @@
         <name lang="nl">Licht sensor</name>
         <name lang="pl">Czujnik natężenia oświetlenia</name>
         <name lang="zh">KNX 传感器 014</name>
+        <name lang="zh_TW">KNX 感測器 014</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

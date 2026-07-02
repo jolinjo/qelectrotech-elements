@@ -15,6 +15,7 @@
         <name lang="pt">Interruptor 3 posições</name>
         <name lang="ru">Переключатель 3-х позиционный</name>
         <name lang="zh">020_三触点开关</name>
+        <name lang="zh_TW">020_三接點開關</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

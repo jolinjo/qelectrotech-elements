@@ -12,6 +12,7 @@
         <name lang="nl">transformator met variabele koppeling</name>
         <name lang="pl">Transformator regulacyjny</name>
         <name lang="zh">带中间抽头的变压器</name>
+        <name lang="zh_TW">帶中間抽頭的變壓器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

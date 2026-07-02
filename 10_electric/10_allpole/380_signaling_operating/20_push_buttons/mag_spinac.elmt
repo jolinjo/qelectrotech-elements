@@ -14,6 +14,7 @@
         <name lang="pt">Paragem de emergência (NC)</name>
         <name lang="ru">Аварийный стоп</name>
         <name lang="zh">磁性开关</name>
+        <name lang="zh_TW">磁性開關</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

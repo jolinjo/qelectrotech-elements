@@ -7,6 +7,7 @@
         <name lang="en">Contact with two makes</name>
         <name lang="fr">Contact à deux fermetures</name>
         <name lang="zh">接线端子08</name>
+        <name lang="zh_TW">接線端子08</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

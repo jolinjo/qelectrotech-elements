@@ -9,6 +9,7 @@
         <name lang="nl">N562/11 basis module (max 4 uitbreidingen)</name>
         <name lang="nl_BE">N562/11 basis module (max 4 uitbreidingen)</name>
         <name lang="zh">n562-11 控制器</name>
+        <name lang="zh_TW">n562-11 控制器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

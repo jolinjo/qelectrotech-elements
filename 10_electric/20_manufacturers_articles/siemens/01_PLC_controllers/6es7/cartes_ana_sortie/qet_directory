@@ -13,5 +13,6 @@
         <name lang="pl">Karty wyjść analogowych</name>
         <name lang="pt">Cartas de saída analógica</name>
         <name lang="zh">模拟量输出模块</name>
+        <name lang="zh_TW">模擬量輸出模組</name>
     </names>
 </qet-directory>

@@ -5,6 +5,7 @@
         <name lang="cs">Elektroměr 45A SGS</name>
         <name lang="fr">Compteur 45A SGS</name>
         <name lang="zh">SGS-45A 计数器</name>
+        <name lang="zh_TW">SGS-45A 計數器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

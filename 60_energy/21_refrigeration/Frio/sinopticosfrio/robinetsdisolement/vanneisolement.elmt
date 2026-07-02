@@ -11,6 +11,7 @@
         <name lang="nl">Isolatieklep</name>
         <name lang="pl">Zawór odcinający</name>
         <name lang="zh">隔离阀</name>
+        <name lang="zh_TW">隔離閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

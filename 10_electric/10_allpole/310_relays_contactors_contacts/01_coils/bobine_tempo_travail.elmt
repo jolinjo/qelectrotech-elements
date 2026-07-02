@@ -16,6 +16,7 @@
         <name lang="pl">Cewka przekaźnika działająca ze zwłoką przy wzbudzeniu</name>
         <name lang="ru">Обмотка</name>
         <name lang="zh">通电延时线圈</name>
+        <name lang="zh_TW">通電延時線圈</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

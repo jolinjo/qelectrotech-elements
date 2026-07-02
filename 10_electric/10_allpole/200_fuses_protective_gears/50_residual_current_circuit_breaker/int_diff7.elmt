@@ -9,6 +9,7 @@
         <name lang="it">Int. magneto-termico diff. 2P</name>
         <name lang="pl">Wyłącznik z wbudowanym modułem różnicowoprądowym</name>
         <name lang="zh">差动开关7</name>
+        <name lang="zh_TW">差動開關7</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

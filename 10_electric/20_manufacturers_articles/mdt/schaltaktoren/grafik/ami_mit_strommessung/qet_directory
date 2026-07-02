@@ -3,5 +3,6 @@
         <name lang="de">AMI (Strommessung)</name>
         <name lang="en">AMI (current measurement)</name>
         <name lang="zh">带电流测量的AMI</name>
+        <name lang="zh_TW">帶電流測量的AMI</name>
     </names>
 </qet-directory>

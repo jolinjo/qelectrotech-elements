@@ -13,6 +13,7 @@
         <name lang="pl">Połączenie 4</name>
         <name lang="ru">Справа налево</name>
         <name lang="zh">左通</name>
+        <name lang="zh_TW">左通</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

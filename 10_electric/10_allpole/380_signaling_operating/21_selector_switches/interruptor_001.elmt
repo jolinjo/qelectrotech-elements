@@ -12,6 +12,7 @@
         <name lang="nl">Sleutelschakelaar 3 pos (NO/NO)</name>
         <name lang="pl">Łącznik obrotowy przełączny, otwarty w pozycji pośredniej, uruchamiany kluczykiem</name>
         <name lang="zh">开关001</name>
+        <name lang="zh_TW">開關001</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

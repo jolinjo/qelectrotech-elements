@@ -13,6 +13,7 @@
         <name lang="nl">Label 3 fasen 400 Volt</name>
         <name lang="pl">Prąd przemienny trójfazowy</name>
         <name lang="zh">三相标签</name>
+        <name lang="zh_TW">三相標籤</name>
     </names>
     <informations>EN 60617: 02-02-07</informations>
     <description>

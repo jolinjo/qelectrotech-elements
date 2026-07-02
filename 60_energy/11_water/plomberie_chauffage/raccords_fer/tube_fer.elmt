@@ -4,6 +4,7 @@
         <name lang="ca">Tub de ferro</name>
         <name lang="fr">Tube fer</name>
         <name lang="zh">铁管</name>
+        <name lang="zh_TW">鐵管</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

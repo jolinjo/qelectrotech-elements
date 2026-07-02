@@ -7,6 +7,7 @@
         <name lang="en">Wiring going downwards</name>
         <name lang="fr">Canalisation descendante</name>
         <name lang="zh">接线端子排2</name>
+        <name lang="zh_TW">接線端子台2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

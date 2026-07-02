@@ -7,6 +7,7 @@
         <name lang="fr">Relais temporisé</name>
         <name lang="hu">Időzítő relé</name>
         <name lang="zh">壳体</name>
+        <name lang="zh_TW">殼體</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

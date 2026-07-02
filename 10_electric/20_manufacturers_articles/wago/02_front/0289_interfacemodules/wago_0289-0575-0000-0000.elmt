@@ -7,6 +7,7 @@
         <name lang="en">289-575</name>
         <name lang="fr">289-575</name>
         <name lang="zh">Wago 0289-0575 接口模块</name>
+        <name lang="zh_TW">Wago 0289-0575 介面模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">DSub D-Sub 9 (female) to CAGE-CLAMP</elementInformation>

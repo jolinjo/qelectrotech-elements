@@ -7,6 +7,7 @@
         <name lang="en">858-392 - Relay-Module 4 Changeover DC 110V / AC 250V</name>
         <name lang="fr">858-392</name>
         <name lang="zh">WAGO 0858-0392 继电器模块</name>
+        <name lang="zh_TW">WAGO 0858-0392 繼電器模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">858-392</elementInformation>

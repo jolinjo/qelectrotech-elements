@@ -16,6 +16,7 @@
         <name lang="pt">Contínua &gt; Alterna monofásica</name>
         <name lang="ru">Пост. ток &gt; Однофазный перем. ток</name>
         <name lang="zh">直流-交流1</name>
+        <name lang="zh_TW">直流-交流1</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -6,6 +6,7 @@
         <name lang="en">NE555</name>
         <name lang="pl">Układ scalony NE555</name>
         <name lang="zh">NE555定时器</name>
+        <name lang="zh_TW">NE555定時器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

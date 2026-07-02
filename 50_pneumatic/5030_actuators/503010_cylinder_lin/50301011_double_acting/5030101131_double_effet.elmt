@@ -26,6 +26,7 @@
         <name lang="sr">Двострано дејство + гранична кочница са обе стране + подесива + кочница нормално затворена</name>
         <name lang="tr">Çift etkili + her iki tarafta limit freni + ayarlanabilir + normalde kapalı fren</name>
         <name lang="zh">双作用气缸 5030101131</name>
+        <name lang="zh_TW">雙作用氣缸 5030101131</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

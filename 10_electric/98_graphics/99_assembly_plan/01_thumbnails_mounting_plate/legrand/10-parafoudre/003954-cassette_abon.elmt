@@ -5,6 +5,7 @@
         <name lang="cs">003954 - Náhradní kazeta svodiče přepětí</name>
         <name lang="fr">003954 - Cassette parafoudre - Abonné</name>
         <name lang="zh">003954-用户盒</name>
+        <name lang="zh_TW">003954-使用者盒</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Cassette de remplacement pour parafoudre réferences 003951 et 003953</elementInformation>

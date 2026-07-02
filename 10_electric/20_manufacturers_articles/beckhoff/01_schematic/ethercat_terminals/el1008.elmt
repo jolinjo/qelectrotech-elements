@@ -5,6 +5,7 @@
         <name lang="cs">EL1008 DI8</name>
         <name lang="en">EL1008 DI8</name>
         <name lang="zh">EL1008 数字量输入端子（8通道）</name>
+        <name lang="zh_TW">EL1008 數字量輸入端子（8通道）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

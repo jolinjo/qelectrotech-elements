@@ -9,6 +9,7 @@
         <name lang="es">Grupo de Presión</name>
         <name lang="fr">Groupe de pompe</name>
         <name lang="zh">增压机组</name>
+        <name lang="zh_TW">增壓機組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

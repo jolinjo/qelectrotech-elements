@@ -13,6 +13,7 @@
         <name lang="nl">Lastscheider 4</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="zh">断路器5</name>
+        <name lang="zh_TW">斷路器5</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

@@ -5,6 +5,7 @@
         <name lang="cs">Zásuvka Smart Plug 16A</name>
         <name lang="en">Socket Smart Plug 16A</name>
         <name lang="zh">Qubino智能插头16A</name>
+        <name lang="zh_TW">Qubino智慧插頭16A</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Prise de courant modulaire 16A 2P+T connexion SanVis</elementInformation>

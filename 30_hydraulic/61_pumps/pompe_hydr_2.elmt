@@ -12,6 +12,7 @@
         <name lang="nl">Pomp 2</name>
         <name lang="pl">Pompa hydrauliczna</name>
         <name lang="zh">液压泵2</name>
+        <name lang="zh_TW">液壓泵2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

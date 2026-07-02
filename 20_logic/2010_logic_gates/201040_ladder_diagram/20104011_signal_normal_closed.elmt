@@ -25,6 +25,7 @@
         <name lang="sr">сигнал нормално затворен</name>
         <name lang="tr">sinyal normal kapalı</name>
         <name lang="zh">常闭信号</name>
+        <name lang="zh_TW">常閉訊號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

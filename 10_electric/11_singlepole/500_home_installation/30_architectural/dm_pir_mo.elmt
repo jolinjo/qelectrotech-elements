@@ -9,6 +9,7 @@
         <name lang="it">Sensore a doppia tesnologia</name>
         <name lang="pl">Czujnik ruchu na podczerwień</name>
         <name lang="zh">被动红外移动探测器</name>
+        <name lang="zh_TW">被動紅外移動探測器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

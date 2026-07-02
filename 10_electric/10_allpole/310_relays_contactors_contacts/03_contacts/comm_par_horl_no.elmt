@@ -12,6 +12,7 @@
         <name lang="nl">Klok contact (NO)</name>
         <name lang="pl">Zestyk zwierny zegara sterującego</name>
         <name lang="zh">水平并联常开触点</name>
+        <name lang="zh_TW">水平並聯常開接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

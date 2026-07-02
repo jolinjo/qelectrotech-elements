@@ -5,6 +5,7 @@
         <name lang="cs">Yucel_4Ah</name>
         <name lang="fr">Yucel_4Ah</name>
         <name lang="zh">yucel-4ah</name>
+        <name lang="zh_TW">yucel-4ah</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Batterie 4Ah</elementInformation>

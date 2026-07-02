@@ -14,6 +14,7 @@
         <name lang="pt">Motor trifásico</name>
         <name lang="ru">Однофазный эл. мотор</name>
         <name lang="zh">无刷电动机</name>
+        <name lang="zh_TW">無刷電動機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

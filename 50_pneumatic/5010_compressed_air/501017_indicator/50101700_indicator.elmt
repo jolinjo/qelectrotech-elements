@@ -26,6 +26,7 @@
         <name lang="sr">Манометар</name>
         <name lang="tr">Manometre</name>
         <name lang="zh">50101700_指示器</name>
+        <name lang="zh_TW">50101700_指示器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

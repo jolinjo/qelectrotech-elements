@@ -6,6 +6,7 @@
         <name lang="en">24V DC supply one phase</name>
         <name lang="hu">24V DC tápegység 1 fázis</name>
         <name lang="zh">单相AC-DC电源</name>
+        <name lang="zh_TW">單相AC-DC電源</name>
     </names>
     <description>
         <rect x="-25" y="-30" width="90" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>

@@ -7,6 +7,7 @@
         <name lang="en">750-871</name>
         <name lang="fr">750-871</name>
         <name lang="zh">WAGO 750-871 控制器模块</name>
+        <name lang="zh_TW">WAGO 750-871 控制器模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Ethernet Controller</elementInformation>

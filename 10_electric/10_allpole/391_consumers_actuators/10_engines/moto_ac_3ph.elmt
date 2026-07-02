@@ -5,6 +5,7 @@
         <name lang="de">Drehstrommotor</name>
         <name lang="en">AC MOTOR 3-Phases</name>
         <name lang="zh">三相交流电动机</name>
+        <name lang="zh_TW">三相交流電動機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

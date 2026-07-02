@@ -13,5 +13,6 @@
         <name lang="pl">Zasilacze awaryjne</name>
         <name lang="ru">Источники бесперебойного питания</name>
         <name lang="zh">40_不间断电源</name>
+        <name lang="zh_TW">40_不間斷電源</name>
     </names>
 </qet-directory>

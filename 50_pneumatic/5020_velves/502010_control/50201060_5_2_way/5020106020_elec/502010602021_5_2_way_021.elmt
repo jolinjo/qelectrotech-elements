@@ -26,6 +26,7 @@
         <name lang="sr">5/2e [elec_pneu]-[airspring]</name>
         <name lang="tr">5/2e [elec_pneu]-[airspring]</name>
         <name lang="zh">5/2通电磁阀021</name>
+        <name lang="zh_TW">5/2通電磁閥021</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

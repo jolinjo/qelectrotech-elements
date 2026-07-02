@@ -14,6 +14,7 @@
         <name lang="pl">750-8001</name>
         <name lang="pt">750-8001</name>
         <name lang="zh">WAGO 0750-8001 控制器</name>
+        <name lang="zh_TW">WAGO 0750-8001 控制器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Basic Controller 100 2xEth 2 x Ethernet</elementInformation>

@@ -16,5 +16,6 @@
         <name lang="pt">Disjuntores</name>
         <name lang="ru">Выключатели</name>
         <name lang="zh">11_断路器</name>
+        <name lang="zh_TW">11_斷路器</name>
     </names>
 </qet-directory>

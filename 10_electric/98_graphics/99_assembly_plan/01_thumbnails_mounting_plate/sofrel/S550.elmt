@@ -13,6 +13,7 @@
         <name lang="pl">Lokalna jednostka telemetryczna S550</name>
         <name lang="pt">Unidade de telemetria S550</name>
         <name lang="zh">S550控制器</name>
+        <name lang="zh_TW">S550控制器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

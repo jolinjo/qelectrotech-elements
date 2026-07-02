@@ -14,6 +14,7 @@
         <name lang="pl">750-8204</name>
         <name lang="pt">750-8204</name>
         <name lang="zh">WAGO 0750-8204 继电器输出模块</name>
+        <name lang="zh_TW">WAGO 0750-8204 繼電器輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">PFC200 CS 2ETH RS CAN</elementInformation>

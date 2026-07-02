@@ -10,6 +10,7 @@
         <name lang="nl">LRD</name>
         <name lang="pl">LRD</name>
         <name lang="zh">LRD热继电器</name>
+        <name lang="zh_TW">LRD熱繼電器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider</elementInformation>

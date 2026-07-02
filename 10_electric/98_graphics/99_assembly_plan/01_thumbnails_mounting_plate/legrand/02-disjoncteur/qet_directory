@@ -3,5 +3,6 @@
         <name lang="cs">Jističe</name>
         <name lang="fr">Disjoncteur</name>
         <name lang="zh">02-断路器</name>
+        <name lang="zh_TW">02-斷路器</name>
     </names>
 </qet-directory>

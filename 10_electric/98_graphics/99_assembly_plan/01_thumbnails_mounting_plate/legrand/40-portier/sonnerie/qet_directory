@@ -3,5 +3,6 @@
         <name lang="cs">Alarm</name>
         <name lang="fr">Sonnerie</name>
         <name lang="zh">门铃</name>
+        <name lang="zh_TW">門鈴</name>
     </names>
 </qet-directory>

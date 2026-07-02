@@ -8,6 +8,7 @@
         <name lang="fr">Varheuremètre,
 Compteur d'énergie réactive</name>
         <name lang="zh">端子排15</name>
+        <name lang="zh_TW">端子台15</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

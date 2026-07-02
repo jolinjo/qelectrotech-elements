@@ -12,6 +12,7 @@
         <name lang="nl">Noodstop sleutelreset (NC)</name>
         <name lang="pl">Łącznik przyciskowy (przycisk bezpieczeństwa)</name>
         <name lang="zh">急停按钮（钥匙解锁）</name>
+        <name lang="zh_TW">急停按鈕（鑰匙解鎖）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

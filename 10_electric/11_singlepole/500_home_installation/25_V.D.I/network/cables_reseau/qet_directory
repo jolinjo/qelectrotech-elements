@@ -5,5 +5,6 @@
         <name lang="en">Network Cables</name>
         <name lang="fr">Câbles réseau</name>
         <name lang="zh">网络电缆</name>
+        <name lang="zh_TW">網路電纜</name>
     </names>
 </qet-directory>

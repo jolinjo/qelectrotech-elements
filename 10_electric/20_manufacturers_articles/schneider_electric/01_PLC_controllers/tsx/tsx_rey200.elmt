@@ -13,6 +13,7 @@
         <name lang="pl">tsx_rey200</name>
         <name lang="pt">tsx_rey200</name>
         <name lang="zh">TSX REY 200 继电器输出模块</name>
+        <name lang="zh_TW">TSX REY 200 繼電器輸出模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

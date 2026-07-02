@@ -10,6 +10,7 @@
         <name lang="it">Azionato da fusibile NC</name>
         <name lang="pl">Bezpiecznik wybijakowy z odzielnym zestykiem sygnalizacyjnym</name>
         <name lang="zh">熔断器常闭从属触点</name>
+        <name lang="zh_TW">熔斷器常閉從屬接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

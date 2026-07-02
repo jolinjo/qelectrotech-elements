@@ -12,5 +12,6 @@
         <name lang="pl">Hamulce</name>
         <name lang="ru">Тормоза</name>
         <name lang="zh">制动器</name>
+        <name lang="zh_TW">制動器</name>
     </names>
 </qet-directory>

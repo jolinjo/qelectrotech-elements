@@ -12,6 +12,7 @@
         <name lang="nl">Autotransformator regelbaar (Variac)</name>
         <name lang="pl">Autotransformator regulacyjny (forma 2)</name>
         <name lang="zh">单相可调自耦变压器2</name>
+        <name lang="zh_TW">單相可調自耦變壓器2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

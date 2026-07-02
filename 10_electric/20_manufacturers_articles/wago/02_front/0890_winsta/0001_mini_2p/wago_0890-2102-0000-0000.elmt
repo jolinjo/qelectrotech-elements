@@ -4,6 +4,7 @@
         <name lang="de">890-2102 Winsta MINI Kodierung I 2-pol. Buchse</name>
         <name lang="en">890-2102 Winsta MINI Coding I 2p Socket</name>
         <name lang="zh">WAGO 0890-2102 2线迷你型WINSTA接插件</name>
+        <name lang="zh_TW">WAGO 0890-2102 2線迷你型WINSTA接外掛</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">WINSTA MINI</elementInformation>

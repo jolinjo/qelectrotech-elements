@@ -11,6 +11,7 @@
         <name lang="nl">Piezo lektrisch</name>
         <name lang="pl">Piezoelektryczne</name>
         <name lang="zh">压电控制</name>
+        <name lang="zh_TW">壓電控制</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -9,6 +9,7 @@
         <name lang="pt">Lâmpada</name>
         <name lang="ru">Лампа</name>
         <name lang="zh">我的信号</name>
+        <name lang="zh_TW">我的訊號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

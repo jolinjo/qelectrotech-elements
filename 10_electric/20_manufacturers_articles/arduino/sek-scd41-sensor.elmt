@@ -5,6 +5,7 @@
         <name lang="cs">Senzor CO2 SEK-SCD41</name>
         <name lang="en">CO2 Sensor SEK-SCD41</name>
         <name lang="zh">SEK-SCD41传感器</name>
+        <name lang="zh_TW">SEK-SCD41感測器</name>
     </names>
     <informations>Author: KevinarCZ</informations>
     <description>

@@ -13,6 +13,7 @@
         <name lang="pl">omron-cqm1_ad041</name>
         <name lang="pt">omron-cqm1_ad041</name>
         <name lang="zh">欧姆龙CQM1 AD041模拟量输入模块</name>
+        <name lang="zh_TW">歐姆龍CQM1 AD041模擬量輸入模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

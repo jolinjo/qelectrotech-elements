@@ -13,6 +13,7 @@
         <name lang="nl">Titelveld frans</name>
         <name lang="pl">Tabliczka rysunkowa - tytuł</name>
         <name lang="zh">标题标签_明细表</name>
+        <name lang="zh_TW">標題標籤_明細表</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

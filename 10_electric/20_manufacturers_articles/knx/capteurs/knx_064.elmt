@@ -10,6 +10,7 @@
         <name lang="nl">Modulekontakt + Drukknop enkel</name>
         <name lang="pl">Moduł łącznika + przycisk</name>
         <name lang="zh">KNX 传感器 064</name>
+        <name lang="zh_TW">KNX 感測器 064</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

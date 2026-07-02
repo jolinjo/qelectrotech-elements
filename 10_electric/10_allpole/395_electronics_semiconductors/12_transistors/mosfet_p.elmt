@@ -11,6 +11,7 @@
         <name lang="nl">transistor unipolare MOSFET</name>
         <name lang="pl">Tranzystor unipolarny MOSFET</name>
         <name lang="zh">P沟道MOSFET</name>
+        <name lang="zh_TW">P溝道MOSFET</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

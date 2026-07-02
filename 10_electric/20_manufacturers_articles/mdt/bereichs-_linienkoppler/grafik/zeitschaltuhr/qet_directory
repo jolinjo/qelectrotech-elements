@@ -4,5 +4,6 @@
         <name lang="en">Timer</name>
         <name lang="ko">타이머</name>
         <name lang="zh">定时开关</name>
+        <name lang="zh_TW">定時開關</name>
     </names>
 </qet-directory>

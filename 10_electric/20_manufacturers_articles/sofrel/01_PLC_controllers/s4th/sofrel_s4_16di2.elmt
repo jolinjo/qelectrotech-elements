@@ -4,6 +4,7 @@
         <name lang="ca">16DI</name>
         <name lang="fr">16DI</name>
         <name lang="zh">Sofrel S4 16路数字量输入模块2</name>
+        <name lang="zh_TW">Sofrel S4 16路數字量輸入模組2</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Carte d'entrées digitales</elementInformation>

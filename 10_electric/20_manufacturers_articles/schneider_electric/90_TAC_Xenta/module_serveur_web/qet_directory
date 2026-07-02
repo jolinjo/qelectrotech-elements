@@ -12,5 +12,6 @@
         <name lang="nl_BE">Web Server module</name>
         <name lang="pl">Moduły komunikacyjne</name>
         <name lang="zh">Web服务器模块</name>
+        <name lang="zh_TW">Web伺服器模組</name>
     </names>
 </qet-directory>

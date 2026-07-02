@@ -7,6 +7,7 @@
         <name lang="en">789-803 - Push-Button SPST</name>
         <name lang="fr">789-803</name>
         <name lang="zh">万可 0789-0803 安装设备</name>
+        <name lang="zh_TW">萬可 0789-0803 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Taster, einpolig (push button SPST)</elementInformation>

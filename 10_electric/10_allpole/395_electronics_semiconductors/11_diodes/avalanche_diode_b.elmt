@@ -11,6 +11,7 @@
         <name lang="nl">Diode avalanche 2 richting</name>
         <name lang="pl">Dioda lawinowa dwukierunkowa</name>
         <name lang="zh">雪崩二极管B</name>
+        <name lang="zh_TW">雪崩二極體B</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

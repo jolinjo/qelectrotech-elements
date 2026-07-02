@@ -12,6 +12,7 @@
         <name lang="pl">Połączenie 3</name>
         <name lang="ru">Сращивание</name>
         <name lang="zh">拼接</name>
+        <name lang="zh_TW">拼接</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

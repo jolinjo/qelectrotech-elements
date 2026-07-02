@@ -12,6 +12,7 @@
         <name lang="nl">Transformator gescheiden</name>
         <name lang="pl">Transformator</name>
         <name lang="zh">单相变压器2</name>
+        <name lang="zh_TW">單相變壓器2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

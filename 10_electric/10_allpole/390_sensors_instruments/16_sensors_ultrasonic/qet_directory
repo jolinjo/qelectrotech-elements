@@ -13,5 +13,6 @@
         <name lang="pl">Czujniki ultradźwiękowe</name>
         <name lang="ru">Ультразвуковые датчики</name>
         <name lang="zh">超声波传感器</name>
+        <name lang="zh_TW">超聲波感測器</name>
     </names>
 </qet-directory>

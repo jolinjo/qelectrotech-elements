@@ -7,6 +7,7 @@
         <name lang="en">MBN316</name>
         <name lang="fr">MBN316</name>
         <name lang="zh">004_海格_小型断路器_3P</name>
+        <name lang="zh_TW">004_海格_小型斷路器_3P</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Leitungsschutzschalter (LS 3P) B 16A</elementInformation>

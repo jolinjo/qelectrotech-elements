@@ -14,6 +14,7 @@
         <name lang="pl">750-343</name>
         <name lang="pt">750-343</name>
         <name lang="zh">WAGO 0750-0343 耦合器</name>
+        <name lang="zh_TW">WAGO 0750-0343 耦合器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Profibus DP ECO Coupler</elementInformation>

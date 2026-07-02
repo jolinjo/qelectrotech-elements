@@ -7,6 +7,7 @@
         <name lang="en">Two-phase winding, four-wire</name>
         <name lang="fr">Enroulement diphasé, quatre fils</name>
         <name lang="zh">端子标记</name>
+        <name lang="zh_TW">端子標記</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

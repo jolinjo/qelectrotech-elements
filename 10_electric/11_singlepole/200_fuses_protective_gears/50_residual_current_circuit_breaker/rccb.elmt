@@ -14,6 +14,7 @@
         <name lang="pt">Interruptor diferencial</name>
         <name lang="ru">УЗО</name>
         <name lang="zh">剩余电流断路器</name>
+        <name lang="zh_TW">剩餘電流斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

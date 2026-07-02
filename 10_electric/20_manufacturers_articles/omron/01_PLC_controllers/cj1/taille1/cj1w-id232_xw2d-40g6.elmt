@@ -7,6 +7,7 @@
         <name lang="fr">OMRON CJ1W-ID232</name>
         <name lang="hu">OMRON CJ1W-ID232</name>
         <name lang="zh">CJ1W-ID232 带 XW2D-40G6 连接器</name>
+        <name lang="zh_TW">CJ1W-ID232 帶 XW2D-40G6 聯結器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">32 ch input card</elementInformation>

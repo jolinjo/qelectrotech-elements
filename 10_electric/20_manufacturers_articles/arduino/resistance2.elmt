@@ -10,6 +10,7 @@
         <name lang="nl">Weerstand 1W</name>
         <name lang="pl">Rezystor 1W</name>
         <name lang="zh">电阻2</name>
+        <name lang="zh_TW">電阻2</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

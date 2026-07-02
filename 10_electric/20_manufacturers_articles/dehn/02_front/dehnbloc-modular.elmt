@@ -6,6 +6,7 @@
         <name lang="en">DEHNbloc modular</name>
         <name lang="fr">DEHNbloc modular</name>
         <name lang="zh">德恩模块化电涌保护器</name>
+        <name lang="zh_TW">德恩模組化電湧保護器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">DEHNbloc modular</elementInformation>

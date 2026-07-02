@@ -6,6 +6,7 @@
         <name lang="en">Miniatur circuit breaker (over current switch) 3-poles</name>
         <name lang="fr">Disjoncteur courant tripolaire</name>
         <name lang="zh">伊顿40A断路器</name>
+        <name lang="zh_TW">伊頓40A斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

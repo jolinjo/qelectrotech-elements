@@ -5,6 +5,7 @@
         <name lang="cs">7i77_CONFIG</name>
         <name lang="en">7i77_CONFIG</name>
         <name lang="zh">7i77 元件</name>
+        <name lang="zh_TW">7i77 元件</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

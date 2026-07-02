@@ -5,6 +5,7 @@
         <name lang="cs">Telefon</name>
         <name lang="fr">Téléphonie</name>
         <name lang="zh">电话</name>
+        <name lang="zh_TW">電話</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

@@ -3,5 +3,6 @@
         <name lang="de">Schaltaktoren</name>
         <name lang="ko">스위치 액추에이터</name>
         <name lang="zh">开关执行器</name>
+        <name lang="zh_TW">開關執行器</name>
     </names>
 </qet-directory>

@@ -11,5 +11,6 @@
         <name lang="pl">Komputery</name>
         <name lang="ru">Компьютеры</name>
         <name lang="zh">计算机科学</name>
+        <name lang="zh_TW">電腦科學</name>
     </names>
 </qet-directory>

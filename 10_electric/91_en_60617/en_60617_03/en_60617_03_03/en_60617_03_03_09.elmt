@@ -7,6 +7,7 @@
         <name lang="en">Connector, fixed portion of an assembly</name>
         <name lang="fr">Connecteur, partie fixe d'un ensemble</name>
         <name lang="zh">9号元件</name>
+        <name lang="zh_TW">9號元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

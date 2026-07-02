@@ -6,6 +6,7 @@
         <name lang="fr">Chaudière</name>
         <name lang="pl">Kocioł</name>
         <name lang="zh">锅炉</name>
+        <name lang="zh_TW">鍋爐</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

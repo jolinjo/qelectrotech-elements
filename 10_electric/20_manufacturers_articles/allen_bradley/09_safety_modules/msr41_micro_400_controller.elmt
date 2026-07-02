@@ -10,6 +10,7 @@
         <name lang="nl">MSR41 Micro 400 Controller</name>
         <name lang="pl">MSR41 Micro 400 Controller</name>
         <name lang="zh">MSR41 Micro 400 控制器</name>
+        <name lang="zh_TW">MSR41 Micro 400 控制器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

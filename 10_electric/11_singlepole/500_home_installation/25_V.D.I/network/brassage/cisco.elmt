@@ -6,6 +6,7 @@
         <name lang="de">Cisco WIFI Access Point</name>
         <name lang="fr">Borne WIFI</name>
         <name lang="zh">思科设备</name>
+        <name lang="zh_TW">思科裝置</name>
     </names>
     <informations>S.DEFFAUX</informations>
     <description>

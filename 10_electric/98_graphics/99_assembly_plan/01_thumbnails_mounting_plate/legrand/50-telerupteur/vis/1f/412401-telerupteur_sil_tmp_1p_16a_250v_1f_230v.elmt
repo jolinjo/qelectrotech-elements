@@ -5,6 +5,7 @@
         <name lang="cs">412401 - Časové impulzní relé 1P 16A 250V - 1F 230V</name>
         <name lang="fr">412401 - Télérupteur silencieux temporisé 1P 16A 250V - 1F 230V</name>
         <name lang="zh">412401-静音脉冲继电器_临时_1极_16A_250V_1常开_230V</name>
+        <name lang="zh_TW">412401-靜音脈衝繼電器_臨時_1極_16A_250V_1常開_230V</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Télérupteur CX³ silencieux temporisé avec bornes à vis 1P 16A 250V~ contact 1F - tension commande 230V~ - 1 module</elementInformation>

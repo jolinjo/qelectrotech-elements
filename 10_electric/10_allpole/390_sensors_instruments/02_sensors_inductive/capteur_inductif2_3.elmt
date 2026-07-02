@@ -14,6 +14,7 @@
         <name lang="nl_BE">Induktiver Sensor 3-Leiter</name>
         <name lang="pl">Czujnik indukcyjny trójprzewodowy, zwierny</name>
         <name lang="zh">电感式传感器2线3线</name>
+        <name lang="zh_TW">電感式感測器2線3線</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

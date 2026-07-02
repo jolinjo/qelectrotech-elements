@@ -12,6 +12,7 @@
         <name lang="nl">Bedrijfsurenteller</name>
         <name lang="pl">Licznik godzin</name>
         <name lang="zh">计时器</name>
+        <name lang="zh_TW">計時器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

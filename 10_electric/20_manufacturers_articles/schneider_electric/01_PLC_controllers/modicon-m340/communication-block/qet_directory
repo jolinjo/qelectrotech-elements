@@ -4,5 +4,6 @@
         <name lang="en">Communication block</name>
         <name lang="ko">통신 블록</name>
         <name lang="zh">通信模块</name>
+        <name lang="zh_TW">通訊模組</name>
     </names>
 </qet-directory>

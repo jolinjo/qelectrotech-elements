@@ -7,6 +7,7 @@
         <name lang="en">852-1816/010-000</name>
         <name lang="fr">852-1816/010-000</name>
         <name lang="zh">WAGO 0852-1816 网络终端模块（带10位）</name>
+        <name lang="zh_TW">WAGO 0852-1816 網路終端模組（帶10位）</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Lean-Managed-Switch, 16 Ports 1000BASE-T</elementInformation>

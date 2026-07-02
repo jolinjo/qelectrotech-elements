@@ -5,6 +5,7 @@
         <name lang="cs">Ventilátor</name>
         <name lang="fr">Hotte</name>
         <name lang="zh">抽油烟机(电磁兼容)</name>
+        <name lang="zh_TW">抽油煙機(電磁相容)</name>
     </names>
     <informations>cbh41</informations>
     <description>

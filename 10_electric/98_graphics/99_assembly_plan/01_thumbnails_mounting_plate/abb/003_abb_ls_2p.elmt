@@ -7,6 +7,7 @@
         <name lang="en">S202</name>
         <name lang="fr">S202</name>
         <name lang="zh">003_abb_断路器_2极</name>
+        <name lang="zh_TW">003_abb_斷路器_2極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Leitungsschutzschalter (LS 2P)</elementInformation>

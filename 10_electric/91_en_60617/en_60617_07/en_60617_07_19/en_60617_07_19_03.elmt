@@ -9,6 +9,7 @@ reagující na tuhý materiál</name>
         <name lang="fr">Détecteur capacitif de proximité fonctionnant à
 l'approche d'un matériau solide</name>
         <name lang="zh">接线端子03</name>
+        <name lang="zh_TW">接線端子03</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

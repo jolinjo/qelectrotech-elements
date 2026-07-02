@@ -6,6 +6,7 @@
         <name lang="es">Válvula termostática</name>
         <name lang="fr">Vanne thermostatique</name>
         <name lang="zh">恒温阀</name>
+        <name lang="zh_TW">恆溫閥</name>
     </names>
     <informations>24v et anti-bélier</informations>
     <description>

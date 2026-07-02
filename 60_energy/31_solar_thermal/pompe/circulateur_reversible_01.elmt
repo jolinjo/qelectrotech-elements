@@ -12,6 +12,7 @@
         <name lang="nl">Pomp circulator 2 zijdig</name>
         <name lang="pl">Pompa cyrkulacyjna</name>
         <name lang="zh">可逆循环泵_01</name>
+        <name lang="zh_TW">可逆迴圈泵_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -5,6 +5,7 @@
         <name lang="cs">Vývod 1f</name>
         <name lang="fr">Cadre vide</name>
         <name lang="zh">单极框架</name>
+        <name lang="zh_TW">單極框架</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

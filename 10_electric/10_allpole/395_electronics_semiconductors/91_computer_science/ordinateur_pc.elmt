@@ -10,6 +10,7 @@
         <name lang="nl">Computer PC</name>
         <name lang="pl">Komputer PC</name>
         <name lang="zh">个人计算机</name>
+        <name lang="zh_TW">個人計算機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

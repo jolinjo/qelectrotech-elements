@@ -6,6 +6,7 @@
         <name lang="en">PILZ S30 : inputs and outputs</name>
         <name lang="fr">PILZ S30 : entrées et sorties</name>
         <name lang="zh">Pilz S30 输入输出模块</name>
+        <name lang="zh_TW">Pilz S30 輸入輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Pilz</elementInformation>

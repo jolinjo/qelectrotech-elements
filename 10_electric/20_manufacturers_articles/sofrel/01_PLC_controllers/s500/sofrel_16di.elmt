@@ -5,6 +5,7 @@
         <name lang="cs">Karta 16 DI</name>
         <name lang="fr">Carte 16 DI</name>
         <name lang="zh">Sofrel 16DI数字量输入模块</name>
+        <name lang="zh_TW">Sofrel 16DI數字量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Carte d'entrées digitale</elementInformation>

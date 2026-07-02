@@ -5,5 +5,6 @@
         <name lang="en">Sinamics drives</name>
         <name lang="ko">Sinamics 드라이브</name>
         <name lang="zh">23_SINAMICS 驱动器</name>
+        <name lang="zh_TW">23_SINAMICS 驅動器</name>
     </names>
 </qet-directory>

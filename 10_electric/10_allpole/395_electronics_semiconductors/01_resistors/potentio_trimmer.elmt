@@ -11,6 +11,7 @@
         <name lang="pl">Rezystor regulacyjny</name>
         <name lang="ro">Potențiometru trimer</name>
         <name lang="zh">微调电位器</name>
+        <name lang="zh_TW">微調電位器</name>
     </names>
     <informations>Author:titus
 titus0818@yahoo.com</informations>

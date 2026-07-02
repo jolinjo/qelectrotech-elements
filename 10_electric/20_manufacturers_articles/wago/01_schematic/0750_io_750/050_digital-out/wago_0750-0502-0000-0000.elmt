@@ -13,6 +13,7 @@
         <name lang="pl">750-502</name>
         <name lang="pt">750-502</name>
         <name lang="zh">WAGO 0750-0502 数字输入模块</name>
+        <name lang="zh_TW">WAGO 0750-0502 數字輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DO 24V DC</elementInformation>

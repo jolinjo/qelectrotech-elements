@@ -6,5 +6,6 @@
         <name lang="fr">u-remote</name>
         <name lang="ko">u-remote</name>
         <name lang="zh">远程I/O模块</name>
+        <name lang="zh_TW">遠端I/O模組</name>
     </names>
 </qet-directory>

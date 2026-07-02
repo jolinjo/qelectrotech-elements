@@ -25,6 +25,7 @@
         <name lang="sr">синхронизација</name>
         <name lang="tr">senkronizasyon</name>
         <name lang="zh">同步</name>
+        <name lang="zh_TW">同步</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -13,6 +13,7 @@
         <name lang="nl">Condensator variabel</name>
         <name lang="pl">Kondensator regulacyjny</name>
         <name lang="zh">可调电容器</name>
+        <name lang="zh_TW">可調電容器</name>
     </names>
     <informations>EN 60617: 04-02-07</informations>
     <description>

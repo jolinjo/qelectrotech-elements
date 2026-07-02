@@ -5,6 +5,7 @@
         <name lang="cs">Relé v patici 2p</name>
         <name lang="fr">Relais 2 poles</name>
         <name lang="zh">2极继电器</name>
+        <name lang="zh_TW">2極繼電器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Finder</elementInformation>

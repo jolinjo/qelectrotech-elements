@@ -15,6 +15,7 @@
         <name lang="pt">Transformador trifásico</name>
         <name lang="ru">Трёхфазный трансформатор</name>
         <name lang="zh">三绕组变压器</name>
+        <name lang="zh_TW">三繞組變壓器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

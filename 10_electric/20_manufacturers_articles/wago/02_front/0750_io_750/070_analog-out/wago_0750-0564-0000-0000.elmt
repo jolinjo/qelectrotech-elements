@@ -7,6 +7,7 @@
         <name lang="en">750-564</name>
         <name lang="fr">750-564</name>
         <name lang="zh">WAGO 750-564 模拟量输出模块 0-10V 带诊断</name>
+        <name lang="zh_TW">WAGO 750-564 模擬量輸出模組 0-10V 帶診斷</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">4AO, Voltage/Current</elementInformation>

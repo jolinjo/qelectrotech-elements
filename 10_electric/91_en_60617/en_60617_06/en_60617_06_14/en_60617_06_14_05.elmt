@@ -8,6 +8,7 @@ stejnosměrného proudu na střídavý</name>
         <name lang="en">Inverter</name>
         <name lang="fr">Onduleur</name>
         <name lang="zh">测试端子</name>
+        <name lang="zh_TW">測試端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

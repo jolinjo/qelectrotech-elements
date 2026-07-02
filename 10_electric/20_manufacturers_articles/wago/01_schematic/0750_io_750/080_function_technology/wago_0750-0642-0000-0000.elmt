@@ -7,6 +7,7 @@
         <name lang="en">750-642</name>
         <name lang="fr">750-642</name>
         <name lang="zh">WAGO 750-0642 模拟量输出模块</name>
+        <name lang="zh_TW">WAGO 750-0642 模擬量輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RF-Receiver EnOcean</elementInformation>

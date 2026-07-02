@@ -7,6 +7,7 @@
         <name lang="en">GD213A - Plastic control panel Gamma+ 13m - 2 rows</name>
         <name lang="fr">GD213A - Coffret Gamma+ 13m - 2 rangées</name>
         <name lang="zh">gd213a-gamma_13_2排配电箱</name>
+        <name lang="zh_TW">gd213a-gamma_13_2排配電箱</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Coffret GAMMA+ 13 modules 2 rangées</elementInformation>

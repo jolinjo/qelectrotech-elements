@@ -12,6 +12,7 @@
         <name lang="nl">Commentaar</name>
         <name lang="pl">Szczegóły elementu</name>
         <name lang="zh">缩放3</name>
+        <name lang="zh_TW">縮放3</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

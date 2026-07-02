@@ -13,6 +13,7 @@
         <name lang="nl">Hoek 90</name>
         <name lang="pl">Kolanko 90</name>
         <name lang="zh">90度弯头</name>
+        <name lang="zh_TW">90度彎頭</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -13,6 +13,7 @@ pour transistors à effet de champ à grille solé
 - canal de type P avec substrat de type N,
 figuré pour un dispositif à enrichissement</name>
         <name lang="zh">端子条</name>
+        <name lang="zh_TW">端子條</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

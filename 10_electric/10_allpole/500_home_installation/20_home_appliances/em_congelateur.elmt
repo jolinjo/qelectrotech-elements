@@ -5,6 +5,7 @@
         <name lang="cs">Mrazák</name>
         <name lang="fr">Congélateur</name>
         <name lang="zh">冰柜(电磁兼容)</name>
+        <name lang="zh_TW">冰櫃(電磁相容)</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

@@ -5,6 +5,7 @@
         <name lang="cs">X-010V</name>
         <name lang="fr">X-010V</name>
         <name lang="zh">X-010V 0-10V模拟量输出模块</name>
+        <name lang="zh_TW">X-010V 0-10V模擬量輸出模組</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

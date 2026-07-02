@@ -3,5 +3,6 @@
         <name lang="de">AZI (Wirkleistungszähler)</name>
         <name lang="en">AZI (active power meter)</name>
         <name lang="zh">带功率计的AZI</name>
+        <name lang="zh_TW">帶功率計的AZI</name>
     </names>
 </qet-directory>

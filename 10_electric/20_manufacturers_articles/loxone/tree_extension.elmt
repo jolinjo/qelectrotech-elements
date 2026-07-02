@@ -4,6 +4,7 @@
         <name lang="ca">Extensió de l'arbre</name>
         <name lang="en">Tree Extension</name>
         <name lang="zh">树形扩展模块</name>
+        <name lang="zh_TW">樹形擴充套件模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Tree Extension</elementInformation>

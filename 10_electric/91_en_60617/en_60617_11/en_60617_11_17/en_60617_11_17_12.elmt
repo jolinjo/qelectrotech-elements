@@ -7,6 +7,7 @@
         <name lang="en">Expansion unit for conductors</name>
         <name lang="fr">Élément de dilatation pour conducteurs</name>
         <name lang="zh">接线端子排12</name>
+        <name lang="zh_TW">接線端子台12</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

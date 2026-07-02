@@ -13,6 +13,7 @@
         <name lang="nl_BE">2789-9090</name>
         <name lang="pl">2789-9090</name>
         <name lang="zh">WAGO 2789-9090 电源模块</name>
+        <name lang="zh_TW">WAGO 2789-9090 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Pro 2 Display-Module</elementInformation>

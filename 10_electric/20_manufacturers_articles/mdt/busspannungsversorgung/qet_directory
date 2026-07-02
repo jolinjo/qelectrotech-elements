@@ -3,5 +3,6 @@
         <name lang="de">Busspannungsversorgung</name>
         <name lang="ko">버스 전원 공급 장치</name>
         <name lang="zh">总线电源</name>
+        <name lang="zh_TW">匯流排電源</name>
     </names>
 </qet-directory>

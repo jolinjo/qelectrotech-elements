@@ -13,6 +13,7 @@
         <name lang="nl">Inductief 3 (NC)</name>
         <name lang="pl">Czujnik indukcyjny trójprzewodowy, rozwierny</name>
         <name lang="zh">电感式传感器常闭3线</name>
+        <name lang="zh_TW">電感式感測器常閉3線</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

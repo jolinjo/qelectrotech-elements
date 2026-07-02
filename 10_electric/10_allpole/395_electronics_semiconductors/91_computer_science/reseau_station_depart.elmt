@@ -12,6 +12,7 @@
         <name lang="nl">Netwerk Station eerste</name>
         <name lang="pl">Stacja główna</name>
         <name lang="zh">网络站起点</name>
+        <name lang="zh_TW">網路站起點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

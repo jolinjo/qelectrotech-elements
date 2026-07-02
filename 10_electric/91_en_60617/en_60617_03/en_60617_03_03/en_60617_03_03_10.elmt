@@ -7,6 +7,7 @@
         <name lang="en">Connector, movable portion of an assembly</name>
         <name lang="fr">Connecteur, partie mobile d'un ensemble</name>
         <name lang="zh">10号元件</name>
+        <name lang="zh_TW">10號元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -4,5 +4,6 @@
         <name lang="fr">Contrôleur Servo AC</name>
         <name lang="ko">AC 서보 시스템</name>
         <name lang="zh">伺服驱动器</name>
+        <name lang="zh_TW">伺服驅動器</name>
     </names>
 </qet-directory>

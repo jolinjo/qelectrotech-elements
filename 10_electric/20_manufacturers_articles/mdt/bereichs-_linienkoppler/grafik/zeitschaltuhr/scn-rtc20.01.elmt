@@ -5,6 +5,7 @@
         <name lang="de">SCN-RTC20.01</name>
         <name lang="en">SCN-RTC20.01</name>
         <name lang="zh">SCN-RTC20.01 定时开关元件</name>
+        <name lang="zh_TW">SCN-RTC20.01 定時開關元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Schaltuhr 20 Kanal</elementInformation>

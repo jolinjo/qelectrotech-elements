@@ -14,6 +14,7 @@
         <name lang="pl">Karta wejść CD12</name>
         <name lang="pt">Carta de entradas CD12</name>
         <name lang="zh">CD12输入卡</name>
+        <name lang="zh_TW">CD12輸入卡</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

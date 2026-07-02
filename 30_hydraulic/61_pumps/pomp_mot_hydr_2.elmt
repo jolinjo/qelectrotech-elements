@@ -11,6 +11,7 @@
         <name lang="nl">Pomp motor 2</name>
         <name lang="pl">Pompa-silnik hydrauliczny o zmiennym kierunku przepływu, o zmiennej objętości roboczej z odprowadzeniem przecieków, sterowany siłą mięśni, o dwóch kierunkach obrotów</name>
         <name lang="zh">液压泵马达2</name>
+        <name lang="zh_TW">液壓泵馬達2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

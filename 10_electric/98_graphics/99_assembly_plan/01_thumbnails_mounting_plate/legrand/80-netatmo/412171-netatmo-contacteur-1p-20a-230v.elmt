@@ -5,6 +5,7 @@
         <name lang="cs">412171 - Netatmo tichý stykač 1P 20AX 230V</name>
         <name lang="fr">412171 - Netatmo Contacteur silencieux 1P 20AX 230V</name>
         <name lang="zh">412171-网能-接触器-1极-20A-230V</name>
+        <name lang="zh_TW">412171-網能-接觸器-1極-20A-230V</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Contacteur connecté DRIVIA with Netatmo multifonction silencieux 1P 20AX 230V~ 1 module</elementInformation>

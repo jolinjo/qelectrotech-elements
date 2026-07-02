@@ -7,6 +7,7 @@
         <name lang="en">750-597</name>
         <name lang="fr">750-597</name>
         <name lang="zh">WAGO 750-597 模拟量输出模块 4-20mA HART</name>
+        <name lang="zh_TW">WAGO 750-597 模擬量輸出模組 4-20mA HART</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">8AO 0-10V/±10V DC</elementInformation>

@@ -14,6 +14,7 @@
         <name lang="nl">Zekeringscheider 3</name>
         <name lang="pl">Odłącznik bezpiecznikowy</name>
         <name lang="zh">3熔断器隔离开关带中性线</name>
+        <name lang="zh_TW">3熔斷器隔離開關帶中性線</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

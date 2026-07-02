@@ -7,6 +7,7 @@
         <name lang="en">787-1221</name>
         <name lang="fr">787-1221</name>
         <name lang="zh">WAGO 0787-1221 电源模块</name>
+        <name lang="zh_TW">WAGO 0787-1221 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Power-Supply Compact 12V</elementInformation>

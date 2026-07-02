@@ -12,5 +12,6 @@
         <name lang="pl">Rezerwowe źródła zasilania</name>
         <name lang="ru">Генераторы с двигателями</name>
         <name lang="zh">电源单元</name>
+        <name lang="zh_TW">電源單元</name>
     </names>
 </qet-directory>

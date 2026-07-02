@@ -13,5 +13,6 @@
         <name lang="pl">Karty wejść</name>
         <name lang="pt">Cartas de entrada</name>
         <name lang="zh">数字量输入模块</name>
+        <name lang="zh_TW">數字量輸入模組</name>
     </names>
 </qet-directory>

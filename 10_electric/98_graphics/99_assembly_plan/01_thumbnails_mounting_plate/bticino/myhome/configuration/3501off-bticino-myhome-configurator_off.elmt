@@ -6,6 +6,7 @@
         <name lang="en">3501/OFF - Configurator OFF</name>
         <name lang="fr">3501/OFF - Configurateur OFF</name>
         <name lang="zh">3501off-比力诺智能家居配置器_关</name>
+        <name lang="zh_TW">3501off-比力諾智慧家居配置器_關</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">BTicino configurator OFF</elementInformation>

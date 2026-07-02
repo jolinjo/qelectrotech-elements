@@ -13,6 +13,7 @@
         <name lang="nl">Diameter</name>
         <name lang="pl">Średnica</name>
         <name lang="zh">直径01</name>
+        <name lang="zh_TW">直徑01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

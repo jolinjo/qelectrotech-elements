@@ -8,6 +8,7 @@
         <name lang="fr">pic16f84</name>
         <name lang="ro">pic16f84</name>
         <name lang="zh">PIC16F84微控制器</name>
+        <name lang="zh_TW">PIC16F84微控制器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Pic</elementInformation>

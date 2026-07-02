@@ -6,6 +6,7 @@
         <name lang="de">CDC 748F</name>
         <name lang="fr">CDC 748F</name>
         <name lang="zh">hag_cdc749f</name>
+        <name lang="zh_TW">hag_cdc749f</name>
     </names>
     <kindInformations>
         <kindInformation name="type">power</kindInformation>

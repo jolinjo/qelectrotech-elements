@@ -13,6 +13,7 @@
         <name lang="nl">keuzeschakelaar 2 pos (NO)</name>
         <name lang="pl">Łącznik obrotowy napędzany kluczykiem</name>
         <name lang="zh">两位固定转换开关</name>
+        <name lang="zh_TW">兩位固定轉換開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

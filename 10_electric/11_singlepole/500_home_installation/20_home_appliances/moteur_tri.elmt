@@ -5,6 +5,7 @@
         <name lang="cs">Motor 3f</name>
         <name lang="fr">Moteur tri</name>
         <name lang="zh">三相电机</name>
+        <name lang="zh_TW">三相電機</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

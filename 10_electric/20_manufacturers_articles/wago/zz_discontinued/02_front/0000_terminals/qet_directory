@@ -12,5 +12,6 @@
         <name lang="pl">Terminals</name>
         <name lang="ru">Terminals</name>
         <name lang="zh">0000_接线端子</name>
+        <name lang="zh_TW">0000_接線端子</name>
     </names>
 </qet-directory>

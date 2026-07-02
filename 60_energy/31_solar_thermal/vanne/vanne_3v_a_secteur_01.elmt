@@ -11,6 +11,7 @@
         <name lang="nl">klep 3 sector</name>
         <name lang="pl">Zawór trójdrożny</name>
         <name lang="zh">扇形三通阀01</name>
+        <name lang="zh_TW">扇形三通閥01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

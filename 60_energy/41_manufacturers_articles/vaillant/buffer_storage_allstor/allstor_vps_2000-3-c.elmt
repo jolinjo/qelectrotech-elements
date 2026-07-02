@@ -10,6 +10,7 @@
         <name lang="nl">Buffervat allSTOR VPS 2000/3 - C</name>
         <name lang="pl">Buffervat allSTOR VPS 2000/3 - C</name>
         <name lang="zh">Allstor VPS 2000-3-C 缓冲水箱</name>
+        <name lang="zh_TW">Allstor VPS 2000-3-C 緩衝水箱</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">VPS 2000/3 - c</elementInformation>

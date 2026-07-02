@@ -7,6 +7,7 @@
         <name lang="en">709-169 Profile support for 709-156</name>
         <name lang="fr">709-169 Support profilé pour 709-156</name>
         <name lang="zh">万可 0709-0169-0000-0000 元件</name>
+        <name lang="zh_TW">萬可 0709-0169-0000-0000 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">709-169</elementInformation>

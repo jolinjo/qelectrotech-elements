@@ -12,6 +12,7 @@
         <name lang="nl_BE">X-8R</name>
         <name lang="pl">X-8R</name>
         <name lang="zh">GCE X-8R 8路继电器输出模块</name>
+        <name lang="zh_TW">GCE X-8R 8路繼電器輸出模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

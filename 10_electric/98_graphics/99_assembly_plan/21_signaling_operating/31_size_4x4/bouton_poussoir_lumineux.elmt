@@ -12,6 +12,7 @@
         <name lang="nl">Drukknop lamp</name>
         <name lang="pl">Przycisk podświetlony</name>
         <name lang="zh">发光按钮</name>
+        <name lang="zh_TW">發光按鈕</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

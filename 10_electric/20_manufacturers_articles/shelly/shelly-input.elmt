@@ -5,6 +5,7 @@
         <name lang="de">Shelly Schalter Eingang</name>
         <name lang="en">Shelly switch input</name>
         <name lang="zh">Shelly输入</name>
+        <name lang="zh_TW">Shelly輸入</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

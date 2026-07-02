@@ -7,6 +7,7 @@
         <name lang="en">UR20-16AUX-GND-O</name>
         <name lang="fr">UR20-16AUX-GND-O</name>
         <name lang="zh">UR20-16AUX-GND-O 辅助电源接地输出模块</name>
+        <name lang="zh_TW">UR20-16AUX-GND-O 輔助電源接地輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">UR20-16AUX-GND-O</elementInformation>

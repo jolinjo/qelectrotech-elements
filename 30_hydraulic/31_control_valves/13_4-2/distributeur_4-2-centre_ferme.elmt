@@ -10,6 +10,7 @@
         <name lang="nl">gesloten, P -&gt; B A -&gt; T 4-2</name>
         <name lang="pl">Zawór sterujący zamknięty w pozycji środkowej 4/2</name>
         <name lang="zh">4-2换向阀-中位封闭</name>
+        <name lang="zh_TW">4-2換向閥-中位封閉</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -13,6 +13,7 @@
         <name lang="nl">Richting</name>
         <name lang="pl">Kierunek 1</name>
         <name lang="zh">箭头</name>
+        <name lang="zh_TW">箭頭</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

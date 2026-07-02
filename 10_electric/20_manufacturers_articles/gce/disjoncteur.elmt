@@ -11,6 +11,7 @@
         <name lang="nl">Lastscheider 1P+N</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="zh">断路器</name>
+        <name lang="zh_TW">斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

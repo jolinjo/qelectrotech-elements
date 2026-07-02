@@ -11,6 +11,7 @@
         <name lang="nl">Digitaal ingang, 4voudig</name>
         <name lang="pl">Cztery wejście cyfrowe</name>
         <name lang="zh">KNX 传感器 028</name>
+        <name lang="zh_TW">KNX 感測器 028</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

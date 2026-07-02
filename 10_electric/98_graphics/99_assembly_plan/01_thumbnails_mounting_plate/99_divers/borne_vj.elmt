@@ -10,6 +10,7 @@
         <name lang="nl">Basis P2RF 1</name>
         <name lang="pl">Podstawa P2RF 1</name>
         <name lang="zh">VJ端子</name>
+        <name lang="zh_TW">VJ端子</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>

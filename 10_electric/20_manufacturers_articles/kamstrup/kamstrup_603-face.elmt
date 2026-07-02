@@ -5,6 +5,7 @@
         <name lang="cs">Kamstrup 603</name>
         <name lang="fr">Kamstrup 603</name>
         <name lang="zh">卡姆斯特鲁普603面板</name>
+        <name lang="zh_TW">卡姆斯特魯普603面板</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">603</elementInformation>

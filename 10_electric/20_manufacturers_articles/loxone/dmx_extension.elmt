@@ -5,6 +5,7 @@
         <name lang="de">DMX Extension</name>
         <name lang="en">DMX Extension</name>
         <name lang="zh">DMX扩展模块</name>
+        <name lang="zh_TW">DMX擴充套件模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">DMX Extension</elementInformation>

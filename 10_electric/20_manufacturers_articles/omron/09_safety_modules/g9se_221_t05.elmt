@@ -5,6 +5,7 @@
         <name lang="en">Omron G9SE 221 T05</name>
         <name lang="pl">Omron G9SE 221 T05</name>
         <name lang="zh">G9SE-221-T05 安全继电器模块</name>
+        <name lang="zh_TW">G9SE-221-T05 安全繼電器模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">22,5x145</elementInformation>

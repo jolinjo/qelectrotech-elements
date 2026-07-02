@@ -10,6 +10,7 @@
         <name lang="nl">Verlichting</name>
         <name lang="pl">Oświetlenie</name>
         <name lang="zh">照明</name>
+        <name lang="zh_TW">照明</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

@@ -10,6 +10,7 @@
         <name lang="nl">Vlotterklep</name>
         <name lang="pl">Zawór pływakowy</name>
         <name lang="zh">浮球阀</name>
+        <name lang="zh_TW">浮球閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

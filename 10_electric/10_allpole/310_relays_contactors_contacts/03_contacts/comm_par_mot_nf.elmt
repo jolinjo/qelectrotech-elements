@@ -11,6 +11,7 @@
         <name lang="nl">Motor contact (NC)</name>
         <name lang="pl">Zestyk rozwierny sterowany silnikiem</name>
         <name lang="zh">电机并联常闭触点</name>
+        <name lang="zh_TW">電機並聯常閉接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

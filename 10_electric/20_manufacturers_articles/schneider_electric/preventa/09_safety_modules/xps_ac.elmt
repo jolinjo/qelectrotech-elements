@@ -11,6 +11,7 @@
         <name lang="nl">XPS-AC</name>
         <name lang="pl">XPS-AC</name>
         <name lang="zh">XPS AC 安全模块</name>
+        <name lang="zh_TW">XPS AC 安全模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

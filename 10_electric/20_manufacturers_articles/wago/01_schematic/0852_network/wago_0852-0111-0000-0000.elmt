@@ -7,6 +7,7 @@
         <name lang="en">852-111</name>
         <name lang="fr">852-111</name>
         <name lang="zh">WAGO 0852-0111 网络模块</name>
+        <name lang="zh_TW">WAGO 0852-0111 網路模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Industrial ECO-Switch 5-Port 100BASE-TX</elementInformation>

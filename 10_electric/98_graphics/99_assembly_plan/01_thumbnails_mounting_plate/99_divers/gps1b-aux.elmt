@@ -5,6 +5,7 @@
         <name lang="cs">Motorový jistič GPS1B-</name>
         <name lang="fr">GPS1B-</name>
         <name lang="zh">GPS1B辅助</name>
+        <name lang="zh_TW">GPS1B輔助</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

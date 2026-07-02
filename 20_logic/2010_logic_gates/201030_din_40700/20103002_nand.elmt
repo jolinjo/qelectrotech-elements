@@ -26,6 +26,7 @@
         <name lang="sr">И НЕ (NAND)</name>
         <name lang="tr">VE YOK (NAND)</name>
         <name lang="zh">与非门</name>
+        <name lang="zh_TW">與非門</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

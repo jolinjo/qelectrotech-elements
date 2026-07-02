@@ -12,6 +12,7 @@
         <name lang="nl">Afwasmachine</name>
         <name lang="pl">Zmywarka</name>
         <name lang="zh">洗碗机(复数)</name>
+        <name lang="zh_TW">洗碗機(複數)</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

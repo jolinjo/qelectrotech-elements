@@ -13,6 +13,7 @@
         <name lang="nl">2 positie sleutelschakelaar(vergrendelt in stand 2 (NO)</name>
         <name lang="pl">Łącznik obrotowy przełączny, uruchamiany kluczykiem, z kluczykiem wyjmowanym w lewym położeniu</name>
         <name lang="zh">旋转按钮01</name>
+        <name lang="zh_TW">旋轉按鈕01</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

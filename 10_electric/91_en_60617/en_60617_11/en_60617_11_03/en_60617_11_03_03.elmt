@@ -8,6 +8,7 @@ Freileitung</name>
         <name lang="en">Overhead line</name>
         <name lang="fr">Ligne aérienne</name>
         <name lang="zh">接线端子排3</name>
+        <name lang="zh_TW">接線端子台3</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

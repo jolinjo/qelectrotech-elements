@@ -12,6 +12,7 @@
         <name lang="nl">Snelkoppeling</name>
         <name lang="pl">Szybkozłączka bez mechanicznie otwieranych zaworów zwrotnych - rozłączona</name>
         <name lang="zh">快排阀（常开）</name>
+        <name lang="zh_TW">快排閥（常開）</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

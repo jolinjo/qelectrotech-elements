@@ -8,6 +8,7 @@ Kabel</name>
         <name lang="en">Straight-through joint box (single-line representation)</name>
         <name lang="fr">Boîte d'extrémité avec un câble tripolaire</name>
         <name lang="zh">端子排</name>
+        <name lang="zh_TW">端子台</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

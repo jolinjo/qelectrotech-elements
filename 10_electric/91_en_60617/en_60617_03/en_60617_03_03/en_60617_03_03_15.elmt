@@ -7,6 +7,7 @@
         <name lang="en">Plug and socket, coaxial</name>
         <name lang="fr">Fiche coaxiale et prise coaxiale</name>
         <name lang="zh">15号元件</name>
+        <name lang="zh_TW">15號元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

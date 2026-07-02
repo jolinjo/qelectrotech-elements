@@ -7,6 +7,7 @@
         <name lang="en">750-625/000-001</name>
         <name lang="fr">750-625/000-001</name>
         <name lang="zh">wago_0750-0625-0000-0001</name>
+        <name lang="zh_TW">wago_0750-0625-0000-0001</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Supply-Module DC 24 V</elementInformation>

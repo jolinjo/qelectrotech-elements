@@ -5,6 +5,7 @@
         <name lang="cs">7KT5801</name>
         <name lang="en">7KT5801</name>
         <name lang="zh">西门子 7KT5801 电能表</name>
+        <name lang="zh_TW">西門子 7KT5801 電能表</name>
     </names>
     <informations>https://github.com/jonasstein/qelectrotech-symbols
 EN 60617</informations>

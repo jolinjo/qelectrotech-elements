@@ -5,6 +5,7 @@
         <name lang="cs">Externí budova 3f</name>
         <name lang="fr">Bât Ext tétra</name>
         <name lang="zh">室外四极建筑</name>
+        <name lang="zh_TW">室外四極建築</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

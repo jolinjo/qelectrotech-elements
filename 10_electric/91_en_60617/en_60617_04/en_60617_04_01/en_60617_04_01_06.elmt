@@ -9,6 +9,7 @@
         <name lang="fr">Résistance à contact mobile et avec position
 de coupure</name>
         <name lang="zh">直通连接</name>
+        <name lang="zh_TW">直通連線</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

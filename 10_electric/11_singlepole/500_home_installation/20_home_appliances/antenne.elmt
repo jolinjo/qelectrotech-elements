@@ -7,6 +7,7 @@
         <name lang="fr">Antenne</name>
         <name lang="pl">Antena</name>
         <name lang="zh">天线</name>
+        <name lang="zh_TW">天線</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

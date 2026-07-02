@@ -5,6 +5,7 @@
         <name lang="de">AKK-04FC.03</name>
         <name lang="en">AKK-04FC.03</name>
         <name lang="zh">紧凑型开关执行器 04F.03</name>
+        <name lang="zh_TW">緊湊型開關執行器 04F.03</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">coil</kindInformation>

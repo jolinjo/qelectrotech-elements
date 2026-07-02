@@ -5,6 +5,7 @@
         <name lang="cs">406436 - Odpínač s kontrolkou 400V 20A</name>
         <name lang="fr">406436 - Interrupteur-sectionneur 400V 20A à voyant</name>
         <name lang="zh">406436-400V_20A 指示灯元件</name>
+        <name lang="zh_TW">406436-400V_20A 指示燈元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Interrupteur-sectionneur DX³-IS à voyant 2P 400V~ - 20A - 1 module</elementInformation>

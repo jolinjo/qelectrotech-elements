@@ -6,6 +6,7 @@
         <name lang="en">Domae, RCD, 2P</name>
         <name lang="fr">Domae, RCD, 2P</name>
         <name lang="zh">Domae 剩余电流保护器 2P</name>
+        <name lang="zh_TW">Domae 剩餘電流保護器 2P</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RCD 2p</elementInformation>

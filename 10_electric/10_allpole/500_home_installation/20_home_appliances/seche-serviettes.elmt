@@ -6,6 +6,7 @@
         <name lang="fr">Sèche-Serviettes</name>
         <name lang="pl">Chłodziarka</name>
         <name lang="zh">毛巾烘干架</name>
+        <name lang="zh_TW">毛巾烘乾架</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

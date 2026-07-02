@@ -11,6 +11,7 @@
         <name lang="nl">Muur verwarming</name>
         <name lang="pl">Ogrzewanie ścienne</name>
         <name lang="zh">加热墙01</name>
+        <name lang="zh_TW">加熱牆01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

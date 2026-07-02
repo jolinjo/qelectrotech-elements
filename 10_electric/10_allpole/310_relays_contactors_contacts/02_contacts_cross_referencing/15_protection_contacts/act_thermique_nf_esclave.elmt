@@ -12,6 +12,7 @@
         <name lang="nl">Thermisch bediend contact (NC)</name>
         <name lang="pl">Zestyk rozwierny przekaźnika cieplnego</name>
         <name lang="zh">热动常闭从属触点</name>
+        <name lang="zh_TW">熱動常閉從屬接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

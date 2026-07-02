@@ -9,6 +9,7 @@
         <name lang="nl">Geiger Libellium</name>
         <name lang="pl">Licznik geigera Libelium</name>
         <name lang="zh">Arduino盖革计数器</name>
+        <name lang="zh_TW">Arduino蓋革計數器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Compteur Geiger Libelium</elementInformation>

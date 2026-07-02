@@ -10,6 +10,7 @@
         <name lang="nl">Thermometer vertikaal</name>
         <name lang="pl">Termometr</name>
         <name lang="zh">垂直温度计_01</name>
+        <name lang="zh_TW">垂直溫度計_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

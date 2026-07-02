@@ -8,6 +8,7 @@
         <name lang="it">Modulo a diodi pilota</name>
         <name lang="pl">Moduł diodowy</name>
         <name lang="zh">导引线模块</name>
+        <name lang="zh_TW">導引線模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">Module Fil Pilote</elementInformation>

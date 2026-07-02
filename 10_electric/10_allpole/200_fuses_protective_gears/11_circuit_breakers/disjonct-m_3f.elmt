@@ -13,6 +13,7 @@
         <name lang="nl">Lastscheider 3</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="zh">三极断路器</name>
+        <name lang="zh_TW">三極斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

@@ -10,6 +10,7 @@ als Halbleiter</name>
         <name lang="fr">Dispositif de commande à semiconducteur
 avec contact à fermeture à semiconducteur</name>
         <name lang="zh">接线端子04</name>
+        <name lang="zh_TW">接線端子04</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

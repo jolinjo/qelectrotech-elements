@@ -14,5 +14,6 @@
         <name lang="pt">Condensador</name>
         <name lang="ru">Конденсаторы</name>
         <name lang="zh">20_电容器</name>
+        <name lang="zh_TW">20_電容器</name>
     </names>
 </qet-directory>

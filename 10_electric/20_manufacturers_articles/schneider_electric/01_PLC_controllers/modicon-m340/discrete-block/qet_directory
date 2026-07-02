@@ -5,5 +5,6 @@
         <name lang="fr">Carte DI/DO</name>
         <name lang="ko">디지털 블록</name>
         <name lang="zh">离散量模块</name>
+        <name lang="zh_TW">離散量模組</name>
     </names>
 </qet-directory>

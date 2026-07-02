@@ -4,5 +4,6 @@
         <name lang="en">Analog In-/Outputs</name>
         <name lang="ko">아날로그 입력/출력</name>
         <name lang="zh">模拟量</name>
+        <name lang="zh_TW">模擬量</name>
     </names>
 </qet-directory>

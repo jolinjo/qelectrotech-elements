@@ -10,6 +10,7 @@
         <name lang="nl">Mengklep Thermovar</name>
         <name lang="pl">Thermovar</name>
         <name lang="zh">恒温阀</name>
+        <name lang="zh_TW">恆溫閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

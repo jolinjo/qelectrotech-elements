@@ -11,6 +11,7 @@
         <name lang="nl">Opslagtank 500L</name>
         <name lang="pl">Zasobnik 500L</name>
         <name lang="zh">500升储水箱</name>
+        <name lang="zh_TW">500升儲水箱</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

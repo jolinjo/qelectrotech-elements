@@ -5,6 +5,7 @@
         <name lang="cs">413039 - Centrální  multimediální přepínač</name>
         <name lang="fr">413039 - Centrale automatique Gigabit TNT Câble</name>
         <name lang="zh">TNT有线中心</name>
+        <name lang="zh_TW">TNT有線中心</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Centrale automatique Gigabit modulaire télévision TNT câble 8 sorties RJ45 - 12 modules</elementInformation>

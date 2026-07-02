@@ -6,6 +6,7 @@
         <name lang="en">DEHNguard modular (4P)</name>
         <name lang="fr">DEHNguard modular (4P)</name>
         <name lang="zh">德恩防雷模块-4极</name>
+        <name lang="zh_TW">德恩防雷模組-4極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">94xxxx</elementInformation>

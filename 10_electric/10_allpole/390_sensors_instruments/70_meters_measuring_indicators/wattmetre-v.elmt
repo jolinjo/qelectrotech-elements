@@ -15,6 +15,7 @@
         <name lang="pt">Wattímetro vertical</name>
         <name lang="ru">Ватметр (вертикальный)</name>
         <name lang="zh">功率表-垂直</name>
+        <name lang="zh_TW">功率表-垂直</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

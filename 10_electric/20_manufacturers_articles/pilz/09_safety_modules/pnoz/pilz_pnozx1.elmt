@@ -12,6 +12,7 @@
         <name lang="nl">PNOZX1</name>
         <name lang="pl">PNOZ X1</name>
         <name lang="zh">Pilz PNOZ X1 安全继电器</name>
+        <name lang="zh_TW">Pilz PNOZ X1 安全繼電器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Pilz</elementInformation>

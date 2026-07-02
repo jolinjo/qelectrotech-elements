@@ -5,6 +5,7 @@
         <name lang="cs">TC-100</name>
         <name lang="fr">TC-100</name>
         <name lang="zh">TC100 温度控制器</name>
+        <name lang="zh_TW">TC100 溫度控制器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Capteur de température TC-100</elementInformation>

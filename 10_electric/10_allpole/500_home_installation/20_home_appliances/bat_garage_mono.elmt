@@ -7,6 +7,7 @@
         <name lang="en">Garage 1P+N</name>
         <name lang="fr">Garage mono</name>
         <name lang="zh">车库建筑单相</name>
+        <name lang="zh_TW">車庫建築單相</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

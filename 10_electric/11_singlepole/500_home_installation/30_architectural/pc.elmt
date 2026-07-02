@@ -15,6 +15,7 @@
         <name lang="pt">Tomada</name>
         <name lang="ru">Розетка</name>
         <name lang="zh">电源插座</name>
+        <name lang="zh_TW">電源插座</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

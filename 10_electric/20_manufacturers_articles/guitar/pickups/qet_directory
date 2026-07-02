@@ -4,5 +4,6 @@
         <name lang="en">Pickups</name>
         <name lang="ko">픽업</name>
         <name lang="zh">拾音器</name>
+        <name lang="zh_TW">拾音器</name>
     </names>
 </qet-directory>

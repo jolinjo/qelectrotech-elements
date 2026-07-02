@@ -6,6 +6,7 @@
         <name lang="en">F454 - Web Server A/V</name>
         <name lang="fr">F454 - Serveur Web A/V</name>
         <name lang="zh">f454-意大利电信MyHome元件</name>
+        <name lang="zh_TW">f454-義大利電信MyHome元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">BTicino F454</elementInformation>

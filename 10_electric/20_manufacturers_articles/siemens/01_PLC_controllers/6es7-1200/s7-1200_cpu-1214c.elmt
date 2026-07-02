@@ -13,6 +13,7 @@
         <name lang="pl">6ES5 102-8MA02</name>
         <name lang="pt">6ES5 102-8MA02</name>
         <name lang="zh">S7-1200 CPU 1214C</name>
+        <name lang="zh_TW">S7-1200 CPU 1214C</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

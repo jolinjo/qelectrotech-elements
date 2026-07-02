@@ -25,6 +25,7 @@
         <name lang="sr">Контрола температуре компримованог ваздуха</name>
         <name lang="tr">Basınçlı hava sıcaklık kontrolü</name>
         <name lang="zh">处理22</name>
+        <name lang="zh_TW">處理22</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

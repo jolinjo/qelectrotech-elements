@@ -11,6 +11,7 @@
         <name lang="nl">Pompklep</name>
         <name lang="pl">Zawór pompowy</name>
         <name lang="zh">泵止回阀</name>
+        <name lang="zh_TW">泵止回閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -12,6 +12,7 @@
         <name lang="nl">Kruisschakelaar</name>
         <name lang="pl">Łącznik krzyżowy</name>
         <name lang="zh">双控转换开关</name>
+        <name lang="zh_TW">雙控轉換開關</name>
     </names>
     <informations>EN 60617: 11-14-07</informations>
     <description>

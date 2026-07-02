@@ -11,6 +11,7 @@
         <name lang="nl">Klep balans T.A.</name>
         <name lang="pl">Zawór T.A.</name>
         <name lang="zh">TA平衡阀01</name>
+        <name lang="zh_TW">TA平衡閥01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

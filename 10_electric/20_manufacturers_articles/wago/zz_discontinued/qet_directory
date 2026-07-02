@@ -6,5 +6,6 @@
         <name lang="fr">annulé</name>
         <name lang="ko">단종</name>
         <name lang="zh">zz_已停产</name>
+        <name lang="zh_TW">zz_已停產</name>
     </names>
 </qet-directory>

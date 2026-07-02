@@ -25,6 +25,7 @@
         <name lang="sr">Подесите излаз сигнала</name>
         <name lang="tr">Sinyal çıkışını ayarla</name>
         <name lang="zh">信号输出置位</name>
+        <name lang="zh_TW">訊號輸出置位</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

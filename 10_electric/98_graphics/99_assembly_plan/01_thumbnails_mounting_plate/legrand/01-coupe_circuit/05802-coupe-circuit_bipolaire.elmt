@@ -5,6 +5,7 @@
         <name lang="cs">05802 - Pojistkový odpínač 1P+N</name>
         <name lang="fr">05802 - Coupe-circuit bipolaire</name>
         <name lang="zh">双极断路器</name>
+        <name lang="zh_TW">雙極斷路器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Coupe-circuit domestique unipolaire + neutre pour cartouche cylindrique miniature 5x20mm 250V~</elementInformation>

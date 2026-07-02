@@ -7,6 +7,7 @@
         <name lang="en">Twisted connection</name>
         <name lang="fr">Liaison torsadée</name>
         <name lang="zh">端子板标识</name>
+        <name lang="zh_TW">端子板標識</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

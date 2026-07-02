@@ -6,6 +6,7 @@
         <name lang="es">Flujostato</name>
         <name lang="fr">Controleur de débit</name>
         <name lang="zh">流量开关</name>
+        <name lang="zh_TW">流量開關</name>
     </names>
     <informations>Rafael Ferrando.
 Mantenimiento de Instalaciones Térmicas</informations>

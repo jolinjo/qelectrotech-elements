@@ -15,6 +15,7 @@
         <name lang="pt">IPX800</name>
         <name lang="ru">IPX800</name>
         <name lang="zh">IPX800 控制器</name>
+        <name lang="zh_TW">IPX800 控制器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">IPX-800 V3</elementInformation>

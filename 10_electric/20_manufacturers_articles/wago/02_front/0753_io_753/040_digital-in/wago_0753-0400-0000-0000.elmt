@@ -7,6 +7,7 @@
         <name lang="en">753-400</name>
         <name lang="fr">753-400</name>
         <name lang="zh">WAGO 0753-0400 数字输入模块</name>
+        <name lang="zh_TW">WAGO 0753-0400 數字輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DI 24V DC, 3ms</elementInformation>

@@ -11,6 +11,7 @@
         <name lang="nl">Zuiger compressor</name>
         <name lang="pl">Kompresor tłokowy</name>
         <name lang="zh">活塞压缩机</name>
+        <name lang="zh_TW">活塞壓縮機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

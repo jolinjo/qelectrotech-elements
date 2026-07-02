@@ -25,6 +25,7 @@
         <name lang="sr">ИЛИ (два улаза) (OR)</name>
         <name lang="tr">VEYA (iki giriş) (OR)</name>
         <name lang="zh">二输入或门</name>
+        <name lang="zh_TW">二輸入或門</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

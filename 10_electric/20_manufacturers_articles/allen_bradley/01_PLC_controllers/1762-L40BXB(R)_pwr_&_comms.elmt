@@ -13,6 +13,7 @@
         <name lang="pl">1762-L40BXB(R)  - (PWR &amp; COMMS)</name>
         <name lang="pt">1762-L40BXB(R)  - (PWR &amp; COMMS)</name>
         <name lang="zh">1762-L40BXB(R)_电源与通信</name>
+        <name lang="zh_TW">1762-L40BXB(R)_電源與通訊</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Allen Bradley</elementInformation>

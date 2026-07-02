@@ -12,5 +12,6 @@
         <name lang="pl">AnalogOUT XTR</name>
         <name lang="ru">AnalogOUT XTR</name>
         <name lang="zh">模拟量输出</name>
+        <name lang="zh_TW">模擬量輸出</name>
     </names>
 </qet-directory>

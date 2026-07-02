@@ -5,6 +5,7 @@
         <name lang="cs">Průtokoměr PROMAG 10</name>
         <name lang="fr">Débimétre PROMAG 10</name>
         <name lang="zh">Promag 10L流量计</name>
+        <name lang="zh_TW">Promag 10L流量計</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">PROMAG 10L</elementInformation>

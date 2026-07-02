@@ -11,6 +11,7 @@
         <name lang="nl">Klep isolatie</name>
         <name lang="pl">Zawór odcinający, izolacyjny</name>
         <name lang="zh">截止阀</name>
+        <name lang="zh_TW">截止閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

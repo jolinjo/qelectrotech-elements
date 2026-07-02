@@ -7,6 +7,7 @@
         <name lang="en">789-620 - Current sensor with bus connection DC 0..80A</name>
         <name lang="fr">789-620</name>
         <name lang="zh">万可 0789-0620 安装设备</name>
+        <name lang="zh_TW">萬可 0789-0620 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Stromsensor mit Busanschluss, Current sensor DC 0-80A</elementInformation>

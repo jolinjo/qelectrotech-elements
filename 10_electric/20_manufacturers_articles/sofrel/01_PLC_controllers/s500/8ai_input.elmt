@@ -5,6 +5,7 @@
         <name lang="cs">Sofrel 8Ai Input</name>
         <name lang="fr">Sofrel 8Ai Input</name>
         <name lang="zh">8AI输入模块</name>
+        <name lang="zh_TW">8AI輸入模組</name>
     </names>
     <kindInformations>
         <kindInformation name="number" show="1">1</kindInformation>

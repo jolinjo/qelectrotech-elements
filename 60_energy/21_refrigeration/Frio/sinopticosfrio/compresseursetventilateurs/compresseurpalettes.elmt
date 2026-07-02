@@ -10,6 +10,7 @@
         <name lang="nl">Vaan compressor</name>
         <name lang="pl">Kompresor wirnikowy</name>
         <name lang="zh">滑片压缩机</name>
+        <name lang="zh_TW">滑片壓縮機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

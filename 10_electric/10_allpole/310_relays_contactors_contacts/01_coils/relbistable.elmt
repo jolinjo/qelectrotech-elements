@@ -12,6 +12,7 @@
         <name lang="pl">Cewka</name>
         <name lang="ru">Обмотка</name>
         <name lang="zh">双稳态继电器</name>
+        <name lang="zh_TW">雙穩態繼電器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

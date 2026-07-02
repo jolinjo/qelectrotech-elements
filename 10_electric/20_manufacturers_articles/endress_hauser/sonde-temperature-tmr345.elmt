@@ -5,6 +5,7 @@
         <name lang="cs">Snímač teploty TMR345</name>
         <name lang="fr">Sonde Température TMR345</name>
         <name lang="zh">温度探头TMR345</name>
+        <name lang="zh_TW">溫度探頭TMR345</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Endress+Hauser</elementInformation>

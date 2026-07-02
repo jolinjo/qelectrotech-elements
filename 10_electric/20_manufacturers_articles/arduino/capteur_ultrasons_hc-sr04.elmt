@@ -9,6 +9,7 @@
         <name lang="nl">Ultrasoon afstandsensor HC-SR04</name>
         <name lang="pl">Ultradźwiękowy czujnik odległości HC-SR04</name>
         <name lang="zh">超声波传感器HC-SR04</name>
+        <name lang="zh_TW">超聲波感測器HC-SR04</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

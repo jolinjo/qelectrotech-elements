@@ -7,6 +7,7 @@
         <name lang="en">289-665 - Sensor/actuator module; 8-channel; 3-wire; LED</name>
         <name lang="fr">289-665</name>
         <name lang="zh">Wago 0289-0665 接口模块</name>
+        <name lang="zh_TW">Wago 0289-0665 介面模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Sensor actuator module</elementInformation>

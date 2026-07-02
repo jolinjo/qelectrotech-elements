@@ -5,6 +5,7 @@
         <name lang="de">Shelly Plus 1</name>
         <name lang="en">Shelly Plus 1</name>
         <name lang="zh">Shelly Plus 1 元件</name>
+        <name lang="zh_TW">Shelly Plus 1 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Wifi potential free relay</elementInformation>

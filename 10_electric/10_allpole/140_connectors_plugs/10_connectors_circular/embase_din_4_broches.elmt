@@ -13,6 +13,7 @@
         <name lang="nl">DIN 4 Pin</name>
         <name lang="pl">Złącze DIN czterostykowe</name>
         <name lang="zh">DIN底座4针</name>
+        <name lang="zh_TW">DIN底座4針</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

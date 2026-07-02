@@ -13,6 +13,7 @@
         <name lang="nl">Zekeringscheider 1+N</name>
         <name lang="pl">Odłącznik bezpiecznikowy</name>
         <name lang="zh">双极熔断器座</name>
+        <name lang="zh_TW">雙極熔斷器座</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

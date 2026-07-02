@@ -7,6 +7,7 @@
         <name lang="en">753-501</name>
         <name lang="fr">753-501</name>
         <name lang="zh">WAGO 0753-0501 数字输出模块</name>
+        <name lang="zh_TW">WAGO 0753-0501 數字輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DO 24V DC 0.5A</elementInformation>

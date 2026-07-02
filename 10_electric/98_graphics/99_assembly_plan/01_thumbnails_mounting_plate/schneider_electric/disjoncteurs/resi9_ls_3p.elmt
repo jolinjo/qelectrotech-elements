@@ -6,6 +6,7 @@
         <name lang="en">Resi9 Circuit-breaker 3P</name>
         <name lang="fr">Resi9 Disjoncteur 3P</name>
         <name lang="zh">Resi9 LS 3极</name>
+        <name lang="zh_TW">Resi9 LS 3極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">LS 3p</elementInformation>

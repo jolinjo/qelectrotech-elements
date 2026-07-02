@@ -4,6 +4,7 @@
         <name lang="ca">Entrada digital del miniservidor</name>
         <name lang="de">Miniserver digitaler Eingang</name>
         <name lang="zh">迷你服务器数字输入</name>
+        <name lang="zh_TW">迷你伺服器數字輸入</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

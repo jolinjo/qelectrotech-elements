@@ -12,6 +12,7 @@
         <name lang="nl">Thermisch bediend contact (NO)</name>
         <name lang="pl">Zestyk zwierny przekaźnika cieplnego</name>
         <name lang="zh">热动常开从属触点</name>
+        <name lang="zh_TW">熱動常開從屬接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

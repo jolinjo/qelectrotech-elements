@@ -12,5 +12,6 @@
         <name lang="pl">SPS - Controller PFC XTR</name>
         <name lang="ru">SPS - Controller PFC XTR</name>
         <name lang="zh">PFC</name>
+        <name lang="zh_TW">PFC</name>
     </names>
 </qet-directory>

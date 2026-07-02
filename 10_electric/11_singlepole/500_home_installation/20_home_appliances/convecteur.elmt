@@ -15,6 +15,7 @@
         <name lang="pt">Irradiador eléctrico</name>
         <name lang="ru">Эл. конвектор</name>
         <name lang="zh">对流加热器</name>
+        <name lang="zh_TW">對流加熱器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

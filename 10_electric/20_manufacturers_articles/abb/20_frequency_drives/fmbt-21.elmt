@@ -7,6 +7,7 @@
         <name lang="pl">FMBT-21</name>
         <name lang="ru">FMBT-21</name>
         <name lang="zh">FMBT-21 制动斩波器模块</name>
+        <name lang="zh_TW">FMBT-21 制動斬波器模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">ABB</elementInformation>

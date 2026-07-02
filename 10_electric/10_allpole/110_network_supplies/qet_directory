@@ -16,5 +16,6 @@
         <name lang="pt_BR">Alimentação</name>
         <name lang="ru">Подвод питания, сеть</name>
         <name lang="zh">网络电源</name>
+        <name lang="zh_TW">網路電源</name>
     </names>
 </qet-directory>

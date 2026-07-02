@@ -13,5 +13,6 @@
         <name lang="pl">Urządzenia do użytku domowego</name>
         <name lang="ru">Бытовая техника</name>
         <name lang="zh">家用电器</name>
+        <name lang="zh_TW">家用電器</name>
     </names>
 </qet-directory>

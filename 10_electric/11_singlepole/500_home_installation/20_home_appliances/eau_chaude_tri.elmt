@@ -5,6 +5,7 @@
         <name lang="cs">Ohřívač vody 3f</name>
         <name lang="fr">Eau Chaude Sanitaire tri</name>
         <name lang="zh">三相热水</name>
+        <name lang="zh_TW">三相熱水</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

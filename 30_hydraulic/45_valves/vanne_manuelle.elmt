@@ -10,6 +10,7 @@
         <name lang="nl">Klep hand</name>
         <name lang="pl">Zawór (symbol ogólny)</name>
         <name lang="zh">手动阀</name>
+        <name lang="zh_TW">手動閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

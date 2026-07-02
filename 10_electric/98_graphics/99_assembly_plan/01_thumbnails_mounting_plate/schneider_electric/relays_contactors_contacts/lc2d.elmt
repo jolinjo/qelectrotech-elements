@@ -10,6 +10,7 @@
         <name lang="nl">LC2D</name>
         <name lang="pl">LC2D</name>
         <name lang="zh">LC2D 接触器</name>
+        <name lang="zh_TW">LC2D 接觸器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider</elementInformation>

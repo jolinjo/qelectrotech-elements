@@ -13,6 +13,7 @@
         <name lang="pl">omron-cj1g_cpu44h1</name>
         <name lang="pt">omron-cj1g_cpu44h1</name>
         <name lang="zh">欧姆龙 CJ1G-CPU44H1 CPU模块</name>
+        <name lang="zh_TW">歐姆龍 CJ1G-CPU44H1 CPU模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

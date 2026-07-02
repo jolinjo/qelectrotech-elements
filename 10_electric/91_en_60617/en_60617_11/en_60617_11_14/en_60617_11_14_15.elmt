@@ -9,6 +9,7 @@ Wächtermelder</name>
         <name lang="fr">Dispositif de commande ou de contrôle par clé,
 Dispositif de contrôle par vigile</name>
         <name lang="zh">接线端子15</name>
+        <name lang="zh_TW">接線端子15</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

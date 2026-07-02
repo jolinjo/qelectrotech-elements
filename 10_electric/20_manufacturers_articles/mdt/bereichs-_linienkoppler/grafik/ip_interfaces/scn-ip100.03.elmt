@@ -5,6 +5,7 @@
         <name lang="de">SCN-IP100.03</name>
         <name lang="en">SCN-IP100.03</name>
         <name lang="zh">SCN-IP100.03 元件</name>
+        <name lang="zh_TW">SCN-IP100.03 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">IP Router</elementInformation>

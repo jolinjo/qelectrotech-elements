@@ -5,5 +5,6 @@
         <name lang="fr">Accessoires mesure de courant</name>
         <name lang="ko">전류 측정 보조 장치</name>
         <name lang="zh">0855_电流测量</name>
+        <name lang="zh_TW">0855_電流測量</name>
     </names>
 </qet-directory>

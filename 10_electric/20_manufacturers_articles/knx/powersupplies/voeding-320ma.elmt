@@ -9,6 +9,7 @@
         <name lang="nl">KNX voeding 320mA</name>
         <name lang="nl_BE">KNX voeding 320mA</name>
         <name lang="zh">电源-320mA</name>
+        <name lang="zh_TW">電源-320mA</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1"/>

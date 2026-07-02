@@ -3,5 +3,6 @@
         <name lang="cs">Vrátný</name>
         <name lang="fr">Portier</name>
         <name lang="zh">40-门禁</name>
+        <name lang="zh_TW">40-門禁</name>
     </names>
 </qet-directory>

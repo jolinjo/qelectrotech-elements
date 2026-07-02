@@ -9,6 +9,7 @@
         <name lang="it">Inverter hybrid 2 strings</name>
         <name lang="pl">Falownik hybrid 2 strings</name>
         <name lang="zh">通用混合逆变器</name>
+        <name lang="zh_TW">通用混合逆變器</name>
     </names>
     <informations>Author: Marcus Wenzel
 License: MIT License

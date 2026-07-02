@@ -5,6 +5,7 @@
         <name lang="en">AMS-0416.02</name>
         <name lang="fr">AMS-0416.02</name>
         <name lang="zh">电流测量模块 4路16A</name>
+        <name lang="zh_TW">電流測量模組 4路16A</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">coil</kindInformation>

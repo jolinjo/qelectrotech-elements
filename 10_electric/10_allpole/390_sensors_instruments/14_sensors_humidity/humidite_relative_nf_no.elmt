@@ -11,6 +11,7 @@
         <name lang="nl">Relatieve Vochtigheid (NC)/(NO)</name>
         <name lang="pl">Zestyk przełączny sterowany elektronicznie</name>
         <name lang="zh">相对湿度常闭常开</name>
+        <name lang="zh_TW">相對溼度常閉常開</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

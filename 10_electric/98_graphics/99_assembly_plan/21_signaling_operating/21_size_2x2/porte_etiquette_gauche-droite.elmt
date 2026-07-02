@@ -12,6 +12,7 @@
         <name lang="nl">Label houder links/rechts</name>
         <name lang="pl">Prawo-lewo</name>
         <name lang="zh">标签架左右</name>
+        <name lang="zh_TW">標籤架左右</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

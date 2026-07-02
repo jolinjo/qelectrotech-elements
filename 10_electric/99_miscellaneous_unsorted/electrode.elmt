@@ -14,6 +14,7 @@
         <name lang="pl">Elektroda</name>
         <name lang="pt">Eléctrodo</name>
         <name lang="zh">电极</name>
+        <name lang="zh_TW">電極</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

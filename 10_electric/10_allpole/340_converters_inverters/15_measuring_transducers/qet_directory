@@ -12,5 +12,6 @@
         <name lang="pl">Przetworniki pomiarowe</name>
         <name lang="ru">Измерительные преобразователи</name>
         <name lang="zh">测量变送器</name>
+        <name lang="zh_TW">測量變送器</name>
     </names>
 </qet-directory>

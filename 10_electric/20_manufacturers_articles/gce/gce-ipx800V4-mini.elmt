@@ -5,6 +5,7 @@
         <name lang="cs">IPXV4 Mini</name>
         <name lang="fr">IPXV4 Mini</name>
         <name lang="zh">GCE IPX800 V4 Mini 控制器</name>
+        <name lang="zh_TW">GCE IPX800 V4 Mini 控制器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

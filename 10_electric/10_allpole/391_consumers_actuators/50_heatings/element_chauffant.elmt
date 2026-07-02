@@ -13,6 +13,7 @@
         <name lang="nl">Verwarming</name>
         <name lang="pl">Grzejnik</name>
         <name lang="zh">加热元件</name>
+        <name lang="zh_TW">加熱元件</name>
     </names>
     <informations>EN 60617 : 04-01-12</informations>
     <description>

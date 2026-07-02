@@ -5,6 +5,7 @@
         <name lang="en">Irrigation controller</name>
         <name lang="es">Controlador de riego</name>
         <name lang="zh">灌溉定时器</name>
+        <name lang="zh_TW">灌溉定時器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

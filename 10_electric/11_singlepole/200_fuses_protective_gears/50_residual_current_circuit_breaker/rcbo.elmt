@@ -14,6 +14,7 @@
         <name lang="pt">Disjunctor diferencial</name>
         <name lang="ru">Дифавтомат</name>
         <name lang="zh">带过流保护的剩余电流断路器</name>
+        <name lang="zh_TW">帶過流保護的剩餘電流斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

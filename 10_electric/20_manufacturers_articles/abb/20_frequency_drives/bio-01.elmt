@@ -6,6 +6,7 @@
         <name lang="pl">BIO-01</name>
         <name lang="ru">BIO-01</name>
         <name lang="zh">BIO-01 基本输入输出模块</name>
+        <name lang="zh_TW">BIO-01 基本輸入輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">ABB</elementInformation>

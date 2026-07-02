@@ -7,6 +7,7 @@
         <name lang="en">Elbow</name>
         <name lang="fr">Coude</name>
         <name lang="zh">接线端子排04</name>
+        <name lang="zh_TW">接線端子台04</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

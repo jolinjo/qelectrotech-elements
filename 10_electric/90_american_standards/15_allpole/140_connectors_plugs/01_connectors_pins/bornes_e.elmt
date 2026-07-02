@@ -15,6 +15,7 @@
         <name lang="pt">Terminal de entrada</name>
         <name lang="ru">Штырь (стар.)</name>
         <name lang="zh">接线端子_E</name>
+        <name lang="zh_TW">接線端子_E</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

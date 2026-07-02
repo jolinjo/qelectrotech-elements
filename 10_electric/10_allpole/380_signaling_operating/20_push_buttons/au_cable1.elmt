@@ -10,6 +10,7 @@
         <name lang="it">Arresto d'emergenza a cavo 2NC</name>
         <name lang="pl">Wyłącznik bezpieczeństwa</name>
         <name lang="zh">辅助触点（带电缆1）</name>
+        <name lang="zh_TW">輔助接點（帶電纜1）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

@@ -6,6 +6,7 @@
         <name lang="en">SICK UM30</name>
         <name lang="hu">SICK UM30</name>
         <name lang="zh">西克UM30超声波传感器</name>
+        <name lang="zh_TW">西克UM30超聲波感測器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

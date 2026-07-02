@@ -5,5 +5,6 @@
         <name lang="fr">Carte analogique</name>
         <name lang="ko">아날로그 블록</name>
         <name lang="zh">模拟量模块</name>
+        <name lang="zh_TW">模擬量模組</name>
     </names>
 </qet-directory>

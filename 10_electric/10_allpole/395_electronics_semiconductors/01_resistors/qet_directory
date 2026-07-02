@@ -14,5 +14,6 @@
         <name lang="pt">Resistência</name>
         <name lang="ru">Резисторы</name>
         <name lang="zh">电阻器</name>
+        <name lang="zh_TW">電阻器</name>
     </names>
 </qet-directory>

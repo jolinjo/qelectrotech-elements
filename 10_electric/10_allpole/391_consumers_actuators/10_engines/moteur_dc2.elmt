@@ -11,6 +11,7 @@
         <name lang="pt">Excitação separada do motor DC</name>
         <name lang="ru">Раздельное возбуждение двигателя постоянного тока</name>
         <name lang="zh">直流电动机2</name>
+        <name lang="zh_TW">直流電動機2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

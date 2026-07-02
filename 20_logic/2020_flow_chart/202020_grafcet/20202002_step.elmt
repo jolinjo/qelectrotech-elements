@@ -25,6 +25,7 @@
         <name lang="sr">оградни корак</name>
         <name lang="tr">çevreleyen adım</name>
         <name lang="zh">步骤_02</name>
+        <name lang="zh_TW">步驟_02</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

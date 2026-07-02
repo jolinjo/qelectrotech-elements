@@ -11,6 +11,7 @@
         <name lang="nl">Motor contact (NC/NO)</name>
         <name lang="pl">Zestyk przełączny sterowany silnikiem</name>
         <name lang="zh">电机并联常开常闭触点</name>
+        <name lang="zh_TW">電機並聯常開常閉接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

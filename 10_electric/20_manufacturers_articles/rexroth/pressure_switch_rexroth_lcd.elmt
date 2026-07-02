@@ -6,6 +6,7 @@
         <name lang="en">pressure_switch_rexroth_lcd</name>
         <name lang="hu">Rexroth nyomáskapcsoló LDC</name>
         <name lang="zh">LCD压力开关力士乐</name>
+        <name lang="zh_TW">LCD壓力開關力士樂</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Rexroth</elementInformation>

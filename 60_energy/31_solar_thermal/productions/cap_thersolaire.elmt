@@ -13,6 +13,7 @@
         <name lang="nl">Zonnewarmte</name>
         <name lang="pl">Panele solarne</name>
         <name lang="zh">太阳能集热器盖</name>
+        <name lang="zh_TW">太陽能集熱器蓋</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -25,6 +25,7 @@
         <name lang="sr">ексклузивно или не (XNOR)</name>
         <name lang="tr">özel veya değil (XNOR)</name>
         <name lang="zh">异或非门</name>
+        <name lang="zh_TW">異或非門</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

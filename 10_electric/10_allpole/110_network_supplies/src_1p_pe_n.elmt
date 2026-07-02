@@ -15,6 +15,7 @@
         <name lang="pl">Linia jednofazowa (trójprzewodowa)</name>
         <name lang="ru">Однополюсный + PE +N</name>
         <name lang="zh">单相PE N电源</name>
+        <name lang="zh_TW">單相PE N電源</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

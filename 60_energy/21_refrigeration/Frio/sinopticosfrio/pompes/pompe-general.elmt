@@ -11,6 +11,7 @@
         <name lang="nl">Pomp algemeen</name>
         <name lang="pl">Pompa, symbol ogólny</name>
         <name lang="zh">通用泵</name>
+        <name lang="zh_TW">通用泵</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

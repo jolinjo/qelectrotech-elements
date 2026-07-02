@@ -11,6 +11,7 @@
         <name lang="nl">J1000</name>
         <name lang="pl">J1000</name>
         <name lang="zh">J1000 变频器</name>
+        <name lang="zh_TW">J1000 變頻器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">INVERTER 1,1KW</elementInformation>

@@ -11,6 +11,7 @@
         <name lang="nl">Lastscheider 1 lucht</name>
         <name lang="pl">Wyłącznik powietrzny</name>
         <name lang="zh">框架断路器</name>
+        <name lang="zh_TW">框架斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

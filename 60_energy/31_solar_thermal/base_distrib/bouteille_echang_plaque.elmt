@@ -11,6 +11,7 @@
         <name lang="nl">type 1F plaat warmtewisselaar</name>
         <name lang="pl">1F wymiennik płytowy</name>
         <name lang="zh">板式换热瓶</name>
+        <name lang="zh_TW">板式換熱瓶</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

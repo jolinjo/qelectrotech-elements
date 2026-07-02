@@ -7,6 +7,7 @@
         <name lang="en">289-101 - Module with 8 diodes 1A</name>
         <name lang="fr">289-101</name>
         <name lang="zh">Wago 0289-0101 接口模块</name>
+        <name lang="zh_TW">Wago 0289-0101 介面模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Module with 8 Diodes</elementInformation>

@@ -7,6 +7,7 @@
         <name lang="en">GD413 - Plastic control panel Gamma 13 - 4 rows</name>
         <name lang="fr">GD413 - Coffret Gamma 13 - 4 rangées</name>
         <name lang="zh">gd413-gamma_13_4排配电箱</name>
+        <name lang="zh_TW">gd413-gamma_13_4排配電箱</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Coffret GAMMA+ 13 modules 4 rangées</elementInformation>

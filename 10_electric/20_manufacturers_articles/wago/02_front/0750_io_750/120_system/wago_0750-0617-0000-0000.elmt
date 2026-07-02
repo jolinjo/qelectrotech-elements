@@ -7,6 +7,7 @@
         <name lang="en">750-617</name>
         <name lang="fr">750-617</name>
         <name lang="zh">WAGO 750-617 数字量输出模块 8通道 DC 24V 2A</name>
+        <name lang="zh_TW">WAGO 750-617 數字量輸出模組 8通道 DC 24V 2A</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Field-Supply, Fuse</elementInformation>

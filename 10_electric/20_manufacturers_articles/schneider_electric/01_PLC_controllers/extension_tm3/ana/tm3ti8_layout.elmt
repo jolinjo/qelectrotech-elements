@@ -6,6 +6,7 @@
         <name lang="en">ana input TM3TI8: layout</name>
         <name lang="fr">entrées ana TM3TI8: vue</name>
         <name lang="zh">TM3温度输入8通道布局</name>
+        <name lang="zh_TW">TM3溫度輸入8通道佈局</name>
     </names>
     <informations>Author: The QElectroTech team
      License: see http://qelectrotech.org/wiki/doc/elements_license

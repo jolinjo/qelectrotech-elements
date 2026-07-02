@@ -13,6 +13,7 @@
         <name lang="nl">Condensator electrolyitisch</name>
         <name lang="pl">Kondensator elektrolityczny</name>
         <name lang="zh">极性电容器</name>
+        <name lang="zh_TW">極性電容器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

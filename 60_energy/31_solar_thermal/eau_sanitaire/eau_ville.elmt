@@ -12,6 +12,7 @@
         <name lang="nl">Koud water toevoer</name>
         <name lang="pl">Przyłącze zimnej wody</name>
         <name lang="zh">市政水</name>
+        <name lang="zh_TW">市政水</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

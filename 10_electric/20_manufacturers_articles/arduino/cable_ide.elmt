@@ -10,6 +10,7 @@
         <name lang="nl">platte kabel LCD Arduino</name>
         <name lang="pl">Przewód wstążkowy LCD Arduino</name>
         <name lang="zh">IDE电缆</name>
+        <name lang="zh_TW">IDE電纜</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

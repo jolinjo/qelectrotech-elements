@@ -12,6 +12,7 @@
         <name lang="it">Relè con interblocco meccanico</name>
         <name lang="pl">Przekaźnik z blokadą mechaniczną</name>
         <name lang="zh">机械锁定触点</name>
+        <name lang="zh_TW">機械鎖定接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

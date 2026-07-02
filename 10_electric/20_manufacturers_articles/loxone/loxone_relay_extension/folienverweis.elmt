@@ -5,6 +5,7 @@
         <name lang="en">relay extension</name>
         <name lang="fr">relay extension</name>
         <name lang="zh">图纸引用</name>
+        <name lang="zh_TW">圖紙引用</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

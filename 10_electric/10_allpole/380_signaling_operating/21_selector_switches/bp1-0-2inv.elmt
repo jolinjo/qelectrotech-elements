@@ -14,6 +14,7 @@
         <name lang="pl">Łącznik obrotowy przełączny z położeniem neutralnym</name>
         <name lang="ru">Переключатель 3-х позиционный со средним положением</name>
         <name lang="zh">按钮开关1-0-2反向</name>
+        <name lang="zh_TW">按鈕開關1-0-2反向</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

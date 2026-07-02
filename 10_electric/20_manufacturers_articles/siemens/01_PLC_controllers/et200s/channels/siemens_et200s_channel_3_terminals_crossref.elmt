@@ -7,6 +7,7 @@
         <name lang="en">ET 200S channel 3 terminals (cross reference)</name>
         <name lang="fr">ET 200S canal 3 bornes (référence croisée)</name>
         <name lang="zh">西门子ET200S通道3接线端子交叉引用</name>
+        <name lang="zh_TW">西門子ET200S通道3接線端子交叉引用</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

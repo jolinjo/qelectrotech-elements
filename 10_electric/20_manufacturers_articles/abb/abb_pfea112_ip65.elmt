@@ -8,6 +8,7 @@
         <name lang="fi">ABB PFEA111/112</name>
         <name lang="fr">ABB PFEA111/112</name>
         <name lang="zh">ABB PFEA112 IP65</name>
+        <name lang="zh_TW">ABB PFEA112 IP65</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">ABB</elementInformation>

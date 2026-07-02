@@ -10,6 +10,7 @@ Parallelschaltung der Anschlüsse</name>
         <name lang="fr">Élément de commutateur multidirectionnel de
 mise en paralléle</name>
         <name lang="zh">12 元件</name>
+        <name lang="zh_TW">12 元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

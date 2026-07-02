@@ -13,6 +13,7 @@
         <name lang="pl">Połączenie 1</name>
         <name lang="ru">Соединение</name>
         <name lang="zh">合并</name>
+        <name lang="zh_TW">合併</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

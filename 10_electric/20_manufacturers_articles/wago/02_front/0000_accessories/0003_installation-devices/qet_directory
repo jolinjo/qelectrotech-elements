@@ -6,5 +6,6 @@
         <name lang="fr">Equipements d'installation</name>
         <name lang="ko">설치 기기</name>
         <name lang="zh">0003_安装设备</name>
+        <name lang="zh_TW">0003_安裝裝置</name>
     </names>
 </qet-directory>

@@ -6,6 +6,7 @@
         <name lang="es">Depósito gasoil enterrado</name>
         <name lang="fr">Cuve fioul enterrée</name>
         <name lang="zh">地下柴油储罐</name>
+        <name lang="zh_TW">地下柴油儲罐</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

@@ -4,6 +4,7 @@
         <name lang="ca">Tub de gas PE</name>
         <name lang="fr">Tube PE gaz</name>
         <name lang="zh">PE燃气管（TPC）</name>
+        <name lang="zh_TW">PE燃氣管（TPC）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

@@ -12,6 +12,7 @@
         <name lang="nl_BE">X-Pool connect</name>
         <name lang="pl">X-Pool connect</name>
         <name lang="zh">X-Pool Connect 泳池控制器</name>
+        <name lang="zh_TW">X-Pool Connect 泳池控制器</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">commutator</kindInformation>

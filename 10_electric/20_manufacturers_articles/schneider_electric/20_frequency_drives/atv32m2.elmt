@@ -10,6 +10,7 @@
         <name lang="nl">ATV32-M3</name>
         <name lang="pl">ATV32-M3</name>
         <name lang="zh">ATV32 单相变频器</name>
+        <name lang="zh_TW">ATV32 單相變頻器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

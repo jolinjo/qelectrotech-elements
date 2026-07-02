@@ -7,6 +7,7 @@
         <name lang="en">789-802 - Switch DPST</name>
         <name lang="fr">789-802</name>
         <name lang="zh">万可 0789-0802 安装设备</name>
+        <name lang="zh_TW">萬可 0789-0802 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Ausschalter, zweipolig (switch DPST)</elementInformation>

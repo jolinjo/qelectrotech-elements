@@ -5,6 +5,7 @@
         <name lang="en">Logic computer Sofrel S510</name>
         <name lang="fr">Automate Sofrel S510</name>
         <name lang="zh">S510-8DI-4AI-2DO控制器</name>
+        <name lang="zh_TW">S510-8DI-4AI-2DO控制器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">S510 8D 4AI 2DO</elementInformation>

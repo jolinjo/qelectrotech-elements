@@ -7,6 +7,7 @@
         <name lang="en">750-1417</name>
         <name lang="fr">750-1417</name>
         <name lang="zh">WAGO 750-1417 数字量输入模块 4通道 DC 24V 3线制 低电平有效</name>
+        <name lang="zh_TW">WAGO 750-1417 數字量輸入模組 4通道 DC 24V 3線制 低電平有效</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">8DI, DC 24V, 3ms (low-side)</elementInformation>

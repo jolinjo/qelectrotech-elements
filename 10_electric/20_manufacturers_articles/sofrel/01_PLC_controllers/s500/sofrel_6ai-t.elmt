@@ -6,6 +6,7 @@
         <name lang="en">6AI-T°</name>
         <name lang="fr">6AI-T°</name>
         <name lang="zh">Sofrel 6AI-T模拟量输入模块</name>
+        <name lang="zh_TW">Sofrel 6AI-T模擬量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">6AI-T°</elementInformation>

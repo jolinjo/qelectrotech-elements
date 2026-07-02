@@ -14,6 +14,7 @@
         <name lang="nl_BE">Batterij een element (kort)</name>
         <name lang="pl">Ogniwo elektrochemiczne</name>
         <name lang="zh">单电池短路</name>
+        <name lang="zh_TW">單電池短路</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

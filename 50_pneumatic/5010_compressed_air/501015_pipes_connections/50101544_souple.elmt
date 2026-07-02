@@ -12,6 +12,7 @@
         <name lang="nl">Buigzame leiding</name>
         <name lang="pl">Przewód giętki</name>
         <name lang="zh">软管</name>
+        <name lang="zh_TW">軟管</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -4,5 +4,6 @@
         <name lang="en">IP Interfaces</name>
         <name lang="ko">IP 인터페이스</name>
         <name lang="zh">IP接口</name>
+        <name lang="zh_TW">IP介面</name>
     </names>
 </qet-directory>

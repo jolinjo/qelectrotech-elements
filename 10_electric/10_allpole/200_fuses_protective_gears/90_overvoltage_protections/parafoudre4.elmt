@@ -14,6 +14,7 @@
         <name lang="nl">Overspanning beveiligig</name>
         <name lang="pl">Ogranicznik przepięć</name>
         <name lang="zh">电涌保护器4</name>
+        <name lang="zh_TW">電湧保護器4</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">SOFREL</elementInformation>

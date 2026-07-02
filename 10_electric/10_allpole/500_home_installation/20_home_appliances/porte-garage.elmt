@@ -5,6 +5,7 @@
         <name lang="cs">Roletová vrata</name>
         <name lang="fr">Porte Garage</name>
         <name lang="zh">车库门</name>
+        <name lang="zh_TW">車庫門</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

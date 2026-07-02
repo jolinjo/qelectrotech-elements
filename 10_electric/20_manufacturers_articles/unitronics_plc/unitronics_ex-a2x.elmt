@@ -6,6 +6,7 @@
         <name lang="en">Unitronics EX-A2X expansion module adapter</name>
         <name lang="hu">Unitronics EX-A2X bővítő modul</name>
         <name lang="zh">优尼创EX-A2X</name>
+        <name lang="zh_TW">優尼創EX-A2X</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

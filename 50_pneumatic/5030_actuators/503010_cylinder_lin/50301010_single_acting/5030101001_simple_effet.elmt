@@ -26,6 +26,7 @@
         <name lang="sr">single acting</name>
         <name lang="tr">single acting</name>
         <name lang="zh">单作用气缸</name>
+        <name lang="zh_TW">單作用氣缸</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

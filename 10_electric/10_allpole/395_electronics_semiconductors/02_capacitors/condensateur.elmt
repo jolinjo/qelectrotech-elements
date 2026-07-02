@@ -15,6 +15,7 @@
         <name lang="pt">Condensador</name>
         <name lang="ru">Конденсатор</name>
         <name lang="zh">电容器</name>
+        <name lang="zh_TW">電容器</name>
     </names>
     <informations>EN 60617: 04-02-01</informations>
     <description>

@@ -11,6 +11,7 @@
         <name lang="nl">F418 - Dimmer voor LED</name>
         <name lang="pt">F418 - Redutor luz para LED</name>
         <name lang="zh">f418-百得加-我的家</name>
+        <name lang="zh_TW">f418-百得加-我的家</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">bticino F418</elementInformation>

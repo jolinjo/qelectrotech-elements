@@ -9,5 +9,6 @@
         <name lang="nl">Kinderen</name>
         <name lang="pl">Podrzędne</name>
         <name lang="zh">子元件</name>
+        <name lang="zh_TW">子元件</name>
     </names>
 </qet-directory>

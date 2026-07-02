@@ -11,6 +11,7 @@
         <name lang="nl">TWDLMDA , 20DTK,20DUK (Ingangen)</name>
         <name lang="pl">TWDLMDA , 20DTK,20DUK (wejścia)</name>
         <name lang="zh">TWDM LDA 20DTK-20DUK 输入</name>
+        <name lang="zh_TW">TWDM LDA 20DTK-20DUK 輸入</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

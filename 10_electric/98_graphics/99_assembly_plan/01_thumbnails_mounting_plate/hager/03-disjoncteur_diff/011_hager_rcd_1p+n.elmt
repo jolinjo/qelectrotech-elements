@@ -7,6 +7,7 @@
         <name lang="en">CDA 240D</name>
         <name lang="fr">CDA 240D</name>
         <name lang="zh">011_海格_单极加中线漏电保护器</name>
+        <name lang="zh_TW">011_海格_單極加中線漏電保護器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RCD 40A 30mA</elementInformation>

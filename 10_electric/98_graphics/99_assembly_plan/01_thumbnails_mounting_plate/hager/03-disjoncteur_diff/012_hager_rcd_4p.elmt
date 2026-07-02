@@ -7,6 +7,7 @@
         <name lang="en">CDA 440D</name>
         <name lang="fr">CDA 440D</name>
         <name lang="zh">012_海格_四极漏电保护器</name>
+        <name lang="zh_TW">012_海格_四極漏電保護器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RCD 40A 30mA</elementInformation>

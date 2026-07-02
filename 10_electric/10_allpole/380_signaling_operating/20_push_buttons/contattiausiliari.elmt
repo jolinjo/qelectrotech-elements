@@ -13,6 +13,7 @@
         <name lang="nl">Voetschakelaar (NO/NC)</name>
         <name lang="pl">Łącznik wielozestykowy napędzany nogą</name>
         <name lang="zh">辅助触点</name>
+        <name lang="zh_TW">輔助接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

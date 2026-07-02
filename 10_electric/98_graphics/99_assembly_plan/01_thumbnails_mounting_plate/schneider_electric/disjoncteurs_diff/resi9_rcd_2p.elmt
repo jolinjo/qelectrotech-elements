@@ -6,6 +6,7 @@
         <name lang="en">Resi9 RCD 2p</name>
         <name lang="fr">Resi9 RCD 2p</name>
         <name lang="zh">Resi9 剩余电流保护器 2P</name>
+        <name lang="zh_TW">Resi9 剩餘電流保護器 2P</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RCD 2p</elementInformation>

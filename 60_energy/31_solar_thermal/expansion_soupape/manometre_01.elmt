@@ -10,6 +10,7 @@
         <name lang="nl">Drukmeter</name>
         <name lang="pl">Manometr</name>
         <name lang="zh">压力表_01</name>
+        <name lang="zh_TW">壓力錶_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

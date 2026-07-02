@@ -4,6 +4,7 @@
         <name lang="ca">Mòdul DP-LON IF</name>
         <name lang="fr">Module IF DP-LON</name>
         <name lang="zh">模块_差压-洛恩</name>
+        <name lang="zh_TW">模組_差壓-洛恩</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Module IF DP-LON</elementInformation>

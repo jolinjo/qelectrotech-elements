@@ -5,6 +5,7 @@
         <name lang="cs">Myčka</name>
         <name lang="fr">Lave-Vaisselle</name>
         <name lang="zh">洗碗机(电磁兼容)</name>
+        <name lang="zh_TW">洗碗機(電磁相容)</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

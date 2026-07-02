@@ -10,6 +10,7 @@ z.B. Halbleiter-Kondensator</name>
 tension, par exemple condensateur à
 semiconducteu</name>
         <name lang="zh">接线端子排16</name>
+        <name lang="zh_TW">接線端子台16</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

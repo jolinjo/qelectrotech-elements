@@ -10,6 +10,7 @@
         <name lang="nl">Slot missende sleutel uit geblokt</name>
         <name lang="pl">Brak klucza, wyjście niedozwolone</name>
         <name lang="zh">钥匙缺失-锁舌伸出</name>
+        <name lang="zh_TW">鑰匙缺失-鎖舌伸出</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

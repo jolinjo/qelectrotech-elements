@@ -5,6 +5,7 @@
         <name lang="cs">Rekuperace</name>
         <name lang="fr">Double Flux</name>
         <name lang="zh">双向流</name>
+        <name lang="zh_TW">雙向流</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

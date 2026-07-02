@@ -8,6 +8,7 @@
         <name lang="es">Efecto electromagnético</name>
         <name lang="fr">Effet électromagnétique</name>
         <name lang="zh">端子符号</name>
+        <name lang="zh_TW">端子符號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

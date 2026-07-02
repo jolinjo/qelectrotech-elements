@@ -5,6 +5,7 @@
         <name lang="cs">412032 - Netatmo řídící jednotka</name>
         <name lang="fr">412032 - Netatmo Ecocompteur</name>
         <name lang="zh">412032-网能-节能计</name>
+        <name lang="zh_TW">412032-網能-節能計</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Ecocompteur modulaire connecté pour mesure consommation sur 5 postes 230V~ 50/60Hz 5 modules</elementInformation>

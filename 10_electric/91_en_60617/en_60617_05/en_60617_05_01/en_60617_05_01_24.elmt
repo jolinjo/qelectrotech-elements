@@ -12,6 +12,7 @@ NIP Struktur</name>
 région du même type de conductivité formant
 une structure soit PIP soit NIN</name>
         <name lang="zh">跨接端子</name>
+        <name lang="zh_TW">跨接端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -12,6 +12,7 @@
         <name lang="nl">T stuk recht</name>
         <name lang="pl">Złączka T</name>
         <name lang="zh">直三通</name>
+        <name lang="zh_TW">直三通</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

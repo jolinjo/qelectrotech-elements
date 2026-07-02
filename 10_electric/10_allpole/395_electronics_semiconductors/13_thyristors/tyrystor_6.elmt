@@ -15,6 +15,7 @@
         <name lang="nl">Thyristor P gate</name>
         <name lang="pl">Tyrystor triodowy blokujący wstecznie z bramką P</name>
         <name lang="zh">晶闸管_6</name>
+        <name lang="zh_TW">閘流體_6</name>
     </names>
     <informations>EN 60617: 05-04-06</informations>
     <description>

@@ -5,6 +5,7 @@
         <name lang="cs">i-7561-G - Převodník USB - RS-232/422/485</name>
         <name lang="en">i-7561-G - USB to RS-232/422/485 Converter</name>
         <name lang="zh">I-7561-G USB转CAN转换器</name>
+        <name lang="zh_TW">I-7561-G USB轉CAN轉換器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">USB to RS-232/422/485 Converter</elementInformation>

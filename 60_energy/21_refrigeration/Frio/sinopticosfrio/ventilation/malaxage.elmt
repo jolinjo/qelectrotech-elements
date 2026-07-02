@@ -10,6 +10,7 @@
         <name lang="nl">Mengkast</name>
         <name lang="pl">Komora mieszania</name>
         <name lang="zh">混合器</name>
+        <name lang="zh_TW">混合器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

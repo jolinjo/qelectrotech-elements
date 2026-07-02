@@ -7,6 +7,7 @@
         <name lang="en">FESTO VPPM Proportional valve</name>
         <name lang="hu">FESTO VPPM Proporcionális szelep</name>
         <name lang="zh">比例阀</name>
+        <name lang="zh_TW">比例閥</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

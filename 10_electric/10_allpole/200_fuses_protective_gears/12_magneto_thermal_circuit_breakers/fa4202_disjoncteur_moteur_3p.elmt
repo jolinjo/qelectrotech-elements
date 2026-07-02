@@ -12,6 +12,7 @@
         <name lang="it">Salvamotore 3P</name>
         <name lang="pl">Wyłącznik silnikowy</name>
         <name lang="zh">FA4202电机断路器3极</name>
+        <name lang="zh_TW">FA4202電機斷路器3極</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

@@ -10,6 +10,7 @@
         <name lang="nl">Sleutelvanger open</name>
         <name lang="pl">Urządzenie otwarte, klucz niedostępny</name>
         <name lang="zh">设备断开-钥匙锁定</name>
+        <name lang="zh_TW">裝置斷開-鑰匙鎖定</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

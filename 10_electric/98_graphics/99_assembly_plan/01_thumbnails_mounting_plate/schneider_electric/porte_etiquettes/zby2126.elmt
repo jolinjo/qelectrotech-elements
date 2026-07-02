@@ -5,6 +5,7 @@
         <name lang="cs">Štítek ovladače "Pod tlakem"</name>
         <name lang="fr">Porte étiquette SOUS TENSION</name>
         <name lang="zh">标签支架 ZBY2126</name>
+        <name lang="zh_TW">標籤支架 ZBY2126</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Porte étiquette SOUS TENSION</elementInformation>

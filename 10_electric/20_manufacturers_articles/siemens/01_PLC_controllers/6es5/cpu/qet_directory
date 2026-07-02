@@ -13,5 +13,6 @@
         <name lang="pl">Cpu</name>
         <name lang="pt">Cpu</name>
         <name lang="zh">CPU</name>
+        <name lang="zh_TW">CPU</name>
     </names>
 </qet-directory>

@@ -5,6 +5,7 @@
         <name lang="cs">ZMNHXD1</name>
         <name lang="en">ZMNHXD1</name>
         <name lang="zh">ZMNHzd1</name>
+        <name lang="zh_TW">ZMNHzd1</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider Electric</elementInformation>

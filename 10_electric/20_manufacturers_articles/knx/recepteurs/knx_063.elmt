@@ -10,6 +10,7 @@
         <name lang="nl">IR Ontvanger /decoder 4voudig</name>
         <name lang="pl">Nadajnik / dekoder podczerwieni, czterokanałowy</name>
         <name lang="zh">KNX 063 元件</name>
+        <name lang="zh_TW">KNX 063 元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

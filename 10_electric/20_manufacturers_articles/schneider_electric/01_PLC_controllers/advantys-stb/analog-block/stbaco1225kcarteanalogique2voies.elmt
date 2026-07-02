@@ -5,6 +5,7 @@
         <name lang="cs">Karta analogových výstupů STBACO 1225K</name>
         <name lang="fr">STBACO1225K</name>
         <name lang="zh">STBACO1225K 2通道模拟输出卡</name>
+        <name lang="zh_TW">STBACO1225K 2通道模擬輸出卡</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">STBACO1225K</elementInformation>

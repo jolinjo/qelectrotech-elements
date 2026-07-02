@@ -12,6 +12,7 @@
         <name lang="nl">Elektromagnetisch (NC)</name>
         <name lang="pl">Zestyk rozwierny przekaźnika elektromagnetycznego</name>
         <name lang="zh">电磁驱动常闭触点</name>
+        <name lang="zh_TW">電磁驅動常閉接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

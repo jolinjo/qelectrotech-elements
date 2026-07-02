@@ -12,6 +12,7 @@
         <name lang="pl">Pojemnościowy wskaźnik napięcia</name>
         <name lang="pt">Indicador de presença de tensão capacitiva</name>
         <name lang="zh">电容信号</name>
+        <name lang="zh_TW">電容訊號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

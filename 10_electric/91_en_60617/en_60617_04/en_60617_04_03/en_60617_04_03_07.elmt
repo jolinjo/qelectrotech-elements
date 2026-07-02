@@ -10,6 +10,7 @@ veränderbar</name>
         <name lang="fr">Inductance variable par contact mobile, à variation
 par échelons</name>
         <name lang="zh">接线端子排7</name>
+        <name lang="zh_TW">接線端子台7</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

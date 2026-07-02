@@ -11,6 +11,7 @@
         <name lang="nl">Draaiknop met lamp (NO)</name>
         <name lang="pl">Łącznik obrotowy przełączny, podświetlony</name>
         <name lang="zh">触点015</name>
+        <name lang="zh_TW">接點015</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -12,5 +12,6 @@
         <name lang="pl">Przekładniki</name>
         <name lang="ru">Трансформаторы тока</name>
         <name lang="zh">电流互感器</name>
+        <name lang="zh_TW">電流互感器</name>
     </names>
 </qet-directory>

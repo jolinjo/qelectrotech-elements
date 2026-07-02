@@ -5,6 +5,7 @@
         <name lang="cs">i-7520 - Izolovaný převodník RS-232 - RS-485</name>
         <name lang="en">i-7520 - Isolated RS-232 to RS-485 Converter</name>
         <name lang="zh">I-7520 RS-232转RS-485转换器</name>
+        <name lang="zh_TW">I-7520 RS-232轉RS-485轉換器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RS-232 to RS-485 Converter</elementInformation>

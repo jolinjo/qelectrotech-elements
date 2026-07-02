@@ -14,6 +14,7 @@
         <name lang="pl">750-377</name>
         <name lang="pt">750-377</name>
         <name lang="zh">WAGO 0750-0377 耦合器</name>
+        <name lang="zh_TW">WAGO 0750-0377 耦合器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">ProfiNet IO advanced ECO Coupler</elementInformation>

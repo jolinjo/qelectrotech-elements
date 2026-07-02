@@ -12,6 +12,7 @@
         <name lang="nl">Emergency stop</name>
         <name lang="pl">Emergency stop</name>
         <name lang="zh">我的紧急停止元件</name>
+        <name lang="zh_TW">我的緊急停止元件</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

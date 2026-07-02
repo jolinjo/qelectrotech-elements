@@ -5,6 +5,7 @@
         <name lang="cs">ABL8BBU24400</name>
         <name lang="en">ABL8BBU24400</name>
         <name lang="zh">电池控制模块</name>
+        <name lang="zh_TW">電池控制模組</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

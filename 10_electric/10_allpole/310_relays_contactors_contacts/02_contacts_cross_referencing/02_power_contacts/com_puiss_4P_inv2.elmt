@@ -6,6 +6,7 @@
         <name lang="en">Contactor 2 changeover 4 poles</name>
         <name lang="fr">Contacteur 2 inverseur 4 poles</name>
         <name lang="zh">4极常开功率触点反向2</name>
+        <name lang="zh_TW">4極常開功率接點反向2</name>
     </names>
     <kindInformations>
         <kindInformation name="number" show="1">4</kindInformation>

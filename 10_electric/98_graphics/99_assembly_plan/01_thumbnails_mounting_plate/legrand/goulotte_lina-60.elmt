@@ -7,6 +7,7 @@
         <name lang="en">Wiring duct 60mm</name>
         <name lang="fr">Goulotte de câblage 60mm</name>
         <name lang="zh">丽娜60线槽</name>
+        <name lang="zh_TW">麗娜60線槽</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Legrand</elementInformation>

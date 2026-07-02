@@ -11,6 +11,7 @@
         <name lang="nl">Analoog ingang, enkel</name>
         <name lang="pl">Wejście analogowe</name>
         <name lang="zh">KNX 传感器 031</name>
+        <name lang="zh_TW">KNX 感測器 031</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

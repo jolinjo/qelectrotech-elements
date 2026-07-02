@@ -5,6 +5,7 @@
         <name lang="cs">Převodník úrovně I2C</name>
         <name lang="en">I2C Level Shifter</name>
         <name lang="zh">I2C电平转换器</name>
+        <name lang="zh_TW">I2C電平轉換器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

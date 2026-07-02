@@ -7,6 +7,7 @@
         <name lang="en">Switch-disconnector function; Isolating-switch function</name>
         <name lang="fr">Fonction interrupteur-sectionneur</name>
         <name lang="zh">接线端子（可断带标记）</name>
+        <name lang="zh_TW">接線端子（可斷帶標記）</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -11,6 +11,7 @@
         <name lang="nl">Referentie volgend spoel</name>
         <name lang="pl">Odsyłacz - cewka (pionowo)</name>
         <name lang="zh">线圈2垂直参考</name>
+        <name lang="zh_TW">線圈2垂直參考</name>
     </names>
     <informations>Author: Computer Shooter
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

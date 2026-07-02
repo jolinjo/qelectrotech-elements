@@ -12,6 +12,7 @@ pneumatique, à double effet NO/NC</name>
         <name lang="nl">pneumatisch/hydraulisch 2 pos (NC/NO)</name>
         <name lang="pl">Zestyk przełączny sterowany pneumatycznie lub hydraulicznie, dwukierunkowy</name>
         <name lang="zh">液压双作用常开常闭触点</name>
+        <name lang="zh_TW">液壓雙作用常開常閉接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

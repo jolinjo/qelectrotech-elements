@@ -14,6 +14,7 @@ Photocoupleur
 Isolateur optique, figuré avec diode
 luminescente et phototransistor</name>
         <name lang="zh">接线端子09</name>
+        <name lang="zh_TW">接線端子09</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

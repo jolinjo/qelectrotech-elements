@@ -5,6 +5,7 @@
         <name lang="cs">Napájecí svorkovnice EL9110 s diagnostikou</name>
         <name lang="en">EL9110 Potential supply with diag.</name>
         <name lang="zh">EL9110 电源滤波端子</name>
+        <name lang="zh_TW">EL9110 電源濾波端子</name>
     </names>
     <informations>Author: RDS for QelectroTech</informations>
     <description>

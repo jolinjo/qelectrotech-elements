@@ -5,6 +5,7 @@
         <name lang="cs">Roleta</name>
         <name lang="fr">Volet Roulant</name>
         <name lang="zh">卷帘</name>
+        <name lang="zh_TW">捲簾</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

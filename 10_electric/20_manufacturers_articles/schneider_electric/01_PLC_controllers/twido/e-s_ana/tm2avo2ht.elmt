@@ -11,6 +11,7 @@
         <name lang="nl">TM2 AVO 2HT (Uitgangen ana)</name>
         <name lang="pl">TM2 AVO 2HT (wyjścia ana)</name>
         <name lang="zh">TM2 模拟量输出 2 路 高温</name>
+        <name lang="zh_TW">TM2 模擬量輸出 2 路 高溫</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

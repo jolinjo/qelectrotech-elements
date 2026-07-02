@@ -12,6 +12,7 @@
         <name lang="nl">Spanningsregelaar</name>
         <name lang="pl">Regulator indukcyjny trójfazowy (forma 2)</name>
         <name lang="zh">三相感应调节器2</name>
+        <name lang="zh_TW">三相感應調節器2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -6,5 +6,6 @@
         <name lang="fr">Eaux</name>
         <name lang="ko">중앙집수식 급수</name>
         <name lang="zh">空气-水</name>
+        <name lang="zh_TW">空氣-水</name>
     </names>
 </qet-directory>

@@ -5,6 +5,7 @@
         <name lang="en">6ES7193-6AR00-0AA0 BA 2xRJ45 PROFINET (LAN)</name>
         <name lang="nl">6ES7193-6AR00-0AA0 BA 2xRJ45 PROFINET (LAN)</name>
         <name lang="zh">6ES7193-6AR00-0AA0 总线适配器</name>
+        <name lang="zh_TW">6ES7193-6AR00-0AA0 匯流排介面卡</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

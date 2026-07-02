@@ -7,6 +7,7 @@
         <name lang="en">289-177</name>
         <name lang="fr">289-177</name>
         <name lang="zh">WAGO 0289-0177 接口模块</name>
+        <name lang="zh_TW">WAGO 0289-0177 介面模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Übergabemodul RJ45 RJ-45 crossover</elementInformation>

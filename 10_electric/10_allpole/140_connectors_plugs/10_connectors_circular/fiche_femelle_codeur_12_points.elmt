@@ -13,6 +13,7 @@
         <name lang="nl">Encoder M12 12Pin</name>
         <name lang="pl">Gniazdo dwunastostykowe</name>
         <name lang="zh">编码器母插头12点</name>
+        <name lang="zh_TW">編碼器母插頭12點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -15,6 +15,7 @@
         <name lang="pt">Beckhoff BC9191</name>
         <name lang="ru">Beckhoff BC9191</name>
         <name lang="zh">BC9191 元件</name>
+        <name lang="zh_TW">BC9191 元件</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

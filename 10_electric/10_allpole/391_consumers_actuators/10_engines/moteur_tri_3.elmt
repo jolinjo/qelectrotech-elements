@@ -9,6 +9,7 @@
         <name lang="pt">Motor trifásico</name>
         <name lang="ru">Трёхфазный эл. мотор</name>
         <name lang="zh">三相电动机3</name>
+        <name lang="zh_TW">三相電動機3</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

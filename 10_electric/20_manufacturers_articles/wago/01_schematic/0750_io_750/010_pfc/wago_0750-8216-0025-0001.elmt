@@ -14,6 +14,7 @@
         <name lang="pl">750-8216/025-001</name>
         <name lang="pt">750-8216/025-001</name>
         <name lang="zh">WAGO 0750-8216 控制器（带涂层，变体1）</name>
+        <name lang="zh_TW">WAGO 0750-8216 控制器（帶塗層，變體1）</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">PFC200 CS 2ETH RS CAN DPS Tele T</elementInformation>

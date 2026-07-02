@@ -5,6 +5,7 @@
         <name lang="de">SCN-USBR.02</name>
         <name lang="en">SCN-USBR.02</name>
         <name lang="zh">USB接口02元件</name>
+        <name lang="zh_TW">USB介面02元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">USB Interface</elementInformation>

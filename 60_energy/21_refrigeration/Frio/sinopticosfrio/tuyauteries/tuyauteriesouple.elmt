@@ -11,6 +11,7 @@
         <name lang="nl">Flexibele Pijp</name>
         <name lang="pl">Przewód elestyczny</name>
         <name lang="zh">软管</name>
+        <name lang="zh_TW">軟管</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

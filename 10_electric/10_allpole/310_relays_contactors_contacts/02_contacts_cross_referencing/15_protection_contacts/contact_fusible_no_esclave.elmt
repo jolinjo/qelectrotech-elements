@@ -12,6 +12,7 @@
         <name lang="nl">Thermisch bediend contact (NO)</name>
         <name lang="pl">Bezpiecznik wybijakowy z odzielnym zestykiem sygnalizacyjnym</name>
         <name lang="zh">熔断器常开从属触点</name>
+        <name lang="zh_TW">熔斷器常開從屬接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

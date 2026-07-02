@@ -12,6 +12,7 @@
         <name lang="nl">Cylinder 1zijdig + veer</name>
         <name lang="pl">Siłownik jednostronnego działania ze sprężyną powrotną</name>
         <name lang="zh">单作用弹簧复位缸</name>
+        <name lang="zh_TW">單作用彈簧復位缸</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

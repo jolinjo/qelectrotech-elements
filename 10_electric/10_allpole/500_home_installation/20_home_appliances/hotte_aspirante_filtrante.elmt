@@ -12,6 +12,7 @@
         <name lang="nl">Afzuigkap</name>
         <name lang="pl">Okap z wentylatorem i filtrem</name>
         <name lang="zh">过滤式抽油烟机</name>
+        <name lang="zh_TW">過濾式抽油煙機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -14,6 +14,7 @@
         <name lang="nl_BE">Gelijkspanning &gt; gelijkspanning DC &gt; DC</name>
         <name lang="pl">Zasilacz prądu stałego</name>
         <name lang="zh">直流-直流转换器</name>
+        <name lang="zh_TW">直流-直流轉換器</name>
     </names>
     <informations>EN 60617: 06-14-02</informations>
     <description>

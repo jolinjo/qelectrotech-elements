@@ -4,6 +4,7 @@
         <name lang="ca">Entrada analògica del miniservidor</name>
         <name lang="de">Miniserver analoger Eingang</name>
         <name lang="zh">迷你服务器模拟输入</name>
+        <name lang="zh_TW">迷你伺服器模擬輸入</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

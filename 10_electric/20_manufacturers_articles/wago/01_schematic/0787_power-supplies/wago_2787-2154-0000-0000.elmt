@@ -14,6 +14,7 @@
         <name lang="nl_BE">2787-2154</name>
         <name lang="pl">2787-2154</name>
         <name lang="zh">WAGO 2787-2154 电源模块</name>
+        <name lang="zh_TW">WAGO 2787-2154 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Pro2 1ph DC48V 2.5A</elementInformation>

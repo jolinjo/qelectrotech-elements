@@ -7,6 +7,7 @@
         <name lang="en">750-438</name>
         <name lang="fr">750-438</name>
         <name lang="zh">WAGO 0750-0438 本安隔离器</name>
+        <name lang="zh_TW">WAGO 0750-0438 本安隔離器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DI NAMUR, Ex i</elementInformation>

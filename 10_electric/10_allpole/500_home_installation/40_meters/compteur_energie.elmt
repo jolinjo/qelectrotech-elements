@@ -12,6 +12,7 @@
         <name lang="nl">Energiemeter</name>
         <name lang="pl">Licznik energii</name>
         <name lang="zh">电能表</name>
+        <name lang="zh_TW">電能表</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

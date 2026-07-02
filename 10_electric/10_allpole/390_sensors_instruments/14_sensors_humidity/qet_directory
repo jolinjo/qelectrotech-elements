@@ -12,5 +12,6 @@
         <name lang="pl">Czujnik wilgotności</name>
         <name lang="ru">Датчики влажности</name>
         <name lang="zh">湿度传感器</name>
+        <name lang="zh_TW">溼度感測器</name>
     </names>
 </qet-directory>

@@ -10,6 +10,7 @@ Richtung</name>
         <name lang="fr">Moteur linéaire asynchrone triphasé à
 déplacement dans un seul sens</name>
         <name lang="zh">接线端子排05</name>
+        <name lang="zh_TW">接線端子台05</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

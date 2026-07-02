@@ -9,6 +9,7 @@
         <name lang="nl">Regelaar temperatuur IC901</name>
         <name lang="pl">Regulator temperatury IC901</name>
         <name lang="zh">显示器_eliwel_ic901</name>
+        <name lang="zh_TW">顯示器_eliwel_ic901</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

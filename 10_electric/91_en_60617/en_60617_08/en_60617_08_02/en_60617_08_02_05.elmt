@@ -8,6 +8,7 @@
         <name lang="fr">Cos φ mètre,
 Indicateur du facteur de puissance</name>
         <name lang="zh">通过式端子</name>
+        <name lang="zh_TW">透過式端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -11,6 +11,7 @@
         <name lang="nl">type D tank met compartiment</name>
         <name lang="pl">D" wymiennik dzielony</name>
         <name lang="zh">挡板式水箱-加强型</name>
+        <name lang="zh_TW">擋板式水箱-加強型</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

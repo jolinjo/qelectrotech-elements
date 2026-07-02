@@ -15,6 +15,7 @@
         <name lang="pt">Disjunctor diferencial</name>
         <name lang="ru">Дифавтомат</name>
         <name lang="zh">漏电保护器2</name>
+        <name lang="zh_TW">漏電保護器2</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

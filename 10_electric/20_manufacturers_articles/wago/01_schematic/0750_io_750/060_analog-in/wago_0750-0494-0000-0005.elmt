@@ -7,6 +7,7 @@
         <name lang="en">750-494/000-005</name>
         <name lang="fr">750-494/000-005</name>
         <name lang="zh">WAGO 0750-0494 模拟量输入模块 (5线制)</name>
+        <name lang="zh_TW">WAGO 0750-0494 模擬量輸入模組 (5線制)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">3-phase power measurement, AC/DC 277V, external Shunts</elementInformation>

@@ -7,6 +7,7 @@
         <name lang="fr">Interrupteur sectionneur biphasé</name>
         <name lang="hu">Terheléskapcsoló karos 2 pólusú</name>
         <name lang="zh">双相隔离开关</name>
+        <name lang="zh_TW">雙相隔離開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

@@ -9,6 +9,7 @@
         <name lang="es">Facade SG1000</name>
         <name lang="fr">Façade SG1000</name>
         <name lang="zh">SG1000网关</name>
+        <name lang="zh_TW">SG1000閘道器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">S550</elementInformation>

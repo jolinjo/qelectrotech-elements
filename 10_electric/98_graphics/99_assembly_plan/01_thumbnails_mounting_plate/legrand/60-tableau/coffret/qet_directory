@@ -4,5 +4,6 @@
         <name lang="en">Cabinet</name>
         <name lang="fr">Coffret</name>
         <name lang="zh">配电箱</name>
+        <name lang="zh_TW">配電箱</name>
     </names>
 </qet-directory>

@@ -12,6 +12,7 @@
         <name lang="nl">vloeistofniveau sensor Bamo STE</name>
         <name lang="pl">Czujnik rezystancyjny Bamo STE</name>
         <name lang="zh">BAMO电阻式探头ES</name>
+        <name lang="zh_TW">BAMO電阻式探頭ES</name>
     </names>
     <informations>Rafart Renaud</informations>
     <description>

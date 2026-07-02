@@ -5,6 +5,7 @@
         <name lang="cs">Garáž 1f</name>
         <name lang="fr">Garage mono</name>
         <name lang="zh">车库单相建筑</name>
+        <name lang="zh_TW">車庫單相建築</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

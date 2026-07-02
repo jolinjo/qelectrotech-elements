@@ -12,6 +12,7 @@
         <name lang="nl">Droog kast</name>
         <name lang="pl">Suszarka</name>
         <name lang="zh">干衣柜</name>
+        <name lang="zh_TW">乾衣櫃</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

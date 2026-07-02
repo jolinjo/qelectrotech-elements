@@ -5,6 +5,7 @@
         <name lang="cs">Filtrace</name>
         <name lang="fr">Filtration</name>
         <name lang="zh">过滤</name>
+        <name lang="zh_TW">過濾</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

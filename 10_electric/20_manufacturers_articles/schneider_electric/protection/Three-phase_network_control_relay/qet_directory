@@ -3,5 +3,6 @@
         <name lang="cs">Třífázové hlídací relé</name>
         <name lang="en">Three-phase network control relay</name>
         <name lang="zh">三相网络控制继电器</name>
+        <name lang="zh_TW">三相網路控制繼電器</name>
     </names>
 </qet-directory>

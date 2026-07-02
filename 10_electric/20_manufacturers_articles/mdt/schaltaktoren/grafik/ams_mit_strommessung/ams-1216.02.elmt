@@ -5,6 +5,7 @@
         <name lang="de">AMS-1216.02</name>
         <name lang="en">AMS-1216.02</name>
         <name lang="zh">电流测量模块 12路16A</name>
+        <name lang="zh_TW">電流測量模組 12路16A</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">coil</kindInformation>

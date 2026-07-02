@@ -8,6 +8,7 @@
         <name lang="fr">Élément central d'alimentation avec coffret
 d'appareillage</name>
         <name lang="zh">接线端子排23</name>
+        <name lang="zh_TW">接線端子台23</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

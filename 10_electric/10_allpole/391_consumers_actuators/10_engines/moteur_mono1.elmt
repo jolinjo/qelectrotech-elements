@@ -9,6 +9,7 @@
         <name lang="it">Motore monofase</name>
         <name lang="nl">Motor  1fase</name>
         <name lang="zh">单相电动机1</name>
+        <name lang="zh_TW">單相電動機1</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

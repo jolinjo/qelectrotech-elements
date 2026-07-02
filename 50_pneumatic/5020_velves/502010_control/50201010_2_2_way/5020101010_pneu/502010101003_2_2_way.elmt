@@ -26,6 +26,7 @@
         <name lang="sr">2/2p_no [pneu]-[pneu]</name>
         <name lang="tr">2/2p_no [pneu]-[pneu]</name>
         <name lang="zh">2位2通阀3</name>
+        <name lang="zh_TW">2位2通閥3</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

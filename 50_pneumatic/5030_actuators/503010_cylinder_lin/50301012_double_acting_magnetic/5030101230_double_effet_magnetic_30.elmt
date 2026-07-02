@@ -26,6 +26,7 @@
         <name lang="sr">Двострано дејство + кочница на крају хода са обе стране + подесива + магнет + кочница нормално отворена</name>
         <name lang="tr">Çift etkili + her iki tarafta strok sonu freni + ayarlanabilir + mıknatıs + normalde açık fren</name>
         <name lang="zh">双作用磁性气缸30</name>
+        <name lang="zh_TW">雙作用磁性氣缸30</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

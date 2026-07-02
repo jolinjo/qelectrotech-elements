@@ -10,6 +10,7 @@
         <name lang="nl">EL2522</name>
         <name lang="nl_BE">EL2522</name>
         <name lang="zh">EL2522 脉冲输出端子（2通道）</name>
+        <name lang="zh_TW">EL2522 脈衝輸出端子（2通道）</name>
     </names>
     <informations>Author: RDS for QelectroTech</informations>
     <description>

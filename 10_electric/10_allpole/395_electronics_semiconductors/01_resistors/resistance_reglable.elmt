@@ -13,6 +13,7 @@
         <name lang="nl">Weerstand instelbaar</name>
         <name lang="pl">Rezystor regulacyjny</name>
         <name lang="zh">可调电阻</name>
+        <name lang="zh_TW">可調電阻</name>
     </names>
     <informations>EN 60617: 04-01-03</informations>
     <description>

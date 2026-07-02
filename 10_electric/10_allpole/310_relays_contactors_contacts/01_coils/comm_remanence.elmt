@@ -12,6 +12,7 @@
         <name lang="nl">remanent relais</name>
         <name lang="pl">Przekaźnik remanencyjny</name>
         <name lang="zh">剩磁触点</name>
+        <name lang="zh_TW">剩磁接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

@@ -11,6 +11,7 @@
         <name lang="nl">Thyristor tetrode</name>
         <name lang="pl">Tyrystor tetrodowy blokujący wstecznie</name>
         <name lang="zh">晶闸管_10</name>
+        <name lang="zh_TW">閘流體_10</name>
     </names>
     <informations>EN 60617: 05-04-10</informations>
     <description>

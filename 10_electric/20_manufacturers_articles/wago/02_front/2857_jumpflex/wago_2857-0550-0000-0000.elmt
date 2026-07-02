@@ -7,6 +7,7 @@
         <name lang="en">2857-550</name>
         <name lang="fr">2857-550</name>
         <name lang="zh">WAGO 2857-0550 保险丝端子</name>
+        <name lang="zh_TW">WAGO 2857-0550 保險絲端子</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Current Transducer 100 A AC/DC</elementInformation>

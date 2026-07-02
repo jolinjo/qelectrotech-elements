@@ -14,5 +14,6 @@
         <name lang="pl">cRIO</name>
         <name lang="pt">cRIO</name>
         <name lang="zh">CompactRIO控制器</name>
+        <name lang="zh_TW">CompactRIO控制器</name>
     </names>
 </qet-directory>

@@ -12,6 +12,7 @@
         <name lang="nl">Data ingangen (8 ingang)</name>
         <name lang="pl">Karta wejść (8 wejść)</name>
         <name lang="zh">通用PLC机架入口</name>
+        <name lang="zh_TW">通用PLC機架入口</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -3,5 +3,6 @@
         <name lang="cs">Dálkový spínač</name>
         <name lang="fr">Télérupteur</name>
         <name lang="zh">50-脉冲继电器</name>
+        <name lang="zh_TW">50-脈衝繼電器</name>
     </names>
 </qet-directory>

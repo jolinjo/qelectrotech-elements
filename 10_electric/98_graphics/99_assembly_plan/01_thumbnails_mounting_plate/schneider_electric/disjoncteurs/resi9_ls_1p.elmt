@@ -6,6 +6,7 @@
         <name lang="en">Resi9 Circuit-breaker 1P</name>
         <name lang="fr">Resi9 Disjoncteur 1P</name>
         <name lang="zh">Resi9 LS 1极</name>
+        <name lang="zh_TW">Resi9 LS 1極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">LS 1p</elementInformation>

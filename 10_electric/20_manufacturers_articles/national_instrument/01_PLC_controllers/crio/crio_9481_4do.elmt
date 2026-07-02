@@ -10,6 +10,7 @@
         <name lang="nl">cRIO 9481 4 relais uitgangen 2A gescheiden</name>
         <name lang="pl">cRIO - czterokanałowy moduł wyjść przekaźnikowych</name>
         <name lang="zh">cRIO 9481 4路数字量输出模块</name>
+        <name lang="zh_TW">cRIO 9481 4路數字量輸出模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

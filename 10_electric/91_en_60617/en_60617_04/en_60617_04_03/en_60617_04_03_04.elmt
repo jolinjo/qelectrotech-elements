@@ -8,6 +8,7 @@ s magnetickým jádrem se vzduchovou mezerou</name>
         <name lang="en">Inductor with gap in magnetic core</name>
         <name lang="fr">Inductance à noyau magnétique avec entrefer</name>
         <name lang="zh">接线端子排4</name>
+        <name lang="zh_TW">接線端子台4</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

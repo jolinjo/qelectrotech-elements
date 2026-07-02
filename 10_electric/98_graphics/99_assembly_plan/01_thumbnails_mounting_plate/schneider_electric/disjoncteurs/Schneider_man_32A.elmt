@@ -5,6 +5,7 @@
         <name lang="cs">Jistič 32A</name>
         <name lang="fr">Disjoncteur 32A</name>
         <name lang="zh">施耐德手动32A</name>
+        <name lang="zh_TW">施耐德手動32A</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider</elementInformation>

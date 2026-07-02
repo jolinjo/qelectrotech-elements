@@ -26,6 +26,7 @@
         <name lang="sr">пнеуматски мишић</name>
         <name lang="tr">pnömatik kas</name>
         <name lang="zh">气动肌肉</name>
+        <name lang="zh_TW">氣動肌肉</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

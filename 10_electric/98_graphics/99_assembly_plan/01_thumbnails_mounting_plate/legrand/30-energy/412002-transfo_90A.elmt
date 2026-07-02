@@ -5,6 +5,7 @@
         <name lang="cs">412002 - Otevřený transformátor proudu 90A</name>
         <name lang="fr">412002 - Transformateur de courant ouvert 90A</name>
         <name lang="zh">412002-90A变压器</name>
+        <name lang="zh_TW">412002-90A變壓器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Transformateur de courant ouvert 90A maximum</elementInformation>

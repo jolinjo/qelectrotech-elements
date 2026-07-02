@@ -4,6 +4,7 @@
         <name lang="ca">Tub de coure</name>
         <name lang="fr">Tube Cuivre</name>
         <name lang="zh">铜管</name>
+        <name lang="zh_TW">銅管</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

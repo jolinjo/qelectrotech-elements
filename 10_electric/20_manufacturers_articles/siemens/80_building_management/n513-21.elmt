@@ -9,6 +9,7 @@
         <name lang="nl">N513/21 uitbreidingsmodule op N513/11</name>
         <name lang="nl_BE">N513/21 uitbreidingsmodule op N513/11</name>
         <name lang="zh">n513-21 控制器</name>
+        <name lang="zh_TW">n513-21 控制器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

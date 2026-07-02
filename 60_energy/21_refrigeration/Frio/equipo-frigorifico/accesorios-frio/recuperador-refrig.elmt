@@ -6,6 +6,7 @@
         <name lang="es">Recuperador refrig.</name>
         <name lang="fr">Pompe à vide</name>
         <name lang="zh">制冷回收器</name>
+        <name lang="zh_TW">製冷回收器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

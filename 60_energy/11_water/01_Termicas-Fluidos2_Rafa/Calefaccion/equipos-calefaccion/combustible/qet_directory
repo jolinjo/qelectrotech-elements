@@ -7,5 +7,6 @@
         <name lang="fr">Gas-oil</name>
         <name lang="ko">디젤 연료</name>
         <name lang="zh">燃料</name>
+        <name lang="zh_TW">燃料</name>
     </names>
 </qet-directory>

@@ -10,6 +10,7 @@ Anreicherungstyp, P-Kanal</name>
         <name lang="fr">Transistor bipolaire à grille isolée (IGBT) de
 type à enrichissement, canal P</name>
         <name lang="zh">接线端子18</name>
+        <name lang="zh_TW">接線端子18</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

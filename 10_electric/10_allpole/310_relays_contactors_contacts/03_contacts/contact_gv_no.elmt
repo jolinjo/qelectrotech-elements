@@ -8,6 +8,7 @@
         <name lang="es">Contacto NA disyuntor GV termico magnético</name>
         <name lang="fr">Contact NO disjoncteur magnéto-thermique GV</name>
         <name lang="zh">主回路常开触点</name>
+        <name lang="zh_TW">主迴路常開接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

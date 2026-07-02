@@ -14,6 +14,7 @@
         <name lang="pt">Contacto simples (tempo retardado de ligado)</name>
         <name lang="ru">Контакт с задержкой при срабатывании (НР)</name>
         <name lang="zh">常开延时工作触点</name>
+        <name lang="zh_TW">常開延時工作接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">delayOn</kindInformation>

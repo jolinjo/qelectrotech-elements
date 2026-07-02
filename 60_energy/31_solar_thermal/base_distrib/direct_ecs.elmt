@@ -11,6 +11,7 @@
         <name lang="nl">type A wisselaar indirect + heetwatertank</name>
         <name lang="pl">A wymiennik posredni / zasobnik CWU</name>
         <name lang="zh">直接式生活热水</name>
+        <name lang="zh_TW">直接式生活熱水</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

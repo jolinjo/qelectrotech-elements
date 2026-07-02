@@ -10,6 +10,7 @@
         <name lang="nl">P -&gt; A B -&gt; T, P -&gt; B A -&gt; T 4-2</name>
         <name lang="pl">Zawór sterujący 4/2</name>
         <name lang="zh">4-2换向阀</name>
+        <name lang="zh_TW">4-2換向閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

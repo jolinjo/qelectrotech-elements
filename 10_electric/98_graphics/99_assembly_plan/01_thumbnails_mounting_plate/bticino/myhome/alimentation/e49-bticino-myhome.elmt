@@ -5,6 +5,7 @@
         <name lang="cs">Modulový zdroj MyHOME_Up 0,6A - 2 moduly - 230V~ et 27V=</name>
         <name lang="fr">Alimentation modulaire MyHOME_Up 0,6A - 2 modules - 230V~ et 27V=</name>
         <name lang="zh">e49-百得加-我的家</name>
+        <name lang="zh_TW">e49-百得加-我的家</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">BTicino E49</elementInformation>

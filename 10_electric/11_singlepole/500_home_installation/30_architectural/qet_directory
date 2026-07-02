@@ -13,5 +13,6 @@
         <name lang="pl">Rysunek architektoniczno-budowlany</name>
         <name lang="ru">Архитектурные</name>
         <name lang="zh">建筑电气</name>
+        <name lang="zh_TW">建築電氣</name>
     </names>
 </qet-directory>

@@ -10,6 +10,7 @@
         <name lang="nl">MY</name>
         <name lang="pl">MY</name>
         <name lang="zh">MY系列继电器</name>
+        <name lang="zh_TW">MY系列繼電器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

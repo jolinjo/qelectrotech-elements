@@ -26,6 +26,7 @@
         <name lang="sr">4/2m_nc [mech]-[spring]</name>
         <name lang="tr">4/2m_nc [mech]-[spring]</name>
         <name lang="zh">手动机械控制4/2换向阀</name>
+        <name lang="zh_TW">手動機械控制4/2換向閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

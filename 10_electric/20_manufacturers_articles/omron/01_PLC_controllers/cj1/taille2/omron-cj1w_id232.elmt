@@ -13,6 +13,7 @@
         <name lang="pl">OMRON-CJ1W_ID232</name>
         <name lang="pt">OMRON-CJ1W_ID232</name>
         <name lang="zh">欧姆龙CJ1W-ID232数字输入单元</name>
+        <name lang="zh_TW">歐姆龍CJ1W-ID232數字輸入單元</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

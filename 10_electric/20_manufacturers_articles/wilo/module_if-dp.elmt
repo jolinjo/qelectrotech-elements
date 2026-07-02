@@ -4,6 +4,7 @@
         <name lang="ca">Mòdul IF-DP</name>
         <name lang="fr">Module IF DP</name>
         <name lang="zh">模块_接口-差压</name>
+        <name lang="zh_TW">模組_介面-差壓</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Module IF DP</elementInformation>

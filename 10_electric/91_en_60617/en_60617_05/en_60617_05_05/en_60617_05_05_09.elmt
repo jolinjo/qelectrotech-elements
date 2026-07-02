@@ -9,6 +9,7 @@ N-Kana</name>
         <name lang="fr">Transistor à effet de champ à grille-jonction
 avec canal de type N</name>
         <name lang="zh">接线端子09</name>
+        <name lang="zh_TW">接線端子09</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

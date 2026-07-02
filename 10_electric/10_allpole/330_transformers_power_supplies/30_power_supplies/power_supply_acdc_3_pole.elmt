@@ -9,6 +9,7 @@
         <name lang="fr">Alimentation AC/DC tripolaire</name>
         <name lang="pl">Zasilacz trójfazowy</name>
         <name lang="zh">三极AC-DC电源</name>
+        <name lang="zh_TW">三極AC-DC電源</name>
     </names>
     <informations>EN 60617: 06-14-03</informations>
     <description>

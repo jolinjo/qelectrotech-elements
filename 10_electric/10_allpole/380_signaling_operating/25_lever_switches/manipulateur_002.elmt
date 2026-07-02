@@ -13,6 +13,7 @@
         <name lang="nl">Manipulator</name>
         <name lang="pl">Manipulator dwukierunkowy z powrotem samoczynnym</name>
         <name lang="zh">操纵器_002</name>
+        <name lang="zh_TW">操縱器_002</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -10,6 +10,7 @@
         <name lang="nl">Expansie tank</name>
         <name lang="pl">Naczynie wzbiorcze</name>
         <name lang="zh">加热容器_01</name>
+        <name lang="zh_TW">加熱容器_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -14,6 +14,7 @@
         <name lang="pl">Przetwornik ciśnienia</name>
         <name lang="pt">Conversor de pressão</name>
         <name lang="zh">压力电流转换器</name>
+        <name lang="zh_TW">壓力電流轉換器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -11,6 +11,7 @@
         <name lang="nl">Mengkraan</name>
         <name lang="pl">Bateria mieszająca</name>
         <name lang="zh">混合龙头01</name>
+        <name lang="zh_TW">混合龍頭01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

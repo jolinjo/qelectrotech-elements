@@ -5,6 +5,7 @@
         <name lang="cs">Portál</name>
         <name lang="fr">Portail</name>
         <name lang="zh">大门</name>
+        <name lang="zh_TW">大門</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

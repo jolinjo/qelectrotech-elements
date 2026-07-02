@@ -16,6 +16,7 @@
         <name lang="pt">Fonte de neutro</name>
         <name lang="ru">Нейтраль</name>
         <name lang="zh">中性线电源</name>
+        <name lang="zh_TW">中性線電源</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

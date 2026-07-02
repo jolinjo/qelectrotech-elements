@@ -6,6 +6,7 @@
         <name lang="pl">BMIO-01</name>
         <name lang="ru">BMIO-01</name>
         <name lang="zh">BMIO-01 数字量输入输出模块</name>
+        <name lang="zh_TW">BMIO-01 數字量輸入輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">ABB</elementInformation>

@@ -7,6 +7,7 @@
         <name lang="en">Conductors in a cable</name>
         <name lang="fr">Conducteur dans un câble</name>
         <name lang="zh">端子块</name>
+        <name lang="zh_TW">端子塊</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

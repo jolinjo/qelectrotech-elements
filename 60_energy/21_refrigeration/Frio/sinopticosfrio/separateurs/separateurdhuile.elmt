@@ -11,6 +11,7 @@
         <name lang="nl">Olie scheider</name>
         <name lang="pl">Separator oleju</name>
         <name lang="zh">油分离器</name>
+        <name lang="zh_TW">油分離器</name>
     </names>
     <informations>Rotation possible</informations>
     <description>

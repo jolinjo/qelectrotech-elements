@@ -10,6 +10,7 @@
         <name lang="it">Sensore di prossimità</name>
         <name lang="pl">Czujnik zbliżeniowy</name>
         <name lang="zh">接近传感器</name>
+        <name lang="zh_TW">接近感測器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

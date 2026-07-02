@@ -13,6 +13,7 @@
         <name lang="nl">Water eenheid 2</name>
         <name lang="pl">Moduł hydrauliczny n°2</name>
         <name lang="zh">液压模块_02</name>
+        <name lang="zh_TW">液壓模組_02</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

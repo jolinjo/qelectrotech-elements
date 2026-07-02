@@ -5,6 +5,7 @@
         <name lang="de">1-Wire Extension</name>
         <name lang="en">1-Wire Extension</name>
         <name lang="zh">单总线扩展模块</name>
+        <name lang="zh_TW">單匯流排擴充套件模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">1-Wire Extension</elementInformation>

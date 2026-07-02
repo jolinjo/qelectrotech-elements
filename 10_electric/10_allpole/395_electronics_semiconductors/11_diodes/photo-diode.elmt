@@ -12,6 +12,7 @@
         <name lang="nl">Fotodiode</name>
         <name lang="pl">Fotodioda</name>
         <name lang="zh">光电二极管</name>
+        <name lang="zh_TW">光電二極體</name>
     </names>
     <informations>EN 60617: 05-06-02</informations>
     <description>

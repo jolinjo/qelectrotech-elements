@@ -3,6 +3,7 @@
     <names>
         <name lang="en">lfu.usb.example.hmiet6400</name>
         <name lang="zh">USB 接口示例（左侧安装）</name>
+        <name lang="zh_TW">USB 介面示例（左側安裝）</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="label">HMIET6400</elementInformation>

@@ -6,6 +6,7 @@
         <name lang="en">ana out TM3AQ4: layout</name>
         <name lang="fr">sorties ana TM3AQ4: vue</name>
         <name lang="zh">TM3模拟量输出4通道布局</name>
+        <name lang="zh_TW">TM3模擬量輸出4通道佈局</name>
     </names>
     <informations>Author: The QElectroTech team
      License: see http://qelectrotech.org/wiki/doc/elements_license

@@ -10,6 +10,7 @@
         <name lang="nl">cRIO 9215</name>
         <name lang="pl">cRIO 9215</name>
         <name lang="zh">NI 9215 模拟量输入模块</name>
+        <name lang="zh_TW">NI 9215 模擬量輸入模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

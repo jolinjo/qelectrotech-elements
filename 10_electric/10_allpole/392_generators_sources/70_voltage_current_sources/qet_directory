@@ -12,5 +12,6 @@
         <name lang="pl">Źródła napięcia i prądu</name>
         <name lang="ru">Источники напряжения и тока</name>
         <name lang="zh">电压电流源</name>
+        <name lang="zh_TW">電壓電流源</name>
     </names>
 </qet-directory>

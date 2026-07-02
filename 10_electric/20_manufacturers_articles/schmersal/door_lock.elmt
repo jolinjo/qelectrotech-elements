@@ -12,6 +12,7 @@
         <name lang="nl">Door Lock</name>
         <name lang="pl">Door Lock</name>
         <name lang="zh">门锁</name>
+        <name lang="zh_TW">門鎖</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

@@ -5,5 +5,6 @@
         <name lang="en">Supply busbar</name>
         <name lang="fr">Peigne</name>
         <name lang="zh">母线排</name>
+        <name lang="zh_TW">母線排</name>
     </names>
 </qet-directory>

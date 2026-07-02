@@ -15,6 +15,7 @@
         <name lang="pt">Seccionador</name>
         <name lang="ru">Выключатель-предохранитель</name>
         <name lang="zh">熔断器1</name>
+        <name lang="zh_TW">熔斷器1</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

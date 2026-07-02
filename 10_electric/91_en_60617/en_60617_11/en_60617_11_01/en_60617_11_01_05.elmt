@@ -10,6 +10,7 @@ Schaltstation, allgemein (in Planung)</name>
         <name lang="fr">Sous-station,
 Poste (en projet)</name>
         <name lang="zh">接线端子（五线）</name>
+        <name lang="zh_TW">接線端子（五線）</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -7,5 +7,6 @@
         <name lang="fr">Schémas gaz</name>
         <name lang="ko">가스 회로도</name>
         <name lang="zh">燃气示意图</name>
+        <name lang="zh_TW">燃氣示意圖</name>
     </names>
 </qet-directory>

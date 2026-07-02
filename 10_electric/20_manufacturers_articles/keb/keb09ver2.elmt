@@ -6,6 +6,7 @@
         <name lang="fr">KEB 09 Ver. 3</name>
         <name lang="it">KEB 09 Ver. 3</name>
         <name lang="zh">Keb09版本2元件</name>
+        <name lang="zh_TW">Keb09版本2元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">https://www.keb.it/</elementInformation>

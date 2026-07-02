@@ -26,6 +26,7 @@
         <name lang="sr">Мотор скреће лево + променљива брзина</name>
         <name lang="tr">Motor sola dönüyor + değişken hız</name>
         <name lang="zh">电机</name>
+        <name lang="zh_TW">電機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

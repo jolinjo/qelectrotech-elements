@@ -7,6 +7,7 @@
         <name lang="en">Overground weather-proof enclosure, general symbol</name>
         <name lang="fr">Cabine ou armoire pour installation extérieure</name>
         <name lang="zh">接线端子排1</name>
+        <name lang="zh_TW">接線端子台1</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

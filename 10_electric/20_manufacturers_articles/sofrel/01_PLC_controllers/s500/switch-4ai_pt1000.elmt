@@ -5,6 +5,7 @@
         <name lang="cs">Přepínač 4Ai PT1000/NI1000</name>
         <name lang="fr">Switch 4Ai PT1000/NI1000</name>
         <name lang="zh">4AI PT1000开关量输入模块</name>
+        <name lang="zh_TW">4AI PT1000開關量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Carte d'entrées analogiques</elementInformation>

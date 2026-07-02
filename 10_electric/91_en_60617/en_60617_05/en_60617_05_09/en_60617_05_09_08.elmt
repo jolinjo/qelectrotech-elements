@@ -8,6 +8,7 @@ zobrazena s baňkou</name>
         <name lang="en">Closed slow-wave structure</name>
         <name lang="fr">Structure à retard fermée</name>
         <name lang="zh">接线端子排</name>
+        <name lang="zh_TW">接線端子台</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

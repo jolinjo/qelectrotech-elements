@@ -4,5 +4,6 @@
         <name lang="en">I/O ANA</name>
         <name lang="fr">E/S ANA</name>
         <name lang="zh">E-S 模拟量</name>
+        <name lang="zh_TW">E-S 模擬量</name>
     </names>
 </qet-directory>

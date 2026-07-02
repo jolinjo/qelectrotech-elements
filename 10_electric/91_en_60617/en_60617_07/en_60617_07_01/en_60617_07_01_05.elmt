@@ -7,6 +7,7 @@
         <name lang="en">Automatic tripping function</name>
         <name lang="fr">Fonction déclenchement automatique</name>
         <name lang="zh">接线端子（带标记）</name>
+        <name lang="zh_TW">接線端子（帶標記）</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

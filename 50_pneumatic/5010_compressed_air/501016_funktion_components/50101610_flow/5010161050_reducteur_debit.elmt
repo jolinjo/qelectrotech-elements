@@ -26,6 +26,7 @@
         <name lang="sr">Подесив пригушни вентил у једном правцу</name>
         <name lang="tr">Tek yönlü ayarlanabilir gaz kelebeği</name>
         <name lang="zh">流量阀</name>
+        <name lang="zh_TW">流量閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

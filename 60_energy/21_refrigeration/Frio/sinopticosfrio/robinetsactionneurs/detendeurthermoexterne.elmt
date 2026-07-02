@@ -10,6 +10,7 @@
         <name lang="nl">Expansieventiel extern</name>
         <name lang="pl">Zawór termostatyczny zewnętrzny</name>
         <name lang="zh">外平衡热力膨胀阀</name>
+        <name lang="zh_TW">外平衡熱力膨脹閥</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

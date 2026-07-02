@@ -7,6 +7,7 @@
         <name lang="fr">TTA Weidmüller</name>
         <name lang="hu">TTA Weidmüller</name>
         <name lang="zh">tta_meroatalakito</name>
+        <name lang="zh_TW">tta_meroatalakito</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Weidmüller</elementInformation>

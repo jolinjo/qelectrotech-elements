@@ -10,6 +10,7 @@
         <name lang="nl">Buffervat allSTOR VPS 1000/3 - E</name>
         <name lang="pl">Buffervat allSTOR VPS 1000/3 - E</name>
         <name lang="zh">Allstor VPS 1000-3-E 缓冲水箱</name>
+        <name lang="zh_TW">Allstor VPS 1000-3-E 緩衝水箱</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">VPS 1000/3 - E</elementInformation>

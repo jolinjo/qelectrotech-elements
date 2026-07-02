@@ -15,6 +15,7 @@
         <name lang="pt">Interruptor 2 posições</name>
         <name lang="ru">Переключатель 2-х позиционный</name>
         <name lang="zh">015_双位开关</name>
+        <name lang="zh_TW">015_雙位開關</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

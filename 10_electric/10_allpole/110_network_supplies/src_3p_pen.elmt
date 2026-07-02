@@ -15,6 +15,7 @@
         <name lang="pl">Linia trójfazowa (PEN)</name>
         <name lang="ru">Трёхполюсный + PEN</name>
         <name lang="zh">三相PEN线电源</name>
+        <name lang="zh_TW">三相PEN線電源</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

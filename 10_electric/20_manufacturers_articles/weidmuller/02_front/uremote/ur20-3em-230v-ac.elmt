@@ -7,6 +7,7 @@
         <name lang="en">UR20-3EM-230V-AC</name>
         <name lang="fr">UR20-3EM-230V-AC</name>
         <name lang="zh">ur20-3em-230v-ac</name>
+        <name lang="zh_TW">ur20-3em-230v-ac</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">UR20-3EM-230V-AC</elementInformation>

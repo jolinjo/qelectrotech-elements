@@ -5,6 +5,7 @@
         <name lang="de">STC-0960.01</name>
         <name lang="en">STC-0960.01</name>
         <name lang="zh">STC-0960.01 元件</name>
+        <name lang="zh_TW">STC-0960.01 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">KNX Bus Power Supply</elementInformation>

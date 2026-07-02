@@ -11,6 +11,7 @@
         <name lang="nl">Diac</name>
         <name lang="pl">Diak</name>
         <name lang="zh">双向触发二极管</name>
+        <name lang="zh_TW">雙向觸發二極體</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

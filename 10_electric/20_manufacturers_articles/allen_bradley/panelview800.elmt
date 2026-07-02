@@ -6,6 +6,7 @@
         <name lang="en">PanelView 800</name>
         <name lang="fr">PanelView 800</name>
         <name lang="zh">PanelView 800 触摸屏</name>
+        <name lang="zh_TW">PanelView 800 觸控式螢幕</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">PanelView 800</elementInformation>

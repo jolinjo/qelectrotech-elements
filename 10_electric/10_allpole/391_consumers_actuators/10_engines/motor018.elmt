@@ -14,6 +14,7 @@
         <name lang="pt">Motor trifásico</name>
         <name lang="ru">Однофазный эл. мотор</name>
         <name lang="zh">电动机018</name>
+        <name lang="zh_TW">電動機018</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -6,6 +6,7 @@
         <name lang="fr">Radiateur</name>
         <name lang="pl">Wymiennik ciepła</name>
         <name lang="zh">散热器1</name>
+        <name lang="zh_TW">散熱器1</name>
     </names>
     <informations>cbh41</informations>
     <description>

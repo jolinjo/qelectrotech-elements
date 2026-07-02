@@ -12,6 +12,7 @@ pneumatique, à simple effet</name>
         <name lang="nl">pneumatisch/hydraulisch 1 pos (NO)</name>
         <name lang="pl">Zestyk zwierny sterowany pneumatycznie lub hydraulicznie, jednokierunkowy</name>
         <name lang="zh">液压单作用常开触点</name>
+        <name lang="zh_TW">液壓單作用常開接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

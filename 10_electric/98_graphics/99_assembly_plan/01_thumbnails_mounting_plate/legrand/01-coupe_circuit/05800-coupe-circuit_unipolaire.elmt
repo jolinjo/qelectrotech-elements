@@ -5,6 +5,7 @@
         <name lang="cs">05800 - Pojistkový odpínač 1P</name>
         <name lang="fr">05800 - Coupe-circuit unipolaire</name>
         <name lang="zh">单极断路器</name>
+        <name lang="zh_TW">單極斷路器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Coupe-circuit domestique unipolaire pour cartouche cylindrique miniature 5x20mm 250V~</elementInformation>

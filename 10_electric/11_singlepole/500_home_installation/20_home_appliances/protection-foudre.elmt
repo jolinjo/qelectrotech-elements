@@ -6,6 +6,7 @@
         <name lang="fr">Protection Foudre</name>
         <name lang="pl">Ochrona odgromowa</name>
         <name lang="zh">防雷保护</name>
+        <name lang="zh_TW">防雷保護</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

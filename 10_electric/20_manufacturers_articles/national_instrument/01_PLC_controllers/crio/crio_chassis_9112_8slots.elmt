@@ -10,6 +10,7 @@
         <name lang="nl">Achterplaat cRIO 9112 - 8 pos</name>
         <name lang="pl">cRIO 9112 - podstawa montażowa ośmio modułowa</name>
         <name lang="zh">cRIO 9112 8槽机箱</name>
+        <name lang="zh_TW">cRIO 9112 8槽機箱</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

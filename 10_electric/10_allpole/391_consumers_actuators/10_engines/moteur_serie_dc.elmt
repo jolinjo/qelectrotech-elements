@@ -12,6 +12,7 @@
         <name lang="nl">Motor DC Serie</name>
         <name lang="pl">Silnik szeregowy prądu stałego</name>
         <name lang="zh">直流串励电动机</name>
+        <name lang="zh_TW">直流串勵電動機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

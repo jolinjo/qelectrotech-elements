@@ -12,6 +12,7 @@
         <name lang="pl">Oznaczenie przewodu czterożyłowego</name>
         <name lang="ru">Кабель 3 жилы + PE</name>
         <name lang="zh">4芯电缆</name>
+        <name lang="zh_TW">4芯電纜</name>
     </names>
     <elementInformations/>
     <informations>Author: The QElectroTech team&#xd;

@@ -16,6 +16,7 @@
         <name lang="pt">Seccionador</name>
         <name lang="ru">Выключатель-разъеденитель</name>
         <name lang="zh">四极隔离开关</name>
+        <name lang="zh_TW">四極隔離開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

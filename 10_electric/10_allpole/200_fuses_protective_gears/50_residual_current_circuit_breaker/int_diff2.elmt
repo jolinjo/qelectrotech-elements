@@ -15,6 +15,7 @@
         <name lang="pt">Interruptor diferencial</name>
         <name lang="ru">УЗО</name>
         <name lang="zh">差动开关2</name>
+        <name lang="zh_TW">差動開關2</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

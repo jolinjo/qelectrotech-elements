@@ -16,5 +16,6 @@
         <name lang="pt">Porta fusíveis</name>
         <name lang="ru">Выключатели-предохранители</name>
         <name lang="zh">10_熔断器</name>
+        <name lang="zh_TW">10_熔斷器</name>
     </names>
 </qet-directory>

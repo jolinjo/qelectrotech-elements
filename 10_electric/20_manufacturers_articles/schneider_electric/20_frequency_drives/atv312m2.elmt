@@ -10,6 +10,7 @@
         <name lang="nl">ATV312-M2</name>
         <name lang="pl">ATV312-M2</name>
         <name lang="zh">ATV312 单相变频器</name>
+        <name lang="zh_TW">ATV312 單相變頻器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

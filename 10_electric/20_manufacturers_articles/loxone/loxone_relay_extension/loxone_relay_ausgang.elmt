@@ -4,6 +4,7 @@
         <name lang="ca">Sortida de relé Loxone</name>
         <name lang="de">Loxone Relay Ausgang</name>
         <name lang="zh">洛克斯继电器输出</name>
+        <name lang="zh_TW">洛克斯繼電器輸出</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

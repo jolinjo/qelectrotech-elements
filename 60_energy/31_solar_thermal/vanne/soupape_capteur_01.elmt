@@ -11,6 +11,7 @@
         <name lang="nl">thermische Bulb</name>
         <name lang="pl">Czujnik temperatury zaworu</name>
         <name lang="zh">传感器安全阀01</name>
+        <name lang="zh_TW">感測器安全閥01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

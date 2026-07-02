@@ -11,6 +11,7 @@
         <name lang="nl">Watersproei automatisch</name>
         <name lang="pl">Automatyczne podlewanie</name>
         <name lang="zh">自动灌溉</name>
+        <name lang="zh_TW">自動灌溉</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

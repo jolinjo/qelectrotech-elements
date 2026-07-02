@@ -5,6 +5,7 @@
         <name lang="fr">KTP700 HMI</name>
         <name lang="it">KTP700 HMI</name>
         <name lang="zh">KTP700-2 触摸屏</name>
+        <name lang="zh_TW">KTP700-2 觸控式螢幕</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">PANNELLO OPERATORE</elementInformation>

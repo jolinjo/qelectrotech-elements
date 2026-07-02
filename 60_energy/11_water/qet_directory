@@ -12,5 +12,6 @@
         <name lang="ko">수도</name>
         <name lang="pl">Instalacje wodne</name>
         <name lang="zh">水</name>
+        <name lang="zh_TW">水</name>
     </names>
 </qet-directory>

@@ -5,6 +5,7 @@
         <name lang="cs">i-7514U-G - 4kanálový izolovaný Hub RS-485</name>
         <name lang="en">i-7514U-G - 4CH Isolated RS-485 Hub</name>
         <name lang="zh">I-7514U-G USB转RS-485转换器</name>
+        <name lang="zh_TW">I-7514U-G USB轉RS-485轉換器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">4CH Isolated RS-485 Hub</elementInformation>

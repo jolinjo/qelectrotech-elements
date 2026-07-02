@@ -7,6 +7,7 @@
         <name lang="en">F204 A</name>
         <name lang="fr">F204 A</name>
         <name lang="zh">012_abb_漏电保护器_4极</name>
+        <name lang="zh_TW">012_abb_漏電保護器_4極</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Fehlerstromschutzschalter (FI 4P) (RCD 4P)</elementInformation>

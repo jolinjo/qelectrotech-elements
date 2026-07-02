@@ -13,6 +13,7 @@
         <name lang="nl">Relays met opkomvertraging</name>
         <name lang="pl">Przekaźnik działający ze zwłoką przy wzbudzeniu</name>
         <name lang="zh">延时闭合触点</name>
+        <name lang="zh_TW">延時閉合接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

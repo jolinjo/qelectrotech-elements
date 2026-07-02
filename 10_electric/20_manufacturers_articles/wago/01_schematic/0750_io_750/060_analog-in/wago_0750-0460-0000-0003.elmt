@@ -14,6 +14,7 @@
         <name lang="pl">750-460/000-003</name>
         <name lang="pt">750-460/000-003</name>
         <name lang="zh">WAGO 0750-0460 模拟量输入模块 (3线制)</name>
+        <name lang="zh_TW">WAGO 0750-0460 模擬量輸入模組 (3線制)</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">4AI / 4Ch. RTD (Pt1000)</elementInformation>

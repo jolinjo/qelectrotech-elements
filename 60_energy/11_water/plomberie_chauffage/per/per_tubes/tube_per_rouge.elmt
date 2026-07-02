@@ -4,6 +4,7 @@
         <name lang="ca">PER tub</name>
         <name lang="fr">Tube PER</name>
         <name lang="zh">红色PER管</name>
+        <name lang="zh_TW">紅色PER管</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

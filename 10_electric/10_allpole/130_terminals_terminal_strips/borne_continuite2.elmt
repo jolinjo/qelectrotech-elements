@@ -15,6 +15,7 @@
         <name lang="pt">Terminal de combinação</name>
         <name lang="ru">Клеммное соединение</name>
         <name lang="zh">连续性接线端子2</name>
+        <name lang="zh_TW">連續性接線端子2</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

@@ -4,5 +4,6 @@
         <name lang="de">Dimmer</name>
         <name lang="fr">Variateur</name>
         <name lang="zh">调光器</name>
+        <name lang="zh_TW">調光器</name>
     </names>
 </qet-directory>

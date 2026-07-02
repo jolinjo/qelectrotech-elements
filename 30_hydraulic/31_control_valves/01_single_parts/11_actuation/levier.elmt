@@ -12,6 +12,7 @@
         <name lang="nl">hefboom</name>
         <name lang="pl">Dźwignia</name>
         <name lang="zh">杠杆</name>
+        <name lang="zh_TW">槓桿</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -12,6 +12,7 @@
         <name lang="nl">Label houder omlaag</name>
         <name lang="pl">Dół</name>
         <name lang="zh">标签架下降</name>
+        <name lang="zh_TW">標籤架下降</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -9,6 +9,7 @@
         <name lang="fr">ABL8RPS24050</name>
         <name lang="pl">Zasilacz trójfazowy</name>
         <name lang="zh">ABL8RPS24050 电源模块</name>
+        <name lang="zh_TW">ABL8RPS24050 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">ABL8RPS24050</elementInformation>

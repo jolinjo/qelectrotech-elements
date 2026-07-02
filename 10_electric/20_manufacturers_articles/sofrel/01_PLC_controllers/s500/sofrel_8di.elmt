@@ -8,6 +8,7 @@
         <name lang="fr">Carte 8 DI</name>
         <name lang="it">Scheda 8Di</name>
         <name lang="zh">Sofrel 8DI数字量输入模块</name>
+        <name lang="zh_TW">Sofrel 8DI數字量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Carte d'entrées digitale</elementInformation>

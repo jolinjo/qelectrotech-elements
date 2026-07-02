@@ -12,5 +12,6 @@
         <name lang="pl">Ogniwa i baterie</name>
         <name lang="ru">Батареи</name>
         <name lang="zh">电池</name>
+        <name lang="zh_TW">電池</name>
     </names>
 </qet-directory>

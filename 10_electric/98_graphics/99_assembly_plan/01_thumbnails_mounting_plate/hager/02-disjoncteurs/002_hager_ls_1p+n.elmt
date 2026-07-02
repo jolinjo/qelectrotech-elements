@@ -7,6 +7,7 @@
         <name lang="en">MBN516</name>
         <name lang="fr">MBN516</name>
         <name lang="zh">002_海格_小型断路器_1P+N</name>
+        <name lang="zh_TW">002_海格_小型斷路器_1P+N</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Leitungsschutzschalter (LS 1P+N) B 16A</elementInformation>

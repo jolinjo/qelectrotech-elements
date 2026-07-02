@@ -11,6 +11,7 @@
         <name lang="nl">Constante druk klep links</name>
         <name lang="pl">Zawór stałego ćiśnienia (lewy)</name>
         <name lang="zh">定压阀左</name>
+        <name lang="zh_TW">定壓閥左</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

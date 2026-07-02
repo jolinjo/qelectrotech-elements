@@ -15,6 +15,7 @@
         <name lang="pt">Interruptor de potência contactor</name>
         <name lang="ru">Контакт контактора (НР)</name>
         <name lang="zh">常开功率触点6</name>
+        <name lang="zh_TW">常開功率接點6</name>
     </names>
     <kindInformations>
         <kindInformation name="type">power</kindInformation>

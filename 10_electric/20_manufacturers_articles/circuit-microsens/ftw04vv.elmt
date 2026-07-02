@@ -6,6 +6,7 @@
         <name lang="de">Raumfühler für relative Feuchte und Temperatur</name>
         <name lang="en">Room sensor for relative humidity and temperature</name>
         <name lang="zh">FTW04VV</name>
+        <name lang="zh_TW">FTW04VV</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">Raumbediengerät</elementInformation>

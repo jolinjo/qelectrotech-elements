@@ -5,6 +5,7 @@
         <name lang="en">tamodulator</name>
         <name lang="fr">Vanne Ta-modulator</name>
         <name lang="zh">TA调节器</name>
+        <name lang="zh_TW">TA調節器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">IMI-TA</elementInformation>

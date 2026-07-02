@@ -6,6 +6,7 @@
         <name lang="en">in/out ana TM3AM6: layout</name>
         <name lang="fr">entrées/sorties ana TM3AM6: vue</name>
         <name lang="zh">TM3模拟量混合6通道布局</name>
+        <name lang="zh_TW">TM3模擬量混合6通道佈局</name>
     </names>
     <informations>Author: The QElectroTech team
      License: see http://qelectrotech.org/wiki/doc/elements_license

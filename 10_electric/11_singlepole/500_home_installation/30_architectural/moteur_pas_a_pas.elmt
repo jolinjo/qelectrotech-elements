@@ -12,6 +12,7 @@
         <name lang="nl">Stappenmotor</name>
         <name lang="pl">Silnik krokowy</name>
         <name lang="zh">步进电机</name>
+        <name lang="zh_TW">步進電機</name>
     </names>
     <informations>EN 60617: 06-04-03</informations>
     <description>

@@ -9,6 +9,7 @@
         <name lang="nl">Arduino Mega 2560 Ethernet</name>
         <name lang="pl">Arduino Mega 2560 Ethernet</name>
         <name lang="zh">Arduino Mega 2560以太网</name>
+        <name lang="zh_TW">Arduino Mega 2560乙太網</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

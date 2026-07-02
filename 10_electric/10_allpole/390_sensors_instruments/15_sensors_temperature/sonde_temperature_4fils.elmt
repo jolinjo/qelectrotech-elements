@@ -12,6 +12,7 @@
         <name lang="nl">Temperatuur sensor</name>
         <name lang="pl">Czujnik temperatury</name>
         <name lang="zh">四线温度探头</name>
+        <name lang="zh_TW">四線溫度探頭</name>
     </names>
     <informations>S.DEFFAUX
 Author: The QElectroTech team

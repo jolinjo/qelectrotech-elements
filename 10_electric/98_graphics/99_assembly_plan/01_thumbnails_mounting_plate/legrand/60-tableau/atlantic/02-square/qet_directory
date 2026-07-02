@@ -4,5 +4,6 @@
         <name lang="en">Square</name>
         <name lang="fr">Carré</name>
         <name lang="zh">02-方形</name>
+        <name lang="zh_TW">02-方形</name>
     </names>
 </qet-directory>

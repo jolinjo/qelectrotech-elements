@@ -6,6 +6,7 @@
         <name lang="fr">Contact temporisé</name>
         <name lang="hu">Késleltetett működésű záróérintkező</name>
         <name lang="zh">延时断开触点</name>
+        <name lang="zh_TW">延時斷開接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">delayOff</kindInformation>

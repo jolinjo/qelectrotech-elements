@@ -9,6 +9,7 @@
         <name lang="pt">Contacto relé térmico (NO)</name>
         <name lang="ru">Контакт теплового реле (НР)</name>
         <name lang="zh">继电器触点</name>
+        <name lang="zh_TW">繼電器接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

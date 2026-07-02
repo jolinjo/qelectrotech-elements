@@ -12,5 +12,6 @@
         <name lang="pl">AnalogIN</name>
         <name lang="ru">AnalogIN</name>
         <name lang="zh">060_模拟输入</name>
+        <name lang="zh_TW">060_模擬輸入</name>
     </names>
 </qet-directory>

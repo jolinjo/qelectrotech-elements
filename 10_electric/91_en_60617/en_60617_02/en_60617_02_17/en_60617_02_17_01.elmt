@@ -12,6 +12,7 @@ Ubicación de la falla)</name>
         <name lang="fr">Défaut (marquage de l'emplacement supposé
 d'un défaut)</name>
         <name lang="zh">接线端子</name>
+        <name lang="zh_TW">接線端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

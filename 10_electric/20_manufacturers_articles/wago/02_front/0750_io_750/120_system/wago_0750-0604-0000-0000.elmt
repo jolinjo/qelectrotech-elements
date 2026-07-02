@@ -7,6 +7,7 @@
         <name lang="en">750-604</name>
         <name lang="fr">750-604</name>
         <name lang="zh">WAGO 750-604 电源模块 24V DC 带诊断 扩展</name>
+        <name lang="zh_TW">WAGO 750-604 電源模組 24V DC 帶診斷 擴充套件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Connection Module DC 0V</elementInformation>

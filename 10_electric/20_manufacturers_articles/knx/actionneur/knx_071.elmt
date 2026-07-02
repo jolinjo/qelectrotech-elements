@@ -12,6 +12,7 @@
         <name lang="nl_BE">Elektrische verwarming</name>
         <name lang="pl">Ogrzewacz elektryczny</name>
         <name lang="zh">KNX 071 执行器</name>
+        <name lang="zh_TW">KNX 071 執行器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

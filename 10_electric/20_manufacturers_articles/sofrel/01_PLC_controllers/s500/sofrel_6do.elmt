@@ -5,6 +5,7 @@
         <name lang="cs">6 DO</name>
         <name lang="fr">6 DO</name>
         <name lang="zh">Sofrel 6DO数字量输出模块</name>
+        <name lang="zh_TW">Sofrel 6DO數字量輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">6 DO</elementInformation>

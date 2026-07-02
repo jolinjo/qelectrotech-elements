@@ -5,6 +5,7 @@
         <name lang="cs">Vývod 1f</name>
         <name lang="fr">Cadre vide tri</name>
         <name lang="zh">三相框架</name>
+        <name lang="zh_TW">三相框架</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

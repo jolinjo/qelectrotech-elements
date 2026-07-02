@@ -7,6 +7,7 @@
         <name lang="en">Storage electrode</name>
         <name lang="fr">Électrodes de déviation latérale</name>
         <name lang="zh">接线端子14</name>
+        <name lang="zh_TW">接線端子14</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

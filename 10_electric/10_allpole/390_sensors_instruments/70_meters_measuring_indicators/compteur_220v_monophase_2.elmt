@@ -12,6 +12,7 @@
         <name lang="nl">KWh meter 230V</name>
         <name lang="pl">Licznik jednofazowy</name>
         <name lang="zh">220V单相电能表2</name>
+        <name lang="zh_TW">220V單相電能表2</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

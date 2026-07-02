@@ -10,6 +10,7 @@
         <name lang="nl">Label Noodstop (pl)</name>
         <name lang="pl">Etykieta - Zatrzymanie awaryjne - pl</name>
         <name lang="zh">标签AU PL</name>
+        <name lang="zh_TW">標籤AU PL</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

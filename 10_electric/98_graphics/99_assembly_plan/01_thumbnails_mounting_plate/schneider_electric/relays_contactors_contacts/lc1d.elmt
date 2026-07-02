@@ -10,6 +10,7 @@
         <name lang="nl">LC1D</name>
         <name lang="pl">LC1D</name>
         <name lang="zh">LC1D 接触器</name>
+        <name lang="zh_TW">LC1D 接觸器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

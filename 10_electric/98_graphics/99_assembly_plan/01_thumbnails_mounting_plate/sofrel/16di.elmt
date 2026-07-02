@@ -5,6 +5,7 @@
         <name lang="cs">16DI</name>
         <name lang="fr">16DI</name>
         <name lang="zh">16路数字输入</name>
+        <name lang="zh_TW">16路數字輸入</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

@@ -15,5 +15,6 @@
         <name lang="pl">Wyłączniki silnikowe</name>
         <name lang="ru">Магнито-тепловые прерыватели</name>
         <name lang="zh">12_磁热断路器</name>
+        <name lang="zh_TW">12_磁熱斷路器</name>
     </names>
 </qet-directory>

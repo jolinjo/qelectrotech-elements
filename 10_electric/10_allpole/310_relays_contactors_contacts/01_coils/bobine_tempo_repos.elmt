@@ -16,6 +16,7 @@
         <name lang="pl">Cewka przekaźnika działająca z opóźnieniem przy odwzbudzeniu</name>
         <name lang="ru">Обмотка</name>
         <name lang="zh">断电延时线圈</name>
+        <name lang="zh_TW">斷電延時線圈</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

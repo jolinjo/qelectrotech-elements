@@ -4,5 +4,6 @@
         <name lang="en">Residual current circuit breaker</name>
         <name lang="fr">Disjoncteur différentiel</name>
         <name lang="zh">03-差动断路器</name>
+        <name lang="zh_TW">03-差動斷路器</name>
     </names>
 </qet-directory>

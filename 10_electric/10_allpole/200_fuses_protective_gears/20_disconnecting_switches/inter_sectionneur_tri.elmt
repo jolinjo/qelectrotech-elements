@@ -7,6 +7,7 @@
         <name lang="fr">Interrupteur sectionneur triphasé</name>
         <name lang="hu">Terheléskapcsoló karos 3 pólusú</name>
         <name lang="zh">三极隔离开关</name>
+        <name lang="zh_TW">三極隔離開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

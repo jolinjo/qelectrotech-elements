@@ -15,6 +15,7 @@
         <name lang="pl">Linia jednofazowa (TN-C)</name>
         <name lang="ru">Однополюсный + PEN</name>
         <name lang="zh">单相PEN线电源</name>
+        <name lang="zh_TW">單相PEN線電源</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

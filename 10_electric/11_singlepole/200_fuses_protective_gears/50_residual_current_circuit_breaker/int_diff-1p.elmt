@@ -14,6 +14,7 @@
         <name lang="pt">Interruptor diferencial</name>
         <name lang="ru">УЗО</name>
         <name lang="zh">单极漏电断路器</name>
+        <name lang="zh_TW">單極漏電斷路器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

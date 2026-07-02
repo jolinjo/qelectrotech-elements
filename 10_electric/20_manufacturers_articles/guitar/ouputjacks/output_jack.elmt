@@ -5,6 +5,7 @@
         <name lang="cs">Výstupní Jack</name>
         <name lang="en">Output Jack</name>
         <name lang="zh">输出插孔</name>
+        <name lang="zh_TW">輸出插孔</name>
     </names>
     <informations>Author: Thomas McMillan Grant Bennett
 Name: Output Jack

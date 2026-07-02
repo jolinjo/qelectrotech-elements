@@ -12,6 +12,7 @@
         <name lang="nl">MCD 202</name>
         <name lang="pl">MCD 202</name>
         <name lang="zh">MCD 202 软启动器</name>
+        <name lang="zh_TW">MCD 202 軟啟動器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

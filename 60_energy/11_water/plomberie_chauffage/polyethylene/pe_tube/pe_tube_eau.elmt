@@ -4,6 +4,7 @@
         <name lang="ca">Tub d'aigua de PE</name>
         <name lang="fr">Tube PE Eau</name>
         <name lang="zh">PE水管</name>
+        <name lang="zh_TW">PE水管</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

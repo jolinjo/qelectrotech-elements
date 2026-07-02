@@ -15,6 +15,7 @@
         <name lang="pt">Campaínha</name>
         <name lang="ru">Звонок</name>
         <name lang="zh">响铃</name>
+        <name lang="zh_TW">響鈴</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

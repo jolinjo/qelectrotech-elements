@@ -26,6 +26,7 @@
         <name lang="sr">Двострано дејство + двострано клипњача + кочница на крају хода са обе стране + подесива + магнет</name>
         <name lang="tr">Çift etkili + çift taraflı piston kolu + her iki tarafta strok sonu freni + ayarlanabilir + mıknatıs</name>
         <name lang="zh">双作用贯穿杆气缸</name>
+        <name lang="zh_TW">雙作用貫穿杆氣缸</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

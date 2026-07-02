@@ -12,5 +12,6 @@
         <name lang="pl">Przekaźniki i styczniki</name>
         <name lang="ru">Реле, пускатели и контакты</name>
         <name lang="zh">继电器_接触器_触点</name>
+        <name lang="zh_TW">繼電器_接觸器_接點</name>
     </names>
 </qet-directory>

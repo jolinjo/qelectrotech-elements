@@ -7,6 +7,7 @@
         <name lang="en">787-2803</name>
         <name lang="fr">787-2803</name>
         <name lang="zh">WAGO 0787-2803 电源模块</name>
+        <name lang="zh_TW">WAGO 0787-2803 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">DC/DC 48V / 24V</elementInformation>

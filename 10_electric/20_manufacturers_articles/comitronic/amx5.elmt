@@ -6,6 +6,7 @@
         <name lang="en">Security sensor door AMX5 OX bti comitronic</name>
         <name lang="fr">capteur securité porte AMX5 OX bti comitronic</name>
         <name lang="zh">amx5</name>
+        <name lang="zh_TW">amx5</name>
     </names>
     <informations>Dekeukelare Stéphane (02/2017)</informations>
     <description>

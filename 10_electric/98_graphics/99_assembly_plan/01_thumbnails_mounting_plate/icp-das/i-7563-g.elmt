@@ -5,6 +5,7 @@
         <name lang="cs">i-7563-G - Převodník USB 3x RS-485</name>
         <name lang="en">i-7563-G - USB to 3 Ports RS-485 Hub Converter</name>
         <name lang="zh">I-7563-G USB转CAN转换器</name>
+        <name lang="zh_TW">I-7563-G USB轉CAN轉換器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">USB to 3 Ports RS-485 Hub Converter</elementInformation>

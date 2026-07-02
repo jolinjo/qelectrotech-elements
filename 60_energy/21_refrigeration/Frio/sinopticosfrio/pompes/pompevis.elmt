@@ -11,6 +11,7 @@
         <name lang="nl">Schroefpomp</name>
         <name lang="pl">Pompa śrubowa</name>
         <name lang="zh">螺杆泵</name>
+        <name lang="zh_TW">螺桿泵</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

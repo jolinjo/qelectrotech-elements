@@ -6,6 +6,7 @@
         <name lang="en">750-8100</name>
         <name lang="fr">750-8100</name>
         <name lang="zh">WAGO 0750-8100 电源模块</name>
+        <name lang="zh_TW">WAGO 0750-8100 電源模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">PFC100 CS 2ETH ECO</elementInformation>

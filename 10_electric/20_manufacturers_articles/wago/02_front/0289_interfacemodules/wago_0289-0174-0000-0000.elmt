@@ -7,6 +7,7 @@
         <name lang="en">289-174</name>
         <name lang="fr">289-174</name>
         <name lang="zh">Wago 0289-0174 接口模块</name>
+        <name lang="zh_TW">Wago 0289-0174 介面模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">RJ-45 to CAGE-CLAMP</elementInformation>

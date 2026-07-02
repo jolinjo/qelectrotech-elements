@@ -15,6 +15,7 @@
         <name lang="pt">Contacto simples NO (NO / resistente à água)</name>
         <name lang="ru">Герметичный контакт (НР)</name>
         <name lang="zh">简单密封触点</name>
+        <name lang="zh_TW">簡單密封接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

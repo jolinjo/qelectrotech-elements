@@ -10,6 +10,7 @@
         <name lang="nl">Relais algemeen finder Série 60</name>
         <name lang="pl">Przekaźnik Finder 60.....</name>
         <name lang="zh">芬德60系列继电器</name>
+        <name lang="zh_TW">芬德60系列繼電器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Finder</elementInformation>

@@ -11,6 +11,7 @@
         <name lang="nl_BE">UPS</name>
         <name lang="pl">UPS</name>
         <name lang="zh">不间断电源元件</name>
+        <name lang="zh_TW">不間斷電源元件</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

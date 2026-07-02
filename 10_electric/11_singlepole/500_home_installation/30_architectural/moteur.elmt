@@ -12,6 +12,7 @@
         <name lang="nl">Motor</name>
         <name lang="pl">Silnik</name>
         <name lang="zh">电机</name>
+        <name lang="zh_TW">電機</name>
     </names>
     <informations>EN 60617: 06-04-01</informations>
     <description>

@@ -26,6 +26,7 @@
         <name lang="sr">И (AND)</name>
         <name lang="tr">VE (AND)</name>
         <name lang="zh">与门</name>
+        <name lang="zh_TW">與門</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -13,6 +13,7 @@
         <name lang="pl">6ES7307-1EA00-0AA0</name>
         <name lang="pt">PS 307   5A</name>
         <name lang="zh">PS 307 5A 电源模块</name>
+        <name lang="zh_TW">PS 307 5A 電源模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

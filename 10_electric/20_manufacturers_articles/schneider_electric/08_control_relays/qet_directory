@@ -12,5 +12,6 @@
         <name lang="pl">Przekaźniki kontrolne</name>
         <name lang="ru">Реле управления</name>
         <name lang="zh">08_控制继电器</name>
+        <name lang="zh_TW">08_控制繼電器</name>
     </names>
 </qet-directory>

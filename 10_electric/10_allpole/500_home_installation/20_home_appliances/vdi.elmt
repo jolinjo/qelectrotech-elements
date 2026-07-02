@@ -5,6 +5,7 @@
         <name lang="cs">V.D.I.</name>
         <name lang="fr">V.D.I.</name>
         <name lang="zh">VDI(语音数据图像)</name>
+        <name lang="zh_TW">VDI(語音資料影象)</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">protection</kindInformation>

@@ -3,6 +3,7 @@
     <names>
         <name lang="en">bhu.usb.example.hmiet6400</name>
         <name lang="zh">底部USB示例HMIET6400元件</name>
+        <name lang="zh_TW">底部USB示例HMIET6400元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="label">HMIET6400</elementInformation>

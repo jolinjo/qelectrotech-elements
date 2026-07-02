@@ -7,6 +7,7 @@
         <name lang="en">750-601</name>
         <name lang="fr">750-601</name>
         <name lang="zh">WAGO 750-601 电源模块 24V DC 无诊断 扩展</name>
+        <name lang="zh_TW">WAGO 750-601 電源模組 24V DC 無診斷 擴充套件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Field-Supply, Fuse</elementInformation>

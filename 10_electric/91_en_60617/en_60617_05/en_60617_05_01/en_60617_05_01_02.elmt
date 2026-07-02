@@ -9,6 +9,7 @@ Anschlüssen</name>
         <name lang="fr">Région de semiconducteur avec plusieurs
 connexions</name>
         <name lang="zh">端子编号</name>
+        <name lang="zh_TW">端子編號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

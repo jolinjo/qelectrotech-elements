@@ -6,6 +6,7 @@
         <name lang="en">Socket Type E yellow</name>
         <name lang="fr">Prise Type E jaune</name>
         <name lang="zh">WAGO 0709-0572 安装设备</name>
+        <name lang="zh_TW">WAGO 0709-0572 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Socket Type E yellow</elementInformation>

@@ -6,6 +6,7 @@
         <name lang="en">Shelly Pro 2</name>
         <name lang="fr">Shelly Pro 2</name>
         <name lang="zh">Shelly Pro 2</name>
+        <name lang="zh_TW">Shelly Pro 2</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">WiFi 2*Relay with dry contacts</elementInformation>

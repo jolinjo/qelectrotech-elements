@@ -13,6 +13,7 @@
         <name lang="nl">Lastscheider 1P+N</name>
         <name lang="pl">Wyłącznik</name>
         <name lang="zh">差动开关40A</name>
+        <name lang="zh_TW">差動開關40A</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

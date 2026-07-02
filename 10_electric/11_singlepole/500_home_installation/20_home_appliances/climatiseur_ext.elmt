@@ -5,6 +5,7 @@
         <name lang="cs">Klimatizace, venkovní jednotka</name>
         <name lang="fr">Climatiseur</name>
         <name lang="zh">室外空调</name>
+        <name lang="zh_TW">室外空調</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

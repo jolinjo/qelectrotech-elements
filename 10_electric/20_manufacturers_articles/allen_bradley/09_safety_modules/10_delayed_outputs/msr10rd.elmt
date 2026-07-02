@@ -13,6 +13,7 @@
         <name lang="pt">msr10rd</name>
         <name lang="ru">msr10rd</name>
         <name lang="zh">MSR10RD 安全继电器模块</name>
+        <name lang="zh_TW">MSR10RD 安全繼電器模組</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -7,6 +7,7 @@
         <name lang="en">Coaxial pair connected to terminals</name>
         <name lang="fr">Paire coaxiale raccordée sur bornes</name>
         <name lang="zh">端子连接器标识</name>
+        <name lang="zh_TW">端子聯結器標識</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

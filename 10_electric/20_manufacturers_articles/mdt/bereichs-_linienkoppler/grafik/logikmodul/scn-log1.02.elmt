@@ -5,6 +5,7 @@
         <name lang="de">SCN-LOG1.02</name>
         <name lang="en">SCN-LOG1.02</name>
         <name lang="zh">逻辑模块1.02</name>
+        <name lang="zh_TW">邏輯模組1.02</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">KNX BUS Power Supply</elementInformation>

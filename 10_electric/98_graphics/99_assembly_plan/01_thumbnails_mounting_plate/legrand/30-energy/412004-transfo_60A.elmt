@@ -5,6 +5,7 @@
         <name lang="cs">412004 - Transformátor proudu 60A</name>
         <name lang="fr">412004 - Transformateur de courant fermé 60A</name>
         <name lang="zh">412004-60A变压器</name>
+        <name lang="zh_TW">412004-60A變壓器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Transformateur de courant fermé 60A</elementInformation>

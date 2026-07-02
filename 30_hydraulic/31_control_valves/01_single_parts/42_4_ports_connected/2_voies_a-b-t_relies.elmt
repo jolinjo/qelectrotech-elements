@@ -10,6 +10,7 @@
         <name lang="nl">4 A - B - T</name>
         <name lang="pl">4 drogi - A-B-T połączone</name>
         <name lang="zh">2通A-B-T连接</name>
+        <name lang="zh_TW">2通A-B-T連線</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -12,6 +12,7 @@
         <name lang="nl">Geleidbaarheids sensor CLS40</name>
         <name lang="pl">Czujnik przewodności CLS40</name>
         <name lang="zh">E+H电导率探头CLS40</name>
+        <name lang="zh_TW">E+H電導率探頭CLS40</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

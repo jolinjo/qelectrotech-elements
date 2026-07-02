@@ -16,6 +16,7 @@
         <name lang="pt">Relé térmico</name>
         <name lang="ru">Тепловое реле</name>
         <name lang="zh">四极热继电器</name>
+        <name lang="zh_TW">四極熱繼電器</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

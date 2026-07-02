@@ -25,6 +25,7 @@
         <name lang="sr">Ресетујте излаз сигнала</name>
         <name lang="tr">Sinyal çıkışını sıfırla</name>
         <name lang="zh">信号输出复位</name>
+        <name lang="zh_TW">訊號輸出復位</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

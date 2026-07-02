@@ -9,6 +9,7 @@
         <name lang="es">Actuado cuando el tamaño característico excede el valor de ajuste</name>
         <name lang="fr">Actionné lorsque la grandeur caractéristique dépasse la valeur d'ajustement</name>
         <name lang="zh">接线端子排1</name>
+        <name lang="zh_TW">接線端子台1</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

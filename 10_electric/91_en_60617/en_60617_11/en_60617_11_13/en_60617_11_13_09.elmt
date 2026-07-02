@@ -8,6 +8,7 @@
         <name lang="fr">Socle de prise pour terminal de
 télécommunication</name>
         <name lang="zh">接线端子排09</name>
+        <name lang="zh_TW">接線端子台09</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

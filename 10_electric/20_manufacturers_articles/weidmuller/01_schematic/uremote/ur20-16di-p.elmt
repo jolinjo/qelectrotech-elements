@@ -7,6 +7,7 @@
         <name lang="en">UR20-16DI-P</name>
         <name lang="fr">UR20-16DI-P</name>
         <name lang="zh">UR20-16DI-P 16通道数字量输入模块</name>
+        <name lang="zh_TW">UR20-16DI-P 16通道數字量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">UR20-16DI-P</elementInformation>

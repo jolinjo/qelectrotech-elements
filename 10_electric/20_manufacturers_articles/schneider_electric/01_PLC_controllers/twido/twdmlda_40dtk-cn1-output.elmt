@@ -11,6 +11,7 @@
         <name lang="nl">TWDLMDA40DTK "CN1" (Uitgangen)</name>
         <name lang="pl">TWDLMDA40DTK "CN1" (wyjścia)</name>
         <name lang="zh">TWDM LDA 40DTK CN1 输出</name>
+        <name lang="zh_TW">TWDM LDA 40DTK CN1 輸出</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

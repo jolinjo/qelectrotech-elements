@@ -5,6 +5,7 @@
         <name lang="cs">Štítek ovladače AUTO-0-MAIN</name>
         <name lang="fr">Porte étiquette AUTO-0-MAIN</name>
         <name lang="zh">标签支架 ZBY2185</name>
+        <name lang="zh_TW">標籤支架 ZBY2185</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Porte étiquette AUTO-0-MAIN</elementInformation>

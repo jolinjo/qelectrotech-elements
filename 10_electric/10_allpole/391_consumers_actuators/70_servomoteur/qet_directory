@@ -5,5 +5,6 @@
         <name lang="fr">Servo-moteurs</name>
         <name lang="ko">서보모터</name>
         <name lang="zh">伺服电机</name>
+        <name lang="zh_TW">伺服電機</name>
     </names>
 </qet-directory>

@@ -7,6 +7,7 @@
         <name lang="en">FAZ 3P+N</name>
         <name lang="fr">FAZ 3P+N</name>
         <name lang="zh">伊顿3P+N断路器</name>
+        <name lang="zh_TW">伊頓3P+N斷路器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Leitungsschutzschalter (LS 3P+N) B 16A</elementInformation>

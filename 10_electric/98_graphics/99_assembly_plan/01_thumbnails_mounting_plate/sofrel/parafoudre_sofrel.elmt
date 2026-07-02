@@ -6,6 +6,7 @@
         <name lang="en">Sofrel Surge Protector</name>
         <name lang="fr">Parafoudre Sofrel</name>
         <name lang="zh">浪涌保护器_Sofrel</name>
+        <name lang="zh_TW">浪湧保護器_Sofrel</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Parafoudre</elementInformation>

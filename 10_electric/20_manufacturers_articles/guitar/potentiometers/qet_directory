@@ -4,5 +4,6 @@
         <name lang="en">Potentiometers</name>
         <name lang="ko">포텐셔미터</name>
         <name lang="zh">电位器</name>
+        <name lang="zh_TW">電位器</name>
     </names>
 </qet-directory>

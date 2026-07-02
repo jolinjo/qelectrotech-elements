@@ -7,6 +7,7 @@
         <name lang="en">S201NA</name>
         <name lang="fr">S201NA</name>
         <name lang="zh">002_abb_断路器_1极+N</name>
+        <name lang="zh_TW">002_abb_斷路器_1極+N</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Leitungsschutzschalter (LS 1P+N)</elementInformation>

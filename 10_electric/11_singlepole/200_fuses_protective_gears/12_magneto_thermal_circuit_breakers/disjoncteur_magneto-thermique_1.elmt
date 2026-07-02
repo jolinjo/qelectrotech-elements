@@ -13,6 +13,7 @@
         <name lang="nl">Motorbeveiligingsschakelaar GV</name>
         <name lang="pl">Wyłącznik silnikowy</name>
         <name lang="zh">磁热断路器_1</name>
+        <name lang="zh_TW">磁熱斷路器_1</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

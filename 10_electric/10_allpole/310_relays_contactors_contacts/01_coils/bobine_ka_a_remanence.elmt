@@ -16,6 +16,7 @@
         <name lang="pl">Cewka przekaźnika remanencyjnego</name>
         <name lang="ru">Обмотка</name>
         <name lang="zh">剩磁保持线圈</name>
+        <name lang="zh_TW">剩磁保持線圈</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

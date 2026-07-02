@@ -10,6 +10,7 @@ B</name>
         <name lang="fr">Élément droit comprenant deux systèmes de
 canalisations A et B</name>
         <name lang="zh">接线端子排32</name>
+        <name lang="zh_TW">接線端子台32</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

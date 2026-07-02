@@ -8,6 +8,7 @@
         <name lang="es">Accionado por dispositivo electromagnético</name>
         <name lang="fr">Commande par effet de proximité</name>
         <name lang="zh">06 端子</name>
+        <name lang="zh_TW">06 端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

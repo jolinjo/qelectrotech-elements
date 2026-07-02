@@ -4,6 +4,7 @@
         <name lang="ca">Sortida analògica del miniservidor</name>
         <name lang="de">Miniserver analoger Ausgang</name>
         <name lang="zh">迷你服务器模拟输出</name>
+        <name lang="zh_TW">迷你伺服器模擬輸出</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

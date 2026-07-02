@@ -15,6 +15,7 @@
         <name lang="nl_BE">Relais gepolariseerd</name>
         <name lang="pl">Przekaźnik spolaryzowany</name>
         <name lang="zh">极化触点</name>
+        <name lang="zh_TW">極化接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

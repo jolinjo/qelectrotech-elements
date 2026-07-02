@@ -9,6 +9,7 @@ Spannungssteller</name>
         <name lang="fr">Autotransformateur, monophasé à réglage
 progressif de la tension</name>
         <name lang="zh">测试端子</name>
+        <name lang="zh_TW">測試端子</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

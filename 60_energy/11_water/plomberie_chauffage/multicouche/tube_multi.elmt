@@ -5,6 +5,7 @@
         <name lang="fr">Tube Multicouche</name>
         <name lang="it">Tubo multistrato</name>
         <name lang="zh">多路管</name>
+        <name lang="zh_TW">多路管</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

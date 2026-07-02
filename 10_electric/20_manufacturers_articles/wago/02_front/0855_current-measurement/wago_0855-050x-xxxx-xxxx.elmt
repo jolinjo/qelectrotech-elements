@@ -6,6 +6,7 @@
         <name lang="en">855-50x/xxxx-xxxx</name>
         <name lang="fr">855-50x/xxxx-xxxx</name>
         <name lang="zh">WAGO 0855-050x 电流测量模块</name>
+        <name lang="zh_TW">WAGO 0855-050x 電流測量模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Stromwandler, Current Transducer</elementInformation>

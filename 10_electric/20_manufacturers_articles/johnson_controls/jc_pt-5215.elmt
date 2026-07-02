@@ -5,6 +5,7 @@
         <name lang="en">Differential pressure sensor PT-5215</name>
         <name lang="fr">Capteur de pression différentiel PT-5215</name>
         <name lang="zh">PT-5215 温度传感器</name>
+        <name lang="zh_TW">PT-5215 溫度感測器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">PT-5215</elementInformation>

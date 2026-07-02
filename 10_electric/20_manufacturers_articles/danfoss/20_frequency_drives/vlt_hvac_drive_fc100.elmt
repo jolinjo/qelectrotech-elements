@@ -9,6 +9,7 @@
         <name lang="nl">VLT HVAC Drive FC100</name>
         <name lang="pl">VLT HVAC Drive FC100</name>
         <name lang="zh">VLT HVAC Drive FC100 变频器</name>
+        <name lang="zh_TW">VLT HVAC Drive FC100 變頻器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

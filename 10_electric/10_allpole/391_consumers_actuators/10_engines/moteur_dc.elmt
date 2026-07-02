@@ -15,6 +15,7 @@
         <name lang="pt">Motor de corrente contínua</name>
         <name lang="ru">Эл. мотор постоянного тока</name>
         <name lang="zh">直流电动机</name>
+        <name lang="zh_TW">直流電動機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

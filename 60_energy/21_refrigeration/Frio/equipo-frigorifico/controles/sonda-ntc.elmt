@@ -6,6 +6,7 @@
         <name lang="es">Sonda NTC</name>
         <name lang="fr">Sonde NTC</name>
         <name lang="zh">NTC温度探头</name>
+        <name lang="zh_TW">NTC溫度探頭</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

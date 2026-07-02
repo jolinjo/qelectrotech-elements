@@ -25,6 +25,7 @@
         <name lang="sr">Акумулатор компримованог ваздуха два прикључка</name>
         <name lang="tr">Basınçlı hava akümülatörü iki bağlantı</name>
         <name lang="zh">压缩空气储罐</name>
+        <name lang="zh_TW">壓縮空氣儲罐</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

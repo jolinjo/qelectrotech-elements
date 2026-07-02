@@ -12,5 +12,6 @@
         <name lang="pl">AnalogOUT</name>
         <name lang="ru">AnalogOUT</name>
         <name lang="zh">070_模拟输出</name>
+        <name lang="zh_TW">070_模擬輸出</name>
     </names>
 </qet-directory>

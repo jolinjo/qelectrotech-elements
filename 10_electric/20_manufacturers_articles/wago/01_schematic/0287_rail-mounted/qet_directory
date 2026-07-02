@@ -6,5 +6,6 @@
         <name lang="fr">Modules montés sur rail</name>
         <name lang="ko">레일 장착 모듈</name>
         <name lang="zh">0287_导轨安装</name>
+        <name lang="zh_TW">0287_導軌安裝</name>
     </names>
 </qet-directory>

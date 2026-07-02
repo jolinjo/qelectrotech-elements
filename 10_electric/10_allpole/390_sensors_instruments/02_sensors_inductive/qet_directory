@@ -13,5 +13,6 @@
         <name lang="pl">Czujniki indukcyjne</name>
         <name lang="ru">Индуктивные датчики</name>
         <name lang="zh">电感式传感器</name>
+        <name lang="zh_TW">電感式感測器</name>
     </names>
 </qet-directory>

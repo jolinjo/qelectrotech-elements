@@ -12,6 +12,7 @@
         <name lang="nl_BE">Switch EBX</name>
         <name lang="pl">Switch EBX</name>
         <name lang="zh">Switch EBX 交换机</name>
+        <name lang="zh_TW">Switch EBX 交換機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

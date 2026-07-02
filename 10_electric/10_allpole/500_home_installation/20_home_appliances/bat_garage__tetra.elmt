@@ -7,6 +7,7 @@
         <name lang="en">Garage 3P+N</name>
         <name lang="fr">Garage tétra</name>
         <name lang="zh">车库建筑四极</name>
+        <name lang="zh_TW">車庫建築四極</name>
     </names>
     <kindInformations>
         <kindInformation name="type" show="1">protection</kindInformation>

@@ -13,5 +13,6 @@
         <name lang="pl">Urządzenia producentów</name>
         <name lang="ru">База изделий производителей</name>
         <name lang="zh">20_制造商产品</name>
+        <name lang="zh_TW">20_製造商產品</name>
     </names>
 </qet-directory>

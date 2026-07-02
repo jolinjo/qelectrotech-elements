@@ -6,6 +6,7 @@
         <name lang="fr">Chaudière Fioul</name>
         <name lang="it">Caldaia a gasolio</name>
         <name lang="zh">燃油锅炉</name>
+        <name lang="zh_TW">燃油鍋爐</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license.

@@ -15,6 +15,7 @@
         <name lang="pt">Botão de pressão (NC)</name>
         <name lang="ru">Кнопка (НЗ)</name>
         <name lang="zh">按钮（常闭）</name>
+        <name lang="zh_TW">按鈕（常閉）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

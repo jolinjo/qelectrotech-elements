@@ -11,5 +11,6 @@
         <name lang="pl">Sygnalizatory dźwiękowe</name>
         <name lang="ru">Звуковая сигнализация</name>
         <name lang="zh">12_声音信号</name>
+        <name lang="zh_TW">12_聲音訊號</name>
     </names>
 </qet-directory>

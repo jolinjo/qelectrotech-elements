@@ -7,6 +7,7 @@
         <name lang="fr">Relais crépusculaire</name>
         <name lang="it">Relè crepuscolare</name>
         <name lang="zh">黄昏传感器</name>
+        <name lang="zh_TW">黃昏感測器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

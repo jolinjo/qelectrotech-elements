@@ -14,6 +14,7 @@
         <name lang="nl_BE">Wisselspanning drie fasen &gt; wisselspanning een fase AC3&gt;AC1</name>
         <name lang="pl">Przekształtnik prądu przemiennego</name>
         <name lang="zh">三相-单相转换器</name>
+        <name lang="zh_TW">三相-單相轉換器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

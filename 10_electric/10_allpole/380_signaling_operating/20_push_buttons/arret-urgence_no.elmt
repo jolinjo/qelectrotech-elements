@@ -13,6 +13,7 @@
         <name lang="pl">Łącznik przyciskowy (przycisk bezpieczeństwa)</name>
         <name lang="ru">Кнопка (НР)</name>
         <name lang="zh">急停按钮（常开）</name>
+        <name lang="zh_TW">急停按鈕（常開）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">commutator</kindInformation>

@@ -3,5 +3,6 @@
         <name lang="en">frontview</name>
         <name lang="ko">전면도</name>
         <name lang="zh">前视图</name>
+        <name lang="zh_TW">前檢視</name>
     </names>
 </qet-directory>

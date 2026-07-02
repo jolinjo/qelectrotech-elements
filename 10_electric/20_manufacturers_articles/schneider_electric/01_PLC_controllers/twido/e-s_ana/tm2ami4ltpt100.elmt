@@ -11,6 +11,7 @@
         <name lang="nl">TM2 AMI 4LT PT100 (Ingangen ana)</name>
         <name lang="pl">TM2 AMI 4LT PT100 (wejścia ana)</name>
         <name lang="zh">TM2 模拟量输入 4 路 低温 PT100</name>
+        <name lang="zh_TW">TM2 模擬量輸入 4 路 低溫 PT100</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

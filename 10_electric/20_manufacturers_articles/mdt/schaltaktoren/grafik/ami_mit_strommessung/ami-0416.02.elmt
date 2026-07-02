@@ -5,6 +5,7 @@
         <name lang="en">AMI-0416.02</name>
         <name lang="fr">AMI-0416.02</name>
         <name lang="zh">AMI-0416.02 电流测量模块</name>
+        <name lang="zh_TW">AMI-0416.02 電流測量模組</name>
     </names>
     <kindInformations>
         <kindInformation show="1" name="type">coil</kindInformation>

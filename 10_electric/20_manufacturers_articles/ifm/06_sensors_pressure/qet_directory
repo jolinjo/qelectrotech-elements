@@ -12,5 +12,6 @@
         <name lang="pl">Czujniki ciśnienia</name>
         <name lang="ru">Датчики давления</name>
         <name lang="zh">06_压力传感器</name>
+        <name lang="zh_TW">06_壓力感測器</name>
     </names>
 </qet-directory>

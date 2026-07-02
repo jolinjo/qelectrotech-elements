@@ -5,6 +5,7 @@
         <name lang="cs">Koncový díl</name>
         <name lang="fr">Cloison terminale</name>
         <name lang="zh">终端隔板</name>
+        <name lang="zh_TW">終端隔板</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

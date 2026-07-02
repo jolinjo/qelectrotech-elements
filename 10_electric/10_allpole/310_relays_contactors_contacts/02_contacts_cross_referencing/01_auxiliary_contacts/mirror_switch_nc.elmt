@@ -11,6 +11,7 @@
         <name lang="nl">Normaal gesloten (NC)</name>
         <name lang="pl">Zestyk lustrzany rozwierny</name>
         <name lang="zh">镜像常闭开关</name>
+        <name lang="zh_TW">映象常閉開關</name>
     </names>
     <kindInformations>
         <kindInformation name="type">simple</kindInformation>

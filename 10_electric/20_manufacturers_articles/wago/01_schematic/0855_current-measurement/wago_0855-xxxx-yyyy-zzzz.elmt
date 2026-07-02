@@ -7,6 +7,7 @@
         <name lang="en">855-xxxx</name>
         <name lang="fr">855-xxxx</name>
         <name lang="zh">WAGO 0855-xxxx-yyyy-zzzz 元件</name>
+        <name lang="zh_TW">WAGO 0855-xxxx-yyyy-zzzz 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Stromwandler, Current Transducer</elementInformation>

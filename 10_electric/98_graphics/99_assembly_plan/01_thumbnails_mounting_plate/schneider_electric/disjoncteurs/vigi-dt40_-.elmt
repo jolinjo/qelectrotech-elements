@@ -5,6 +5,7 @@
         <name lang="cs">Vigi DT40</name>
         <name lang="fr">Vigi DT40</name>
         <name lang="zh">Vigi DT40 漏电保护</name>
+        <name lang="zh_TW">Vigi DT40 漏電保護</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Schneider</elementInformation>

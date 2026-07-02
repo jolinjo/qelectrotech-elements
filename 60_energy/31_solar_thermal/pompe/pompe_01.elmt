@@ -13,6 +13,7 @@
         <name lang="nl">Pomp</name>
         <name lang="pl">Pompa</name>
         <name lang="zh">泵_01</name>
+        <name lang="zh_TW">泵_01</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

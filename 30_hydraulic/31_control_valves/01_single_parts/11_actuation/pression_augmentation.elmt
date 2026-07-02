@@ -11,6 +11,7 @@
         <name lang="nl">Lucht Stijgend</name>
         <name lang="pl">Sterowane przez wzrost ciśnienia</name>
         <name lang="zh">增压</name>
+        <name lang="zh_TW">增壓</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

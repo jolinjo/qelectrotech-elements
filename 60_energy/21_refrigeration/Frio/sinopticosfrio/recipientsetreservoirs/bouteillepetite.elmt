@@ -11,6 +11,7 @@
         <name lang="nl">Kleine tank</name>
         <name lang="pl">Mała butla</name>
         <name lang="zh">小号储液瓶</name>
+        <name lang="zh_TW">小號儲液瓶</name>
     </names>
     <informations>Rotation possible</informations>
     <description>

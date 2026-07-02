@@ -7,6 +7,7 @@
         <name lang="en">750-1506 (DO)</name>
         <name lang="fr">750-1506 (DO)</name>
         <name lang="zh">WAGO 0750-1506 数字输出模块</name>
+        <name lang="zh_TW">WAGO 0750-1506 數字輸出模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">8DI 8DO DC 24V 0.5A</elementInformation>

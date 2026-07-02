@@ -10,5 +10,6 @@
         <name lang="nl_BE">Voedingen</name>
         <name lang="ru">Источники питания</name>
         <name lang="zh">电源</name>
+        <name lang="zh_TW">電源</name>
     </names>
 </qet-directory>

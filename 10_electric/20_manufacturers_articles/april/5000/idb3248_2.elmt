@@ -5,6 +5,7 @@
         <name lang="cs">IDB3248_2</name>
         <name lang="en">IDB3248_2</name>
         <name lang="zh">IDB3248-2 型元件</name>
+        <name lang="zh_TW">IDB3248-2 型元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">April</elementInformation>

@@ -25,6 +25,7 @@
         <name lang="sr">сигнални импулс пада</name>
         <name lang="tr">düşen sinyal dürtüsü</name>
         <name lang="zh">下降沿脉冲信号</name>
+        <name lang="zh_TW">下降沿脈衝訊號</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

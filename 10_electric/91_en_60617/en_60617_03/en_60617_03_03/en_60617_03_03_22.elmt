@@ -8,6 +8,7 @@
         <name lang="fr">Fiche et prise de connecteur, par exemple
 cavalier, mâle-mâle avec prise de dérivation</name>
         <name lang="zh">22号元件</name>
+        <name lang="zh_TW">22號元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -7,6 +7,7 @@
         <name lang="en">789-601 - 4 Channel Radio Receiver, 4 normally open contacts, 16A</name>
         <name lang="fr">789-601</name>
         <name lang="zh">万可 0789-0601 安装设备</name>
+        <name lang="zh_TW">萬可 0789-0601 安裝裝置</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">4 Ch. EnOcean Radio Receiver</elementInformation>

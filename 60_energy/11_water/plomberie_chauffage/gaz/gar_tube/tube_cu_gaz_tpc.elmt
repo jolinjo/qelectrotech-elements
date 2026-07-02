@@ -5,6 +5,7 @@
         <name lang="fr">Tube Cu gaz</name>
         <name lang="it">Tubo gas Cu</name>
         <name lang="zh">铜燃气管（双壁波纹管）</name>
+        <name lang="zh_TW">銅燃氣管（雙壁波紋管）</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

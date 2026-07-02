@@ -11,6 +11,7 @@
         <name lang="nl">RE7</name>
         <name lang="pl">RE7</name>
         <name lang="zh">RE7型控制继电器</name>
+        <name lang="zh_TW">RE7型控制繼電器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

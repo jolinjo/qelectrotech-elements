@@ -5,6 +5,7 @@
         <name lang="en">Siemens ET200 200SP Master TEMPLATE</name>
         <name lang="nl">Siemens ET200 200SP Master TEMPLATE</name>
         <name lang="zh">ET200SP 主模块</name>
+        <name lang="zh_TW">ET200SP 主模組</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

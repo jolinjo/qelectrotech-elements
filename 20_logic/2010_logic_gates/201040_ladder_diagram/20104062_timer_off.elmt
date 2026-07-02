@@ -25,6 +25,7 @@
         <name lang="sr">кашњење искључивања тајмера</name>
         <name lang="tr">zamanlayıcı kapatma gecikmesi</name>
         <name lang="zh">断电延时定时器</name>
+        <name lang="zh_TW">斷電延時定時器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

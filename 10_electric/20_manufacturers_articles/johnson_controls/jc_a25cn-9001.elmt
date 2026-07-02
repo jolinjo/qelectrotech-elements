@@ -5,6 +5,7 @@
         <name lang="en">Temperature limit controller</name>
         <name lang="fr">Thermostat de limite</name>
         <name lang="zh">A25CN-9001 执行器</name>
+        <name lang="zh_TW">A25CN-9001 執行器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="designation">A25CN-9001</elementInformation>

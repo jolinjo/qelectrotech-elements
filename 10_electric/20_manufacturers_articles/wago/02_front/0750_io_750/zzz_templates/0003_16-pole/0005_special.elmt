@@ -7,6 +7,7 @@
         <name lang="en">special</name>
         <name lang="fr">special</name>
         <name lang="zh">0005_特殊模块</name>
+        <name lang="zh_TW">0005_特殊模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">750-xxxx</elementInformation>

@@ -4,5 +4,6 @@
         <name lang="en">Board</name>
         <name lang="fr">Tableau</name>
         <name lang="zh">60-配电箱</name>
+        <name lang="zh_TW">60-配電箱</name>
     </names>
 </qet-directory>

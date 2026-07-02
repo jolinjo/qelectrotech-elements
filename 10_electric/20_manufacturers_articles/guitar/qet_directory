@@ -4,5 +4,6 @@
         <name lang="en">Guitar</name>
         <name lang="ko">기타</name>
         <name lang="zh">吉他</name>
+        <name lang="zh_TW">吉他</name>
     </names>
 </qet-directory>

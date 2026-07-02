@@ -13,5 +13,6 @@
         <name lang="pl">Czujniki magnetyczne</name>
         <name lang="ru">Магнитные датчики</name>
         <name lang="zh">磁性传感器</name>
+        <name lang="zh_TW">磁性感測器</name>
     </names>
 </qet-directory>

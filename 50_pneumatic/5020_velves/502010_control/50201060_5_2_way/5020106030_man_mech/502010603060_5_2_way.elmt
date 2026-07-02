@@ -26,6 +26,7 @@
         <name lang="sr">5/2m [mech]-[spring]</name>
         <name lang="tr">5/2m [mech]-[spring]</name>
         <name lang="zh">手动机械式5/2阀60</name>
+        <name lang="zh_TW">手動機械式5/2閥60</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

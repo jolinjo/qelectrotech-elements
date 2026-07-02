@@ -5,6 +5,7 @@
         <name lang="cs">ABE7-S16E2E1/1</name>
         <name lang="fr">ABE7-S16E2E1/1</name>
         <name lang="zh">ABE7-S16E2E1_1 信号适配器</name>
+        <name lang="zh_TW">ABE7-S16E2E1_1 訊號介面卡</name>
     </names>
     <informations>SIEMENS S7-300 (digital inputs)</informations>
     <description>

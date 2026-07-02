@@ -7,6 +7,7 @@
         <name lang="en">PXF 2P</name>
         <name lang="fr">PXF 2P</name>
         <name lang="zh">伊顿2P漏电保护器</name>
+        <name lang="zh_TW">伊頓2P漏電保護器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Fehlerstromschutzschalter (FI 2P) (RCD 2P)</elementInformation>

@@ -11,6 +11,7 @@
         <name lang="nl">Propeller ventilator</name>
         <name lang="pl">Wentylator osiowy</name>
         <name lang="zh">轴流风机</name>
+        <name lang="zh_TW">軸流風機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

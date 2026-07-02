@@ -7,6 +7,7 @@
         <name lang="en">750-401</name>
         <name lang="fr">750-401</name>
         <name lang="zh">WAGO 750-401 数字输入模块 2通道 DC 24V 3线制</name>
+        <name lang="zh_TW">WAGO 750-401 數字輸入模組 2通道 DC 24V 3線制</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">2DI 24V DC, 0.2ms</elementInformation>

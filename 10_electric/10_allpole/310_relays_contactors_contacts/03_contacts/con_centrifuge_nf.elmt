@@ -13,6 +13,7 @@
         <name lang="nl">Rotatie contact (NC)</name>
         <name lang="pl">Zestyk rozwierny łącznika odśrodkowego</name>
         <name lang="zh">离心式常闭触点</name>
+        <name lang="zh_TW">離心式常閉接點</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

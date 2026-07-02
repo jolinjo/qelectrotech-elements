@@ -6,5 +6,6 @@
         <name lang="fr">Accessoires</name>
         <name lang="ko">기타 액세서리</name>
         <name lang="zh">附件</name>
+        <name lang="zh_TW">附件</name>
     </names>
 </qet-directory>

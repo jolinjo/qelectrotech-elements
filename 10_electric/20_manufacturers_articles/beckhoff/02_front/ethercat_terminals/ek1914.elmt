@@ -10,6 +10,7 @@
         <name lang="nl">EK1914</name>
         <name lang="nl_BE">EK1914</name>
         <name lang="zh">EK1914</name>
+        <name lang="zh_TW">EK1914</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">EtherCAT Coupler with integrated digital standard and safety I/Os</elementInformation>

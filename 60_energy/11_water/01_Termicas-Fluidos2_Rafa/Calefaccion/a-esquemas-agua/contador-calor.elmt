@@ -6,6 +6,7 @@
         <name lang="es">Contador Calor</name>
         <name lang="fr">Compteur de calories</name>
         <name lang="zh">热量表</name>
+        <name lang="zh_TW">熱量表</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

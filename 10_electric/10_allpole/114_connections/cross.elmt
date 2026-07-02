@@ -13,6 +13,7 @@
         <name lang="pl">Połączenie 2</name>
         <name lang="ru">Пересечение</name>
         <name lang="zh">交叉</name>
+        <name lang="zh_TW">交叉</name>
     </names>
     <kindInformations>
         <kindInformation name="type">generic</kindInformation>

@@ -13,6 +13,7 @@
         <name lang="nl">spoel opkom en afval vertraagd</name>
         <name lang="pl">Przekaźnik działający ze zwłoką przy odwzbudzeniu</name>
         <name lang="zh">延时断开闭合触点</name>
+        <name lang="zh_TW">延時斷開閉合接點</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

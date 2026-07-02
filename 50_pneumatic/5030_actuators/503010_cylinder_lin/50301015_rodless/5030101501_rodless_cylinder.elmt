@@ -26,6 +26,7 @@
         <name lang="sr">Цилиндар без шипке + гранична кочница са обе стране + подесиви + магнет</name>
         <name lang="tr">Milsiz silindir + her iki tarafta limit freni + ayarlanabilir + mıknatıs</name>
         <name lang="zh">无杆气缸</name>
+        <name lang="zh_TW">無杆氣缸</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -13,6 +13,7 @@
         <name lang="pl">750-8101</name>
         <name lang="pt">750-8101</name>
         <name lang="zh">WAGO 0750-8101 现场总线耦合器</name>
+        <name lang="zh_TW">WAGO 0750-8101 現場匯流排耦合器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">PFC100 CS 2ETH</elementInformation>

@@ -7,6 +7,7 @@
         <name lang="en">DI 4 LED</name>
         <name lang="fr">DI 4 LED</name>
         <name lang="zh">0002_数字输入_4_带LED</name>
+        <name lang="zh_TW">0002_數字輸入_4_帶LED</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">WAGO</elementInformation>

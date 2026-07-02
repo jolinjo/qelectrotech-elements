@@ -14,6 +14,7 @@
         <name lang="pt">AM8131-xFx0</name>
         <name lang="ru">AM8131-xFx0</name>
         <name lang="zh">AM8131-xFx0</name>
+        <name lang="zh_TW">AM8131-xFx0</name>
     </names>
     <elementInformations>
         <elementInformation name="description" show="1">Synchronous servomotors for compact drive technology</elementInformation>

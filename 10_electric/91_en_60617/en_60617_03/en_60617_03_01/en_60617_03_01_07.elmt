@@ -7,6 +7,7 @@
         <name lang="en">Screened conductor</name>
         <name lang="fr">Conducteur sous écran</name>
         <name lang="zh">端子排标识</name>
+        <name lang="zh_TW">端子台標識</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

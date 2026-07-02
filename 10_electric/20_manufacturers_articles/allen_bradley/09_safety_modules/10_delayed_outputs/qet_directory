@@ -11,5 +11,6 @@
         <name lang="pl">Wyjścia o opóźnionym działaniu</name>
         <name lang="ru">Выходы с задержкой</name>
         <name lang="zh">10_延时输出</name>
+        <name lang="zh_TW">10_延時輸出</name>
     </names>
 </qet-directory>

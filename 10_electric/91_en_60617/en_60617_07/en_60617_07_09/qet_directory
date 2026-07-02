@@ -8,5 +8,6 @@
         <name lang="ko">09- 온도 감지 스위치</name>
         <name lang="pt_BR">09- Chaves (sensíveis à temperatura)</name>
         <name lang="zh">电阻器</name>
+        <name lang="zh_TW">電阻器</name>
     </names>
 </qet-directory>

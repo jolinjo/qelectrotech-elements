@@ -15,6 +15,7 @@
         <name lang="pl">Wejście adresowe</name>
         <name lang="ru">Предыдущая страница</name>
         <name lang="zh">01引入箭头</name>
+        <name lang="zh_TW">01引入箭頭</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

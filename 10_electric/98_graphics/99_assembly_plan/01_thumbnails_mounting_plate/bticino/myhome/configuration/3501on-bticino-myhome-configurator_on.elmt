@@ -6,6 +6,7 @@
         <name lang="en">3501/ON - Configurator ON</name>
         <name lang="fr">3501/ON - Configurateur ON</name>
         <name lang="zh">3501on-比力诺智能家居配置器_开</name>
+        <name lang="zh_TW">3501on-比力諾智慧家居配置器_開</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="comment">BTicino configurator ON</elementInformation>

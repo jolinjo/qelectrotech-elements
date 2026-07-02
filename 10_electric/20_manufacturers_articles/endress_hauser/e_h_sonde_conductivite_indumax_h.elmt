@@ -12,6 +12,7 @@
         <name lang="nl">Geleidbaarheidssensor Indumax H CLS54</name>
         <name lang="pl">Indukcyjna sonda przewodności H CLS54</name>
         <name lang="zh">E+H电感式电导率探头Indumax H</name>
+        <name lang="zh_TW">E+H電感式電導率探頭Indumax H</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

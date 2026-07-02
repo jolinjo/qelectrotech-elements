@@ -5,6 +5,7 @@
         <name lang="cs">Volume 500k Ohms</name>
         <name lang="en">Volume 500k Ohms</name>
         <name lang="zh">500千欧音量电位器</name>
+        <name lang="zh_TW">500千歐音量電位器</name>
     </names>
     <informations>Author: Thomas McMillan Grant Bennett
 Name: 500k Ohms Tone control

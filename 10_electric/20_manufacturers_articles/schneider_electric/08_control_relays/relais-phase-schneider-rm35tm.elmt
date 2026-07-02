@@ -9,6 +9,7 @@
         <name lang="nl">fasebewaking RM35TM</name>
         <name lang="pl">Przekaźnik zabezpieczeniowy RM35TM</name>
         <name lang="zh">RM35-TM型相序继电器</name>
+        <name lang="zh_TW">RM35-TM型相序繼電器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -11,6 +11,7 @@
         <name lang="nl">Pijl</name>
         <name lang="pl">Kierunek - trójdrożny 2</name>
         <name lang="zh">三通箭头02</name>
+        <name lang="zh_TW">三通箭頭02</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

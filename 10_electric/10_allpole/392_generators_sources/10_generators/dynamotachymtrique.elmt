@@ -10,6 +10,7 @@
         <name lang="it">Dinamo tachimetrica</name>
         <name lang="pl">Prądnica tachometryczna</name>
         <name lang="zh">测速发电机</name>
+        <name lang="zh_TW">測速發電機</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

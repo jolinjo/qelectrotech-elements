@@ -25,6 +25,7 @@
         <name lang="sr">сушач на компримовани ваздух</name>
         <name lang="tr">basınçlı hava kurutucu</name>
         <name lang="zh">处理00</name>
+        <name lang="zh_TW">處理00</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -5,6 +5,7 @@
         <name lang="cs">Řídící jednotka Vektor C</name>
         <name lang="en">Vektor C</name>
         <name lang="zh">bwo_vektor_c元件</name>
+        <name lang="zh_TW">bwo_vektor_c元件</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

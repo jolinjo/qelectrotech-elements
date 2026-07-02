@@ -4,5 +4,6 @@
         <name lang="en">Configurators</name>
         <name lang="fr">Configuration</name>
         <name lang="zh">配置</name>
+        <name lang="zh_TW">配置</name>
     </names>
 </qet-directory>

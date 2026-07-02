@@ -12,5 +12,6 @@
         <name lang="pl">Czujniki temperatury</name>
         <name lang="ru">Датчики температуры</name>
         <name lang="zh">温度传感器</name>
+        <name lang="zh_TW">溫度感測器</name>
     </names>
 </qet-directory>

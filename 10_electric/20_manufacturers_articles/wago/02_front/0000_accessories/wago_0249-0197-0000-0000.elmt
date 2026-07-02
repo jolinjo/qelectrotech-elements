@@ -7,6 +7,7 @@
         <name lang="en">249-197 End-Stop 14 mm</name>
         <name lang="fr">249-197 End-Stop 14 mm</name>
         <name lang="zh">WAGO 0249-0197-0000-0000 元件</name>
+        <name lang="zh_TW">WAGO 0249-0197-0000-0000 元件</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">End-Stop 14 mm</elementInformation>

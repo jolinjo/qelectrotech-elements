@@ -10,6 +10,7 @@
         <name lang="nl">LC2K</name>
         <name lang="pl">LC2K</name>
         <name lang="zh">LC2K 接触器</name>
+        <name lang="zh_TW">LC2K 接觸器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

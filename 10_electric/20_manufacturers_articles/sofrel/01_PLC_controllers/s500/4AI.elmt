@@ -5,6 +5,7 @@
         <name lang="cs">4 AI</name>
         <name lang="fr">4 AI</name>
         <name lang="zh">4AI模拟量输入模块</name>
+        <name lang="zh_TW">4AI模擬量輸入模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">Carte d'entrées analogiques</elementInformation>

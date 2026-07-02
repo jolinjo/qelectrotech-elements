@@ -12,6 +12,7 @@
         <name lang="nl">Noodlamp op speciaal circuit</name>
         <name lang="pl">Oświetlenie ewakuacyjne</name>
         <name lang="zh">照明点1</name>
+        <name lang="zh_TW">照明點1</name>
     </names>
     <informations>EN 60617: 11-15-011</informations>
     <description>

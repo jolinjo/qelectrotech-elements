@@ -8,6 +8,7 @@
         <name lang="fr">S7-1200-module-sm1223-8I-8Q-rel/04</name>
         <name lang="it">S7-1200 modulo sm1223-8i-8Q rel/04</name>
         <name lang="zh">S7-1200 模块 SM1223 8输入 8输出 继电器 04</name>
+        <name lang="zh_TW">S7-1200 模組 SM1223 8輸入 8輸出 繼電器 04</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Siemens</elementInformation>

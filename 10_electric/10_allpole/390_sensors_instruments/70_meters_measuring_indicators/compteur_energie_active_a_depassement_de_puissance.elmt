@@ -11,6 +11,7 @@
         <name lang="nl">Overcapaciteit teller</name>
         <name lang="pl">Licznik watogodzin szczytowy</name>
         <name lang="zh">有功电能表（超功率）</name>
+        <name lang="zh_TW">有功電能表（超功率）</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

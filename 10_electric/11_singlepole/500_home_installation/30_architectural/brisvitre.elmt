@@ -10,6 +10,7 @@
         <name lang="it">Rilevatore rottura vetri</name>
         <name lang="pl">Czujnik zbicia szyby</name>
         <name lang="zh">玻璃破碎探测器</name>
+        <name lang="zh_TW">玻璃破碎探測器</name>
     </names>
     <informations>edited with "QET_ElementScaler"</informations>
     <description>

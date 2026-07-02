@@ -16,6 +16,7 @@
         <name lang="pl">Cewka przekaźnika z blokadą mechaniczną</name>
         <name lang="ru">Обмотка</name>
         <name lang="zh">机械锁定线圈</name>
+        <name lang="zh_TW">機械鎖定線圈</name>
     </names>
     <kindInformations>
         <kindInformation name="type">coil</kindInformation>

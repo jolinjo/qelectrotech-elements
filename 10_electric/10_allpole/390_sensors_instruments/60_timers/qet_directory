@@ -11,5 +11,6 @@
         <name lang="pl">Przekaźniki czasowe</name>
         <name lang="ru">Таймеры</name>
         <name lang="zh">定时器</name>
+        <name lang="zh_TW">定時器</name>
     </names>
 </qet-directory>

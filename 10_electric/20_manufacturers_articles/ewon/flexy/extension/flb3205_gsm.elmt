@@ -4,6 +4,7 @@
         <name lang="ca">flb3205_gsm</name>
         <name lang="en">flb3205_gsm</name>
         <name lang="zh">GSM 扩展模块 FLB3205</name>
+        <name lang="zh_TW">GSM 擴充套件模組 FLB3205</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">flb3205_gsm</elementInformation>

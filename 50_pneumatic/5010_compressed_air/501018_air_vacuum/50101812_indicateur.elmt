@@ -26,6 +26,7 @@
         <name lang="sr">мерач притиска</name>
         <name lang="tr">vakum monometresi</name>
         <name lang="zh">指示器</name>
+        <name lang="zh_TW">指示器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

@@ -15,6 +15,7 @@
         <name lang="pt">Disjunctor diferencial</name>
         <name lang="ru">Дифавтомат</name>
         <name lang="zh">单相差动开关1</name>
+        <name lang="zh_TW">單相差動開關1</name>
     </names>
     <kindInformations>
         <kindInformation name="type">protection</kindInformation>

@@ -6,6 +6,7 @@
         <name lang="en">Output transistors TM3DQ16T: layout</name>
         <name lang="fr">sortie transistors TM3DQ16T: vue</name>
         <name lang="zh">TM3DQ16T 布局</name>
+        <name lang="zh_TW">TM3DQ16T 佈局</name>
     </names>
     <informations>Author: The QElectroTech team
      License: see http://qelectrotech.org/wiki/doc/elements_license

@@ -4,5 +4,6 @@
         <name lang="en">Lights</name>
         <name lang="fr">Voyants</name>
         <name lang="zh">指示灯</name>
+        <name lang="zh_TW">指示燈</name>
     </names>
 </qet-directory>

@@ -7,6 +7,7 @@
         <name lang="fr">DHT 11/22</name>
         <name lang="it">Sensore DHT 11/22</name>
         <name lang="zh">DHT11-22温湿度传感器</name>
+        <name lang="zh_TW">DHT11-22溫溼度感測器</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="manufacturer">Arduino</elementInformation>

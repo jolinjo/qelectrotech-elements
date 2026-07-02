@@ -11,6 +11,7 @@
         <name lang="nl">Analoog uitgang, 2 voud</name>
         <name lang="pl">Dwa wyjścia analogowe</name>
         <name lang="zh">KNX 039 执行器</name>
+        <name lang="zh_TW">KNX 039 執行器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

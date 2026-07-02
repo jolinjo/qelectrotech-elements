@@ -10,6 +10,7 @@
         <name lang="nl">Klep motor</name>
         <name lang="pl">Zawór zasuwowy odcinający sterowany silnikiem</name>
         <name lang="zh">电动阀1</name>
+        <name lang="zh_TW">電動閥1</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

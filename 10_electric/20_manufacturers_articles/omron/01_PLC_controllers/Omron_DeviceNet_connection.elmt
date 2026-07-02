@@ -6,6 +6,7 @@
         <name lang="en">Omron_DeviceNet_connection</name>
         <name lang="fr">Omron_DeviceNet_connection</name>
         <name lang="zh">欧姆龙DeviceNet连接</name>
+        <name lang="zh_TW">歐姆龍DeviceNet連線</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

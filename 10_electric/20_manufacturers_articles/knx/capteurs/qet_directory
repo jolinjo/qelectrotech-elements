@@ -15,5 +15,6 @@
         <name lang="pt">Sensores</name>
         <name lang="ru">Датчики</name>
         <name lang="zh">传感器</name>
+        <name lang="zh_TW">感測器</name>
     </names>
 </qet-directory>

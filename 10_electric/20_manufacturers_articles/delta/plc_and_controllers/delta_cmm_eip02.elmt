@@ -5,6 +5,7 @@
         <name lang="en">Delta_CMM_EIP02</name>
         <name lang="pl">Delta_CMM_EIP02</name>
         <name lang="zh">台达CMM-EIP02模块</name>
+        <name lang="zh_TW">臺達CMM-EIP02模組</name>
     </names>
     <elementInformations>
         <elementInformation show="1" name="description">EthernetIP Card</elementInformation>

@@ -12,5 +12,6 @@
         <name lang="pl">Filtry</name>
         <name lang="ru">Фильтры</name>
         <name lang="zh">滤波器</name>
+        <name lang="zh_TW">濾波器</name>
     </names>
 </qet-directory>

@@ -14,6 +14,7 @@
         <name lang="pl">Przekładnik prądowy trójtorowy</name>
         <name lang="pt">Núcleo toroidal de 3 polos</name>
         <name lang="zh">环形电流互感器3</name>
+        <name lang="zh_TW">環形電流互感器3</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

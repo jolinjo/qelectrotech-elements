@@ -12,5 +12,6 @@
         <name lang="pl">Czujniki przepływu</name>
         <name lang="ru">Датчики потока</name>
         <name lang="zh">流量传感器</name>
+        <name lang="zh_TW">流量感測器</name>
     </names>
 </qet-directory>

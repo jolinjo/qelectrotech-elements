@@ -10,6 +10,7 @@
         <name lang="nl">Referentie contact (NO)</name>
         <name lang="pl">Odsyłacz 1 (pionowo)</name>
         <name lang="zh">常开触点_垂直</name>
+        <name lang="zh_TW">常開接點_垂直</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

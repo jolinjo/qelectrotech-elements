@@ -15,6 +15,7 @@
         <name lang="pt">Fim de curso (NO)</name>
         <name lang="ru">Концевой контакт (НР)</name>
         <name lang="zh">限位开关_凸轮_常开</name>
+        <name lang="zh_TW">限位開關_凸輪_常開</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

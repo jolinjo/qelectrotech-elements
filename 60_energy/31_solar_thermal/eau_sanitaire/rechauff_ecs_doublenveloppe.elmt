@@ -11,6 +11,7 @@
         <name lang="nl">Tank met interne tank wisselaar</name>
         <name lang="pl">Zasobnik z płaszczem CWU</name>
         <name lang="zh">双壁生活热水换热器</name>
+        <name lang="zh_TW">雙壁生活熱水換熱器</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>

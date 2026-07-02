@@ -26,6 +26,7 @@
         <name lang="sr">Прекидач притиска са електроником</name>
         <name lang="tr">Elektronikli basınç şalteri</name>
         <name lang="zh">电子压力开关</name>
+        <name lang="zh_TW">電子壓力開關</name>
     </names>
     <informations>Author: The QElectroTech team
 License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
